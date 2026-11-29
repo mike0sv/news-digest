@@ -1,0 +1,374 @@
+{
+  "version": 1,
+  "id": "2026-11-29",
+  "date": "2026-11-29",
+  "created_at": "2026-11-29T07:59:28.241178+00:00",
+  "title": "Утренний обзор",
+  "intro": "Сегодня в выгрузке мало новых событий. В агентской группе — интеграция подписки Google AI в Pi, наблюдения о генерации визуалов кодом и новый проект для координации агентов на нескольких машинах. В технологиях — спор вокруг ЦОД Google в Бельгии, встречный иск OpenAI к Apple и закрытие функции «Send as» в Gmail. В этой выгрузке нет новых переговорных шагов по Украине, а по иммиграции в UK — только техническая административная запись реестра спонсоров, которую мы не включили.",
+  "provider": "claude-cli",
+  "model": "haiku",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Google добавляет официальную поддержку планов Google AI в агента Pi",
+      "summary": "Pull request в репозитории earendil-works/pi добавляет официальную поддержку планов Google AI в coding-агент Pi. Обсуждение на Hacker News набрало 30 баллов и 6 комментариев; состав поддерживаемых планов и статус слияния в материале не указаны.",
+      "why_it_matters": "Если изменение войдёт в релиз, пользователи Pi смогут подключать подписку Google AI к агенту без обходных путей.",
+      "id": "386887f87d3816e6",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "8733bb8a8c715b3bed53",
+          "url": "https://news.ycombinator.com/item?id=50675069",
+          "source": "Hacker News · AI coding",
+          "title": "Google adding official Google AI plan support to Pi coding agent",
+          "published_at": "2026-11-28T05:42:49Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Саймон Уиллисон: coding-агенты создают редактируемые визуалы кодом лучше специализированных генераторов картинок",
+      "summary": "Саймон Уиллисон пишет, что LLM второй половины 2026 года стали заметно лучше в визуальном дизайне через код: SVG, Canvas, Blender-скрипты. В его тесте Gemini 4 Neon создал редактируемый SVG-постер после нескольких итераций, а AI Studio не рендерит SVG, поэтому модель не видит визуальных ошибок без подсказок.",
+      "why_it_matters": "Агент с выполнением кода даёт файлы, которые можно править вручную, но визуальную проверку по-прежнему приходится делать человеку или подсказывать модели.",
+      "id": "4723c8a63aa9f5bd",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "dd05f6b63cb654859afd",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "source": "Simon Willison",
+          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+          "published_at": "2026-11-28T17:45:40+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Fleetlayer: фреймворк для управления множеством ИИ-агентов на нескольких машинах",
+      "summary": "Show HN-проект Fleetlayer предлагает control plane и бинарник узла, которые связывают агентов на разных машинах и позволяют им обмениваться сообщениями и доступом к инструментам с разрешения. Заявлены также подтверждения, журналы аудита, управление секретами и self-hosted аналог артефактов claude.ai; публикация набрала 32 балла на HN, независимых проверок нет.",
+      "why_it_matters": "Проект отвечает на реальную проблему параллельных сессий Claude Code на нескольких аккаунтах и машинах, но эффективность в материале не измерена.",
+      "id": "edd5a789eb941bca",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "9cf0200f167216a42399",
+          "url": "https://news.ycombinator.com/item?id=50675831",
+          "source": "Hacker News · Show HN AI",
+          "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+          "published_at": "2026-11-28T08:37:09Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Google приостановила строительство ИИ-ЦОД в Бельгии из-за правового спора",
+      "summary": "По заголовку BBC, Google остановила строительство бельгийского ЦОД для ИИ, которое власти назвали незаконным; материал связывает спор с растущим протестом против дата-центров из-за экологических проблем. Детали решения и позиция властей в выгрузке не приведены.",
+      "why_it_matters": "Спор показывает, что регуляторные ограничения на строительство ЦОД для ИИ становятся реальным фактором сроков инфраструктуры.",
+      "id": "406a3e7adcd1bd7d",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "df3cb7fa35d92c357a82",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Google halts 'illegal construction' of Belgian AI data centre",
+          "published_at": "2026-11-29T02:28:05+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI подала встречный иск к Apple о краже коммерческих тайн",
+      "summary": "По сообщению BBC, OpenAI подала встречный иск к Apple, утверждая, что та похитила коммерческие тайны через бывшего сотрудника. Позиция Apple и стадия процесса в материале не указаны; это версия OpenAI.",
+      "why_it_matters": "Конфликт между двумя крупными AI-компаниями может затронуть кадровые и технологические отношения в индустрии.",
+      "id": "7310aaae2d345b3e",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "706ea6928c481bd862d8",
+          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+          "published_at": "2026-11-28T11:35:34+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Gmail прекращает поддержку «Send as» в январе 2027 года",
+      "summary": "По заголовку и обсуждению на Hacker News (396 баллов, 217 комментариев), Gmail прекратит работу функции «Send as» в январе 2027 года. Ссылка ведёт к материалу о переходе через Cloudflare Email Routing; подробные условия и замены в выгрузке не приведены.",
+      "why_it_matters": "Пользователи, отправляющие письма от сторонних адресов через Gmail, должны будут перейти на другой способ отправки до января 2027 года.",
+      "id": "2e2d09b8ace0d03d",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "1be11b46aab96979c164",
+          "url": "https://news.ycombinator.com/item?id=50681509",
+          "source": "Hacker News · top stories",
+          "title": "Gmail \"Send as\" ends January 2027",
+          "published_at": "2026-11-28T20:07:37Z",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2245,
+    "candidates": 76,
+    "selected": 6,
+    "sources_ok": 23,
+    "sources_total": 23
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1430,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 22,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 38,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 53,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    }
+  ],
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 67067,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 6199,
+    "output_tokens_details": {
+      "thinking_tokens": 4328
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 67067,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 6199,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 67067,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 67067
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  }
+}
