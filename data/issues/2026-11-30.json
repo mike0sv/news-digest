@@ -1,0 +1,481 @@
+{
+  "version": 1,
+  "id": "2026-11-30",
+  "date": "2026-11-30",
+  "created_at": "2026-11-30T09:06:09.609786+00:00",
+  "title": "Утренний обзор",
+  "intro": "Сегодня в выпуске 10 сюжетов, в основном ordinary. Самые заметные новости: выборы в Испании с победой правых, одобрение Израилем первых миротворцев в Газе и утечка данных пользователей RuneScape. Из агентских новостей есть ограничение квоты в Google Antigravity и сигнал о новом проекте фабрики разработки; новых релизов флагманских моделей и харнесов сегодня нет. Переговоров по Украине в материалах нет, поэтому группа «Переговоры и урегулирование» пуста. Иммиграционных изменений в UK сегодня не поступило.",
+  "provider": "claude-cli",
+  "model": "haiku",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Google Antigravity: custom-agent через ACP расходует квоту в 4 раза быстрее",
+      "summary": "По заголовку и ссылке на issue в репозитории antigravity-cli, custom-agent через Antigravity ACP расходует квоту примерно в 4 раза больше на токен. Текст issue в выгрузке не приведён, поэтому условия и воспроизводимость неизвестны; обсуждение на Hacker News набрало 632 балла и 306 комментариев.",
+      "why_it_matters": "Если ошибка подтвердится, пользователи агентских сценариев в Antigravity быстрее исчерпают квоту.",
+      "id": "b6822cb8221fbf99",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "4184affdf40c7dccbd48",
+          "url": "https://news.ycombinator.com/item?id=50686688",
+          "source": "Hacker News · agents",
+          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "published_at": "2026-11-29T10:46:31Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Self-hosted фабрика разработки ПО обсуждается на Hacker News",
+      "summary": "Статья «Self-hosted software development factory» на kudmitry.com набрала на Hacker News 174 балла и 73 комментария. Текст статьи в выгрузке не приведён, поэтому роль агентов и результаты неизвестны.",
+      "why_it_matters": "",
+      "id": "201f9cf863ed9ec8",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "776fe9f137830c1db4f6",
+          "url": "https://news.ycombinator.com/item?id=50693617",
+          "source": "Hacker News · top stories",
+          "title": "Self-hosted software development factory",
+          "published_at": "2026-11-29T23:36:19Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia: Хуанг и юрист компании будут давать показания Конгрессу на этой неделе",
+      "summary": "По сообщению The Verge, Дженсен Хуанг должен закрыто выступить перед комитетами Палаты представителей и Сената на этой неделе, а юрист Nvidia Тим Тетер — дать показания в среду. Вопросы касаются связи с Элис Хуанг, которую называют подозреваемой китайской шпионкой, и продаж чипов посредникам, возможно переправлявшим их в Китай; BBC пишет, что сессии закрытые.",
+      "why_it_matters": "Слушания могут прояснить регуляторные риски Nvidia при экспортных ограничениях на чипы.",
+      "id": "ef24b42a59775d60",
+      "group": "technology",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-11-25",
+          "story_id": "89b6e2aef683ac15",
+          "date": "2026-11-25",
+          "title": "Nvidia: Генпрокурор США уклонился от вопросов о расследовании, законодатели требуют ответов о роли Трампа"
+        }
+      ],
+      "sources": [
+        {
+          "id": "512e6210ed674ab4cd62",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+          "source": "The Verge",
+          "title": "Jensen Huang scheduled to testify before Congress this week",
+          "published_at": "2026-11-29T21:43:48+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "6a039af339b2b4b6e935",
+          "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+          "published_at": "2026-11-30T06:02:15+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia, по сообщению, сократит поставки игровых GPU на 20–30% в Q4",
+      "summary": "По заголовку и ссылке на VideoCardz, Nvidia ещё на 20–30% сократит поставки игровых GPU в четвёртом квартале. Это сообщение источника, а не подтверждённое решение компании; на Hacker News обсуждение набрало 178 баллов и 105 комментариев.",
+      "why_it_matters": "",
+      "id": "2ef1ec1fe3b76a19",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "9a01ab98903dcdd3ffce",
+          "url": "https://news.ycombinator.com/item?id=50694304",
+          "source": "Hacker News · top stories",
+          "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+          "published_at": "2026-11-30T00:53:27Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "RuneScape и Old School RuneScape: Jagex сообщила о взломе и рекомендовала сменить пароли",
+      "summary": "Игры RuneScape и Old School RuneScape были отключены в субботу после обнаружения Jagex несанкционированного доступа к системам; позже компания подтвердила утечку. Она сообщила, что раскрыты адреса электронной почты нескольких миллионов игроков и, возможно, хешированные пароли и данные аутентификатора; сервис восстановлен, а двухфакторная аутентификация через приложение временно отключена.",
+      "why_it_matters": "Игрокам рекомендовано сменить пароли, а при утечке хешей и данных аутентификатора возможны попытки взлома аккаунтов.",
+      "id": "eb39a50e535eda35",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "48b45808ee9b13c56fda",
+          "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+          "source": "The Verge",
+          "title": "RuneScape breached, dev says change your password ASAP",
+          "published_at": "2026-11-29T20:02:26+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Хуситы заявили об ударах по саудовским газовым объектам и порту Джидда",
+      "summary": "Хуситы заявили, что атаковали саудовские газовые объекты и порт Джидда; коалиция во главе с Саудовской Аравией, по сообщению BBC, сообщила об ударах по порту Рас-Иса, который контролируют хуситы. Заявления сторон независимо в материале не подтверждены.",
+      "why_it_matters": "Эскалация может затронуть энергетическую инфраструктуру Саудовской Аравии и судоходство в регионе.",
+      "id": "eff4a7e8cdd6508c",
+      "group": "world",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "940cfc54ff85da540ae4",
+          "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+          "source": "The Verge",
+          "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
+          "published_at": "2026-11-29T20:00:00+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Испания: правые партии получили большинство мест на досрочных выборах, Санчес признал поражение",
+      "summary": "По подсчёту El Mundo после обработки 100% голосов, Народная партия получила 134 места из 350, «Вокс» — 52, а Социалистическая партия Педро Санчеса — 116. BBC пишет, что правые партии вместе смогут сформировать коалиционное правительство, а Санчес признал поражение; конкретного соглашения о коалиции пока нет.",
+      "why_it_matters": "Смена власти в Испании может изменить позицию страны в ЕС, в том числе по миграции и бюджету.",
+      "id": "895aacb783b176c9",
+      "group": "world",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "6a9e5b4b88cf4478c0f7",
+          "url": "https://meduza.io/news/2026/11/30/na-vyborah-v-ispanii-pobedila-oppozitsionnaya-pravaya-koalitsiya-sotsialisty-poteryali-vlast-premier-pedro-sanches-priznal-porazhenie",
+          "source": "Медуза",
+          "title": "На выборах в Испании победила оппозиционная правая коалиция. Социалисты потеряли власть, премьер Педро Санчес признал поражение",
+          "published_at": "2026-11-30T05:49:10+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "109e2dffaf73f569e02c",
+          "url": "https://www.bbc.com/russian/articles/cvx2xyk2k9kzo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News Русская служба",
+          "title": "На парламентских выборах в Испании победили правые. Премьер Санчес признал поражение",
+          "published_at": "2026-11-30T02:02:54+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Израиль одобрил размещение первых миротворцев в Газе",
+      "summary": "Правительство Израиля 29 ноября одобрило размещение первых миротворцев Международных стабилизационных сил в Газе; по предварительным данным, войска будут из Марокко и Уганды и разместятся вдоль «жёлтой линии». Со ссылкой на Axios, решение принято под давлением США и Совета мира; Трамп 30 ноября планировал встречу с Николаем Младеновым, Тони Блэром и Джаредом Кушнером.",
+      "why_it_matters": "Развёртывание сил — один из ключевых пунктов плана Трампа для Газы и условие сбора оружия ХАМАС.",
+      "id": "9a7731404481b1c6",
+      "group": "world",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "7c04177d4245db103b57",
+          "url": "https://meduza.io/news/2026/11/30/izrail-odobril-razmeschenie-pervyh-inostrannyh-mirotvortsev-v-gaze",
+          "source": "Медуза",
+          "title": "Израиль одобрил размещение первых иностранных миротворцев в Газе",
+          "published_at": "2026-11-30T06:35:36+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Топливный кризис в России продолжается: в Петербурге продают египетский бензин",
+      "summary": "«Медуза» со ссылкой на «Фонтанку» сообщает, что на АЗС Петербурга продают бензин АИ-95 из египетского Порт-Саида, а импорт поступает с сентября. В городе с начала ноября действуют лимиты на АИ-92 и АИ-95 на АЗС «Роснефти», а в Ленинградской области введены лимиты на продажу топлива.",
+      "why_it_matters": "Дефицит топлива и лимиты продаж затрагивают массового потребителя, а причиной называют удары по НПЗ.",
+      "id": "2a97afee22a42bfd",
+      "group": "russia",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "0230279f48fbf7d8af15",
+          "url": "https://meduza.io/news/2026/11/30/na-azs-v-peterburge-poyavilsya-benzin-iz-egipta",
+          "source": "Медуза",
+          "title": "Топливный кризис в России продолжается: на АЗС в Петербурге появился бензин из Египта",
+          "published_at": "2026-11-30T08:11:57+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Правительство утвердило индексацию тарифов ЖКХ с 1 июля 2027 года",
+      "summary": "Михаил Мишустин 27 ноября подписал распоряжение об индексации тарифов ЖКХ с 1 июля 2027 года: рост от 7,9% до 20,5% по регионам, в Москве — 13%, в Петербурге — 15%. По тексту, для некоторых субъектов допускается отклонение от среднего по региону, например в Северной Осетии до 20,4%.",
+      "why_it_matters": "Рост платежей за ЖКХ ощутимо увеличит расходы домохозяйств в большинстве регионов.",
+      "id": "88352fe89b6e88e0",
+      "group": "russia",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "fd86cc0b8c04f3300184",
+          "url": "https://meduza.io/news/2026/11/30/pravitelstvo-utverdilo-ocherednoe-povyshenie-tarifov-zhkh-v-moskve-kommunalnye-platezhi-vyrastut-na-13-v-peterburge-na-15",
+          "source": "Медуза",
+          "title": "Правительство утвердило очередное повышение тарифов ЖКХ. В Москве коммунальные платежи вырастут на 13%, в Петербурге — на 15%",
+          "published_at": "2026-11-30T07:12:02+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2251,
+    "candidates": 72,
+    "selected": 10,
+    "sources_ok": 23,
+    "sources_total": 23
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1430,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 23,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 37,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 62,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 6,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    }
+  ],
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 66335,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 9635,
+    "output_tokens_details": {
+      "thinking_tokens": 6700
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 66335,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 9635,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 66335,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 66335
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  }
+}
