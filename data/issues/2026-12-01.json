@@ -1,0 +1,491 @@
+{
+  "version": 1,
+  "id": "2026-12-01",
+  "date": "2026-12-01",
+  "created_at": "2026-12-01T16:42:40.251222+00:00",
+  "title": "Утренний обзор",
+  "intro": "В выпуске: новый релиз Claude Code v2.1.333, обсуждение агентных харнессов и команд агентов, заявления Anthropic и OpenAI о контроле над развитием ИИ, слушания Дженсена Хуанга в Конгрессе, заявление Anthropic о постквантовом шифровании, планы Ford по Кёльну и новые ограничения продажи бензина в России.",
+  "provider": "claude-cli",
+  "model": "haiku",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Claude Code v2.1.333: REVIEW.md для /code-review и остановка отдельных агентов workflow",
+      "summary": "Claude Code v2.1.333 добавил поддержку REVIEW.md в /code-review: локальные ревью следуют файлу из корня основной ветки репозитория. Также Claude теперь может остановить один из работающих агентов workflow, не прерывая остальных, а лимит расходов в шлюзе возвращает код spend_limit_reached.",
+      "why_it_matters": "",
+      "id": "c5b354a1157829d1",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "97174fffe966ea452c51",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+          "source": "Claude Code releases",
+          "title": "v2.1.333",
+          "published_at": "2026-11-30T22:30:49+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Визуальный разбор агентных харнессов набирает внимание на Hacker News",
+      "summary": "Публикация «A Visual Guide to Agent Harnesses» набрала на Hacker News 412 баллов и 68 комментариев. Текст статьи в выгрузке не приведён, поэтому содержание и выводы не оценены.",
+      "why_it_matters": "",
+      "id": "6d360a500d417350",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "ed4d5aab308b0733e015",
+          "url": "https://news.ycombinator.com/item?id=50702171",
+          "source": "Hacker News · agents",
+          "title": "A Visual Guide to Agent Harnesses",
+          "published_at": "2026-11-30T16:45:17Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "От одной сессии Claude Code к команде агентов: пост на Hacker News",
+      "summary": "Пост «From one Claude Code session to a team of agents» набрал на Hacker News 59 баллов и 19 комментариев и описывает переход от одной сессии к нескольким агентам. Текст в выгрузке не приведён, поэтому практические результаты неизвестны.",
+      "why_it_matters": "",
+      "id": "2246577558a8ea22",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "8f271801b697279392a8",
+          "url": "https://news.ycombinator.com/item?id=50710011",
+          "source": "Hacker News · agents",
+          "title": "From one Claude Code session to a team of agents",
+          "published_at": "2026-12-01T02:30:07Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Symphony: изолированные coding-агенты, которыми управляют как тикетами",
+      "summary": "Show HN-проект Symphony предлагает запускать изолированных coding-агентов и управлять ими как задачами в трекере; публикация набрала 43 балла и 19 комментариев. Поддерживаемые агенты и результаты в материале не описаны.",
+      "why_it_matters": "",
+      "id": "47f5c733ed1c9369",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "2551d2236a44f3534e69",
+          "url": "https://news.ycombinator.com/item?id=50699367",
+          "source": "Hacker News · agents",
+          "title": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
+          "published_at": "2026-11-30T13:12:59Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Amodei и OpenAI предлагают усилить контроль над развитием передовых ИИ; Anthropic откладывает обучение модели",
+      "summary": "Дарио Амодеи 30 ноября опубликовал эссе с предложениями: обязательная оценка рисков до запуска, тестирование моделей государственными или уполномоченными организациями, ограничение рекурсивного самосовершенствования. Anthropic заявила, что перенесла обучение следующей модели с ноября на январь на шесть недель для проверки механизмов безопасности; OpenAI (Альтман и Брокман) опубликовала свои принципы по сверхинтеллекту и предложила отраслевые стандарты. Это заявления компаний, реализация предложений не описана.",
+      "why_it_matters": "",
+      "id": "d39eb451de43c50b",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "e34f6b141bbc092bafae",
+          "url": "https://meduza.io/feature/2026/12/01/anthropic-i-openai-predlozhili-usilit-kontrol-nad-ii-razrabotkami-dazhe-s-privlecheniem-gosudarstva-kompanii-opasayutsya-razvitiya-sverhintellekta",
+          "source": "Медуза",
+          "title": "Anthropic и OpenAI предложили усилить контроль над ИИ-разработками — даже с привлечением государства. Компании опасаются развития сверхинтеллекта. «Будущее должно оставаться в руках людей»",
+          "published_at": "2026-12-01T14:59:09+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "ed36a6f663ddfbb00cf6",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "source": "OpenAI News",
+          "title": "People must remain in control of the future",
+          "published_at": "2026-11-30T00:00:00+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Дженсен Хуанг на закрытых слушаниях в Конгрессе: отрицает передачу секретов и признаёт ошибки",
+      "summary": "1 декабря Дженсен Хуанг выступил перед закрытыми слушаниями комитетов Палаты представителей и Сената; в опубликованном заявлении он написал, что не считал Элис Хуанг шпионкой и не передавал ей конфиденциальную информацию, а Nvidia, по его словам, не нарушала экспортный контроль. Он признал «серьёзные ошибки в личной жизни»; это его позиция, независимой проверки в материалах нет.",
+      "why_it_matters": "",
+      "id": "9a33e39465bf97ae",
+      "group": "technology",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-11-30",
+          "story_id": "ef24b42a59775d60",
+          "date": "2026-11-30",
+          "title": "Nvidia: Хуанг и юрист компании будут давать показания Конгрессу на этой неделе"
+        }
+      ],
+      "sources": [
+        {
+          "id": "f6b00a2c310e9445288c",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+          "published_at": "2026-12-01T16:39:34+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "80aab4b386154217c6e9",
+          "url": "https://meduza.io/news/2026/12/01/glavu-nvidia-vyzvali-v-kongress-ssha-pered-slushaniyami-on-zayavil-chto-ne-delilsya-sekretami-kompanii-s-predpolagaemoy-shpionkoy-elis-huang-svoi-otnosheniya-s-ney-on-nazval-obscheniem",
+          "source": "Медуза",
+          "title": "Главу Nvidia вызвали в конгресс США. Перед слушаниями он заявил, что не делился секретами компании с предполагаемой шпионкой Элис Хуанг. Свои отношения с ней он назвал «общением»",
+          "published_at": "2026-12-01T16:14:51+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "ca98abee05b939656fb7",
+          "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+          "source": "The Verge",
+          "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+          "published_at": "2026-12-01T15:21:28+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "ca04a55844c81603d56c",
+          "url": "https://www.bbc.com/russian/articles/cw8r73lmyljno?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News Русская служба",
+          "title": "Глава Nvidia Дженсен Хуанг заявил, что не считал любовницу китайской шпионкой и не раскрывал ей секреты",
+          "published_at": "2026-12-01T15:34:19+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic заявила о возможной уязвимости постквантового шифрования, найденной ИИ-моделью",
+      "summary": "Anthropic сообщила, что ИИ-модель разработала алгоритм, который теоретически может взломать два стандарта постквантового шифрования. Компания говорит, что для текущих систем безопасности это пока не представляет угрозы; заявление не сопровождается независимой проверкой в материалах.",
+      "why_it_matters": "",
+      "id": "ec0d2f85100c8c25",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "38b0e6c8455c233036c5",
+          "url": "https://www.bbc.com/russian/articles/c6r7glnd4g0mo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News Русская служба",
+          "title": "Anthropic заявила об обнаружении возможной уязвимости в постквантовом шифровании",
+          "published_at": "2026-12-01T16:03:38+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "e26da6b5e9ba4c884e38",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Anthropic says it has found potential flaws in encryption technology",
+          "published_at": "2026-12-01T08:40:34+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Ford прекратит выпуск автомобилей в Германии",
+      "summary": "По сообщению BBC, Ford планирует прекратить выпуск автомобилей на заводе в Кёльне после более чем 100 лет работы, поскольку не видит пути сделать площадку рентабельной.",
+      "why_it_matters": "",
+      "id": "c97c648001c57791",
+      "group": "world",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "add38048c75b86daf9fa",
+          "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Ford to end car production in Germany after more than 100 years",
+          "published_at": "2026-12-01T13:54:09+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "«Газпром нефть» ограничила продажу бензина на всех АЗС в России",
+      "summary": "По сообщению «Медузы» со ссылкой на горячую линию компании, «Газпром нефть» ограничила продажу бензина на своих АЗС по всей России: 60 литров в одни руки на обычных заправках и 40 литров на автоматических; ограничений на дизель нет. Это продолжение топливного кризиса после ноябрьских атак украинских беспилотников по НПЗ «Лукойла» и Новошахтинску.",
+      "why_it_matters": "",
+      "id": "58c15d1023606d2e",
+      "group": "russia",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-11-30",
+          "story_id": "2a97afee22a42bfd",
+          "date": "2026-11-30",
+          "title": "Топливный кризис в России продолжается: в Петербурге продают египетский бензин"
+        }
+      ],
+      "sources": [
+        {
+          "id": "48716aacd6f75b985aa9",
+          "url": "https://meduza.io/news/2026/12/01/gazprom-neft-ogranichila-prodazhu-benzina-na-vseh-zapravkah-v-rossii-snova-defitsit-topliva",
+          "source": "Медуза",
+          "title": "«Газпром нефть» ограничила продажу бензина на всех заправках. В России снова дефицит топлива",
+          "published_at": "2026-12-01T16:05:05+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2271,
+    "candidates": 100,
+    "selected": 9,
+    "sources_ok": 23,
+    "sources_total": 23
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1433,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 23,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 34,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 79,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 8,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    }
+  ],
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 78815,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 11918,
+    "output_tokens_details": {
+      "thinking_tokens": 9630
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 78815,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 11918,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 78815,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 78815
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  }
+}
