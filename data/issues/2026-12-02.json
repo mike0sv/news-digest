@@ -1,0 +1,566 @@
+{
+  "version": 1,
+  "id": "2026-12-02",
+  "date": "2026-12-02",
+  "created_at": "2026-12-02T22:08:03.164772+00:00",
+  "title": "Утренний обзор",
+  "intro": "Сегодня в агентской разработке заметнее всего обновления голосовой модели Gemini 4 Live, новые версии Claude Code и OpenAI Agents SDK, а также ещё один виток истории с Nvidia и Хуангом. Остальное в выпуске — проходные релизы и проекты, которые привлекают внимание сообщества, но пока не доказали пользу. Группы по UK и России сегодня пусты: в материалах были в основном административные правки и сюжеты без существенных новых решений.",
+  "provider": "claude-cli",
+  "model": "haiku",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Google выпустила Gemini 4 Live и Gemini 4 Live Translate",
+      "summary": "Google представила голосовые модели Gemini 4 Live и Gemini 4 Live Translate, которые заменяют Gemini 3.8 Live и Gemini 3.5 Live Translate. По словам Google, задержка первого ответа снижена до 0,39 с, а Gemini 4 Live выходит в приложении Gemini и в Antigravity. Для разработчиков открыта функция proactive video: модель анализирует камеру или экран и предупреждает пользователя об изменениях.",
+      "why_it_matters": "Голосовые агенты получают заметно меньшую задержку и доступ к видеопотоку, что расширяет сценарии для разработчиков и ассистентов; цифры скорости пока заявлены самой Google.",
+      "id": "89ae7b57fa4515a5",
+      "group": "agents",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "Обновление флагманской голосовой модели линейки Gemini с заявленным ускорением в 3 раза и доступом для разработчиков к проактивному видео.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "ace6b6732f4a34e3a1c6",
+          "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+          "source": "Ars Technica",
+          "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+          "published_at": "2026-12-02T19:21:36+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "d7a4a1e1febff055c340",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "source": "The Verge",
+          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "published_at": "2026-12-02T19:01:43+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Claude Code v2.1.334: поиск в /model и folder-level REVIEW.md",
+      "summary": "Claude Code v2.1.334 добавил поиск в /model при более чем 25 моделях, а также поддержку REVIEW.md на уровне папок: локальные ревью учитывают файлы выше по дереву от изменённого коммита. Добавлены настройки кэш-записи в modelPricing и режим longPrompt для Haiku 5.5, исправлено несколько сбоев сессий и worktree.",
+      "why_it_matters": "Правила ревью для монорепозиториев становятся точнее, а исправления снижают риск потери работы в длинных сессиях и worktree.",
+      "id": "b6482a7dbc85d36b",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-01",
+          "story_id": "c5b354a1157829d1",
+          "date": "2026-12-01",
+          "title": "Claude Code v2.1.333: REVIEW.md для /code-review и остановка отдельных агентов workflow"
+        }
+      ],
+      "sources": [
+        {
+          "id": "9a218bb1562c959032e3",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+          "source": "Claude Code releases",
+          "title": "v2.1.334",
+          "published_at": "2026-12-01T22:12:28+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI Agents SDK 1.0.0-alpha.3: Codex как основной цикл агента",
+      "summary": "Вышел GitHub-only prerelease openai-agents 1.0.0a3 с Python-пакетом openai_agents, который запускает тот же цикл агента, что и Codex CLI. Classic-код переносится на openai_agents.classic, Realtime — на openai_agents.realtime; агенты умеют сжимать длинные диалоги и возобновлять чекпоинты на другом worker. Версия не публикуется в PyPI, а сохранённые диалоги и код автоматически не мигрируют.",
+      "why_it_matters": "Разработчикам SDK нужно оценивать миграцию и совместимость сохранённых состояний, если они хотят использовать Codex-цикл в Python-приложениях.",
+      "id": "88269a30b26fc319",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-11-20",
+          "story_id": "83dc449361f0f544",
+          "date": "2026-11-20",
+          "title": "OpenAI Agents SDK 1.0.0-alpha.1: Codex как провайдер моделей"
+        },
+        {
+          "issue_id": "2026-11-23",
+          "story_id": "0f3b7fb23a0ef61e",
+          "date": "2026-11-23",
+          "title": "OpenAI Agents SDK 1.0.0-alpha.2: возобновление сессий и подтверждений"
+        }
+      ],
+      "sources": [
+        {
+          "id": "fe9f3047591c3d654359",
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3",
+          "source": "OpenAI Agents SDK",
+          "title": "OpenAI Agents SDK v1.0.0-alpha.3",
+          "published_at": "2026-12-02T08:37:55+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Gemini CLI v0.72.0 и превью v0.73.0-preview.2",
+      "summary": "Gemini CLI выпустил стабильную v0.72.0, а в превью v0.73.0-preview.2 добавлена реализация session/close в ACP с объявлением возможности, исправлена поддержка GOOGLE_CLOUD_PROJECT_ID и проверка origin в MCP OAuth. Также расширена проверка согласия на установку и обновление расширений, включая все их компоненты.",
+      "why_it_matters": "Изменения касаются безопасности MCP-подключений и согласия на расширения, что важно для команд, использующих Gemini CLI в агентских workflow.",
+      "id": "12ead0ad4ef1a63e",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-11-24",
+          "story_id": "1c1470e4b7be59a7",
+          "date": "2026-11-24",
+          "title": "Gemini CLI v0.71.0, v0.71.1 и превью v0.72.0: авторизация a2a-сервера и исправления"
+        }
+      ],
+      "sources": [
+        {
+          "id": "ba19447e30550a3f71ba",
+          "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
+          "source": "Gemini CLI releases",
+          "title": "Release v0.72.0",
+          "published_at": "2026-12-02T05:40:47+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "81ba89ccda60054f57cd",
+          "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-preview.2",
+          "source": "Gemini CLI releases",
+          "title": "Release v0.73.0-preview.2",
+          "published_at": "2026-12-02T05:25:42+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "ChatGPT Dots доступен подписчикам Plus по всему миру",
+      "summary": "OpenAI сообщила, что Dots теперь доступны с ChatGPT Plus во всём мире; Dots описываются как проактивный ассистент, который выполняет повседневные задачи и работает с приложениями пользователя. Подробности ограничений и набора интеграций в материале не приведены.",
+      "why_it_matters": "Проактивный агент становится доступен более широкой аудитории подписчиков, но конкретные возможности и ограничения пока не раскрыты.",
+      "id": "f058972d70b244aa",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "02aec8b53abe4b2322f6",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "source": "OpenAI News",
+          "title": "Bringing dots to more people in ChatGPT",
+          "published_at": "2026-12-02T00:00:00+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Telegram Dictator: ИИ-оболочка для Mac с голосовыми командами",
+      "summary": "Павел Дуров анонсировал на Blockchain Life Forum ИИ-оболочку Dictator для Mac: при нажатой клавише Option она выполняет голосовые команды в Telegram и других приложениях. Dictator работает в приватной виртуальной машине пользователя и может использовать сторонние или локальные модели; функция доступна премиум-пользователям, а для обычных — сроки не объявлены.",
+      "why_it_matters": "Голосовые команды, которые выполняют действия в приложениях, — пример пользовательского агента; сведения о моделях и безопасности пока заявлены авторами.",
+      "id": "5f85fe190b210ee8",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "6006c4ce61d6f51e6553",
+          "url": "https://meduza.io/feature/2026/12/02/etot-den-nastal-durov-dobavil-v-telegram-algoritmicheskuyu-lentu-novostey-chitat-kanaly-kak-prezhde-v-hronologicheskom-poryadke-poka-esche-mozhno",
+          "source": "Медуза",
+          "title": "Этот день настал: Дуров добавил в телеграм алгоритмическую ленту новостей. Читать каналы как прежде в хронологическом порядке пока еще можно. А еще в мессенджере появилась ИИ-оболочка под названием Dictator",
+          "published_at": "2026-12-02T16:41:54+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Truss: язык программирования для ПО, которое пишут агенты",
+      "summary": "По ссылке на репозиторий finiteloop/truss, проект Truss предлагает язык программирования, оптимизированный для программ, написанных агентами. Публикация на Hacker News набрала 75 баллов и 49 комментариев; возможности языка и результаты в материале не описаны.",
+      "why_it_matters": "Это один из признаков интереса к языкам, рассчитанным на генерацию агентами, но без данных о пользе это лишь заявка на идею.",
+      "id": "63af1b3fb209f896",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "a811fe18a60b3d400a7b",
+          "url": "https://news.ycombinator.com/item?id=50733838",
+          "source": "Hacker News · agents",
+          "title": "Truss: A programming language optimized for agent-written software",
+          "published_at": "2026-12-02T18:51:35Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI: рост бизнес-использования frontier reasoning-моделей",
+      "summary": "OpenAI Economic Research опубликовала материал о росте бизнес-использования frontier reasoning-моделей и о различиях в использовании по ролям и возможностям. Конкретные цифры в кратком описании не приведены.",
+      "why_it_matters": "Это сигнал о распространении reasoning-моделей в компаниях, но без цифр его трудно оценить как подтверждённую тенденцию.",
+      "id": "b1e6a8e88d85b1fc",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "b29cd02dde08de0185eb",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "source": "OpenAI News",
+          "title": "The demand for frontier intelligence",
+          "published_at": "2026-12-02T20:00:00+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia: республиканцы называют ответы Хуанга в Конгрессе уклончивыми",
+      "summary": "По сообщению BBC и The Verge, республиканцы после примерно 12 часов закрытого опроса назвали ответы Дженсена Хуанга уклончивыми и упрекнули его в «умышленной слепоте» в деле о китайском шпионаже. Хуанг должен был встретиться с комитетом Палаты по разведке в среду; это позиции законодателей, итоги встречи в материалах не описаны.",
+      "why_it_matters": "Расследование касается соблюдения экспортного контроля на чипы ИИ, поэтому его исход может повлиять на регулирование и поставки Nvidia.",
+      "id": "64d532fdecb22b43",
+      "group": "technology",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-01",
+          "story_id": "9a33e39465bf97ae",
+          "date": "2026-12-01",
+          "title": "Дженсен Хуанг на закрытых слушаниях в Конгрессе: отрицает передачу секретов и признаёт ошибки"
+        }
+      ],
+      "sources": [
+        {
+          "id": "30d6ad40a339b74213f2",
+          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+          "published_at": "2026-12-02T16:12:07+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "4f4a14ce32591f0ac6c4",
+          "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
+          "source": "The Verge",
+          "title": "Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress",
+          "published_at": "2026-12-02T18:23:07+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "DeepMind: агенты и формальная верификация для поиска быстрых квантовых алгоритмов",
+      "summary": "DeepMind опубликовала материал о поиске более быстрых квантовых алгоритмов с помощью агентов и формальной верификации. Публикация на Hacker News набрала 81 балл и 18 комментариев; конкретные результаты в кратком описании не приведены.",
+      "why_it_matters": "Пример применения агентов к научным задачам с формальной проверкой, но без подтверждённых результатов из текста статьи трудно оценить масштаб.",
+      "id": "82fa3c5da09be292",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "d26eb52e5227ceb03346",
+          "url": "https://news.ycombinator.com/item?id=50731215",
+          "source": "Hacker News · agents",
+          "title": "Finding faster quantum algorithms with agents and formal verification",
+          "published_at": "2026-12-02T16:20:23Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Ким Чен Ын совершил первый государственный визит в Китай",
+      "summary": "Северная Корея и Китай пообещали укрепить связи во время первого государственного визита Ким Чен Ына; по сообщению BBC, Трамп хотел бы встретиться с Ким Чен Ыном, но тот отказывал ему. Итоговых договорённостей в кратком материале не описано.",
+      "why_it_matters": "Визит показывает сближение Пхеньяна и Пекина, что важно для региональной безопасности; конкретные решения пока не раскрыты.",
+      "id": "2e4d9dbacf93fc15",
+      "group": "world",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "f19eeb48ccc940027c75",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "North Korea and China pledged closer ties in Kim's first state visit",
+          "published_at": "2026-12-02T05:04:02+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Великобритания вводит санкции против пяти компаний «Рассвета»",
+      "summary": "Правительство Великобритании объявило санкции против пяти компаний, участвующих в создании российской системы спутниковой связи «Рассвет», которую называют ответом Starlink. Эдвард Милибэнд также заявил, что поддержка Украины остаётся «непоколебимой»; это официальное решение Лондона.",
+      "why_it_matters": "Санкции против подрядчиков спутниковой связи могут затруднить развитие российской альтернативы Starlink.",
+      "id": "a49d300bb7a8c0dd",
+      "group": "world",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "8b745ba878fd782441fe",
+          "url": "https://www.bbc.com/russian/articles/cwdd15p151p9o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News Русская служба",
+          "title": "Британия вводит санкции против фирм, работающих над «русским Старлинком»",
+          "published_at": "2026-12-02T16:58:28+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "6e23c68f9642f8c9e682",
+          "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+          "published_at": "2026-12-02T11:20:30+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2278,
+    "candidates": 99,
+    "selected": 12,
+    "sources_ok": 23,
+    "sources_total": 23
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1437,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 29,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 38,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 77,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 2,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    }
+  ],
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 79466,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 11785,
+    "output_tokens_details": {
+      "thinking_tokens": 8053
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 79466,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 11785,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 79466,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 79466
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  }
+}
