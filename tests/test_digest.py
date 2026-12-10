@@ -575,8 +575,13 @@ class ProviderTests(unittest.TestCase):
             Path(command[command.index('-o')+1]).write_text(json.dumps(response()))
             self.assertIn('read-only',command)
             self.assertIn('shell_tool',command)
+            self.assertEqual(kwargs['env']['CODEX_HOME'], '/isolated/subscription')
+            for name in ('GH_TOKEN', 'GITHUB_TOKEN', 'AUTOMATION_GITHUB_TOKEN', 'TELEGRAM_BOT_TOKEN'):
+                self.assertNotIn(name, kwargs['env'])
             return subprocess.CompletedProcess(command,0,'progress is not JSON','')
-        with patch('digest.providers.subprocess.run',side_effect=execute):
+        with patch.dict('os.environ', {'CODEX_HOME':'/isolated/subscription',
+                'GH_TOKEN':'private', 'GITHUB_TOKEN':'private', 'AUTOMATION_GITHUB_TOKEN':'private',
+                'TELEGRAM_BOT_TOKEN':'private'}), patch('digest.providers.subprocess.run',side_effect=execute):
             self.assertEqual(providers.cli('p',self.schema,'','codex').data,response())
 
     def test_missing_secret_fails_without_network(self):
