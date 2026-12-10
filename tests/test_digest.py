@@ -103,6 +103,55 @@ class PipelineTests(unittest.TestCase):
         key = sha256(chat.lower().encode()).hexdigest()
         return read_json(self.root/'data/deliveries.json')['destinations'][key]
 
+    def test_retrospective_delivery_requires_explicit_selection_and_is_idempotent(self):
+        self.prepare(); issue = generate_issue(self.root)
+        issue.update(provider='openai', retrospective=True)
+        issue['id'] = issue['date'] = datetime.now(timezone.utc).date().isoformat()
+        write_json(self.root/'data/issues'/f"{issue['id']}.json", issue)
+        with patch.dict('os.environ', {'TELEGRAM_BOT_TOKEN':'secret','TELEGRAM_CHAT_ID':'1'}), patch(
+                'digest.publish.post_json', return_value={'ok':True,'result':{'message_id':7}}) as post:
+            deliver(self.root)
+            post.assert_not_called()
+            deliver(self.root, issue_ids=[issue['id']])
+            deliver(self.root, issue_ids=[issue['id']])
+        self.assertEqual(post.call_count, 1)
+        self.assertIn('Ретроспектива', post.call_args.args[1]['text'])
+        self.assertEqual(self.delivery_receipts()[issue['id']]['message_id'], 7)
+
+    def test_explicit_delivery_orders_and_deduplicates_requested_issues(self):
+        self.prepare(); issue = generate_issue(self.root)
+        issue.update(provider='openai', retrospective=True)
+        write_json(self.root/'data/issues/2026-11-23.json', issue)
+        older = {**issue, 'id':'2026-11-22', 'date':'2026-11-22'}
+        write_json(self.root/'data/issues/2026-11-22.json', older)
+        with patch.dict('os.environ', {'TELEGRAM_BOT_TOKEN':'secret','TELEGRAM_CHAT_ID':'1'}), patch(
+                'digest.publish.post_json', return_value={'ok':True,'result':{'message_id':7}}) as post:
+            deliver(self.root, issue_ids=['2026-11-23', '2026-11-22', '2026-11-23'])
+        self.assertEqual(post.call_count, 2)
+        self.assertIn('2026-11-22', post.call_args_list[0].args[1]['text'])
+        self.assertIn('2026-11-23', post.call_args_list[1].args[1]['text'])
+
+    def test_invalid_explicit_selection_fails_before_any_delivery(self):
+        self.prepare(); generate_issue(self.root)
+        with patch('digest.publish.post_json') as post:
+            for selection in ([], ['2026-11-23', 'missing'], ['../state']):
+                with self.assertRaisesRegex(ValueError, 'must exist'):
+                    deliver(self.root, issue_ids=selection)
+        post.assert_not_called()
+
+    def test_explicit_backfill_preserves_uncertain_send_block(self):
+        self.prepare(); issue = generate_issue(self.root)
+        issue.update(provider='openai', retrospective=True)
+        write_json(self.root/'data/issues/2026-11-23.json', issue)
+        key = sha256(b'1').hexdigest()
+        write_json(self.root/'data/deliveries.json', {
+            'destinations':{key:{issue['id']:{'delivery_uncertain':True}}}})
+        with patch.dict('os.environ', {'TELEGRAM_BOT_TOKEN':'secret','TELEGRAM_CHAT_ID':'1'}), patch(
+                'digest.publish.post_json') as post:
+            with self.assertRaisesRegex(RuntimeError, 'uncertain outcome'):
+                deliver(self.root, issue_ids=[issue['id']])
+        post.assert_not_called()
+
     def test_switching_to_channel_sends_once_without_reusing_personal_message(self):
         self.prepare(); issue = generate_issue(self.root)
         issue.update(provider='gemini', date=datetime.now(timezone.utc).date().isoformat())

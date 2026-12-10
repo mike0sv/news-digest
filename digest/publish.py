@@ -100,6 +100,8 @@ def telegram_text(issue, site_url="", instant_view_url=""):
 
     for title_limit, summary_limit in [(160, 140), (110, 70), (100, 0)]:
         parts = [f"<b>Утро · {escape(issue['date'])}</b>"]
+        if issue.get("retrospective"):
+            parts.append("Ретроспектива · восстановленный выпуск; охват источников может быть неполным.")
         if not issue["stories"]:
             parts.append(escape(issue["intro"][:1000]))
         for group in issue["groups"]:
@@ -125,7 +127,15 @@ def telegram_text(issue, site_url="", instant_view_url=""):
     raise ValueError("Telegram message too large; reduce max_stories")
 
 
-def deliver(root):
+def deliver(root, *, issue_ids=None):
+    # Explicit selection is the only way to deliver older or retrospective issues.
+    archived = {path.stem: path for path in issue_files(root)}
+    if issue_ids is not None:
+        if not issue_ids or any(value not in archived for value in issue_ids):
+            raise ValueError("Every requested issue must exist in the archive")
+        selected = sorted(set(issue_ids))
+    else:
+        selected = None
     config = load_config(root)
     if not config.get("telegram", {}).get("enabled"):
         print("Telegram is disabled; issues are published on the website.")
@@ -149,10 +159,11 @@ def deliver(root):
     receipts = all_receipts.setdefault("destinations", {}).setdefault(destination_key, {})
     pages = read_json(root / "data/telegraph.json", {})
     # Do not unexpectedly send an entire old archive when Telegram is first enabled.
-    issues = [read_json(path) for path in issue_files(root) if path.stem[:10] ==
-              datetime.now(ZoneInfo(config["timezone"])).date().isoformat()]
-    for issue in reversed(issues):
-        if issue.get("retrospective"):
+    today = datetime.now(ZoneInfo(config["timezone"])).date().isoformat()
+    issues = ([read_json(archived[value]) for value in selected] if selected is not None else
+              [read_json(archived[value]) for value in sorted(archived) if value[:10] == today])
+    for issue in issues:
+        if issue.get("retrospective") and selected is None:
             continue
         if issue["provider"] == "links" and not config.get("telegram", {}).get("allow_links", False):
             print("::notice::Telegram is waiting for an AI provider; raw feed excerpts are not sent.")

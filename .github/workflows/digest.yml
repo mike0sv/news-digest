@@ -18,6 +18,10 @@ on:
         description: Create an additional edition today
         type: boolean
         default: false
+      deliver_issues:
+        description: 'Explicit archive IDs, comma-separated: deliver existing issues, including retrospectives'
+        type: string
+        default: ''
 permissions:
   contents: read
 concurrency:
@@ -54,6 +58,7 @@ jobs:
           PY
       - name: Prepare source articles
         id: prepare
+        if: inputs.deliver_issues == ''
         env:
           DIGEST_PROVIDER: ${{ vars.DIGEST_PROVIDER }}
           DIGEST_MODEL: ${{ vars.DIGEST_MODEL }}
@@ -180,7 +185,16 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           DIGEST_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
-        run: python -m digest deliver
+          DELIVER_ISSUES: ${{ inputs.deliver_issues }}
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          from digest.publish import deliver
+          requested = os.environ.get('DELIVER_ISSUES', '').strip()
+          issue_ids = [value.strip() for value in requested.split(',')] if requested else None
+          deliver(Path.cwd(), issue_ids=issue_ids)
+          PY
       - name: Save delivery receipt
         if: always()
         run: |

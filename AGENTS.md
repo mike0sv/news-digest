@@ -33,7 +33,9 @@ Generated public issues live in `data/issues/`. `.runtime/` and `site/` are igno
 - Historical issues use explicit publication dates and calendar-day cutoffs. Exclude future
   history, undated discoveries and today's GitHub snapshots. Do not fetch current GOV.UK
   bodies into past issues. Clearly label incomplete retrospective coverage and HN hindsight.
-- Historical runs do not send Telegram messages. A dated run must preserve current state
+- Historical generation and ordinary delivery do not send retrospective Telegram messages.
+  Explicit `deliver --issue ID` / workflow `deliver_issues` may send user-requested backfills,
+  retaining receipts, uncertain-send blocking and a retrospective label. A dated run must preserve current state
   and source health. `--force` is explicit; normal reruns must be idempotent.
 - Daily schedule uses Europe/London directly: 00:49, with morning_hour=0 so the
   application accepts overnight runs. GitHub can omit/delay triggers; do not promise an SLA.

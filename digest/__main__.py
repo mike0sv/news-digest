@@ -14,7 +14,10 @@ def main():
     parser.add_argument("--force", action="store_true", help="Create an additional edition today")
     parser.add_argument("--date", help="Calendar day YYYY-MM-DD; historical runs never send Telegram")
     parser.add_argument("--response-file", type=Path)
+    parser.add_argument("--issue", action="append", help="Explicit archive ID to deliver; repeat for backfill")
     args = parser.parse_args()
+    if args.issue is not None and args.command != "deliver":
+        parser.error("--issue is only supported by deliver")
     root = args.root.resolve()
     try:
         if args.command == "check":
@@ -30,7 +33,7 @@ def main():
             from .instant_view import publish
             publish(root)
         if args.command == "deliver":
-            deliver(root)
+            deliver(root, issue_ids=args.issue)
     except (ValueError, RuntimeError, KeyError, OSError) as error:
         print(f"Digest failed: {error}", file=sys.stderr)
         return 1
