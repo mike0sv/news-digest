@@ -1,0 +1,579 @@
+{
+  "version": 1,
+  "id": "2026-12-10",
+  "date": "2026-12-10",
+  "created_at": "2026-12-10T23:14:05.144599+00:00",
+  "title": "Утренний обзор",
+  "intro": "Claude Code научился продолжать остановленные рабочие процессы, а Codex расширил поток событий для скриптов. Microsoft закрыла уязвимость IIS, которую уже массово используют, и в Израиле приведено к присяге правительство Гади Айзенкота.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Claude Code v2.1.345 возобновляет остановленные рабочие процессы",
+      "summary": "В меню /workflows клавиша p теперь возобновляет остановленный или завершившийся ошибкой процесс, пропуская уже отработавших агентов. После введения ограничений на криптоанализ Claude Code теперь автоматически переключает запросы, отмеченные системой защиты как криптоанализ, с Fable 5.2 на Fable 5.1 или с Opus 5.5 на Opus 5. Для организаций с Anthropic Enterprise Admin Console в /login добавили вход через Workforce Identity для Vertex AI и Microsoft Entra ID для Foundry. В OpenTelemetry появились стоимость и размер контекстного окна каждого запроса.",
+      "why_it_matters": "После сбоя многоагентного процесса можно продолжить работу, сохранив результаты уже завершённых шагов.",
+      "id": "b6ae03f0112aa2ab",
+      "group": "agents",
+      "is_update": true,
+      "important": true,
+      "importance_reason": "Доступное возобновление после сбоя или ручной остановки снижает объём повторной работы в длительных многоагентных задачах.",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-08",
+          "story_id": "28ff0ed24f0bca93",
+          "date": "2026-12-08",
+          "title": "Anthropic ограничила использование Claude для криптоанализа"
+        }
+      ],
+      "sources": [
+        {
+          "id": "9383ff8e5d104f1ef5d3",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+          "source": "Claude Code releases",
+          "title": "v2.1.345",
+          "published_at": "2026-12-10T22:04:55+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Codex 0.176.0 добавил поиск по архиву и события о запуске субагентов",
+      "summary": "Запросы на подтверждение теперь по умолчанию направляются пользователю, а автоматическая проверка доступна через approvals_reviewer. Из обзора Agents можно искать архивные диалоги, просматривать их историю и восстанавливать нужные сессии. Команда codex exec --json теперь сообщает о фазах сообщений и создании субагентов. После переподключения облачные сессии восстанавливают готовые ответы и сообщения из очереди.",
+      "why_it_matters": "Скрипты и интерфейсы поверх codex exec могут отслеживать создание субагентов по явным событиям.",
+      "id": "150c29e151c99b89",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "b96a9d99af8cd62c5e40",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0",
+          "source": "Codex releases",
+          "title": "0.176.0",
+          "published_at": "2026-12-10T19:52:23+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Google представила Gemini Transcribe Live 1 и Gemini Transcribe 1",
+      "summary": "Gemini Transcribe Live 1 рассчитана на потоковое распознавание для голосовых агентов и телефонных звонков с частотой дискретизации 8 кГц, а Gemini Transcribe 1 обрабатывает записи длиной до восьми часов. Google сообщила, что модели будут доступны в приложении Gemini и позволят добавить до 1000 пользовательских терминов.",
+      "why_it_matters": "Для голосовых агентов появилась отдельная модель распознавания, рассчитанная на телефонный звук.",
+      "id": "743f300e7674a530",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "a894a8967ae817681e2b",
+          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+          "source": "The Verge",
+          "title": "Google’s new Gemini transcription models are built right into the app",
+          "published_at": "2026-12-10T19:29:32+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "LangGraph 1.3.2 добавил TranscriptChannel и исправил возобновление подграфов",
+      "summary": "В LangGraph 1.3.2 добавили TranscriptChannel и подключили его к движку Pregel. Релиз исправляет возобновление обработки подграфов и требует langgraph-sdk 0.4.16 или новее. В той же серии релизов вышли пакеты контрольных точек SQLite 3.2.0 и Postgres 3.3.0.",
+      "why_it_matters": "Исправление касается рабочих процессов, которые возобновляют выполнение с вложенными графами.",
+      "id": "84ab44f219ac59df",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "ee9a8cdb09b1aa4daf65",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.2",
+          "source": "LangGraph releases",
+          "title": "langgraph==1.3.2",
+          "published_at": "2026-12-10T17:48:10+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "44f74ecbf70b8d2e1918",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointsqlite%3D%3D3.2.0",
+          "source": "LangGraph releases",
+          "title": "langgraph-checkpoint-sqlite==3.2.0",
+          "published_at": "2026-12-10T17:30:16+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "486359ea70cbadfa43fb",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.0",
+          "source": "LangGraph releases",
+          "title": "langgraph-checkpoint-postgres==3.3.0",
+          "published_at": "2026-12-10T17:27:22+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "35fe5616c6ecc02133d2",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.16",
+          "source": "LangGraph releases",
+          "title": "langgraph-sdk==0.4.16",
+          "published_at": "2026-12-10T17:22:19+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "В тесте Cekura голосовые агенты редко распознавали эмоции по интонации",
+      "summary": "В тесте CK-EQ семь голосовых агентов проходили сценарии со звонками по сценарию, а ответы оценивали люди. По данным Cekura, агенты распознали эмоцию в 100% случаев, когда она была понятна из слов, и в 2% случаев, когда её передавала только интонация.",
+      "why_it_matters": "Для оценки голосовой поддержки полезно отдельно проверять звонки, в которых клиент выражает эмоцию только интонацией.",
+      "id": "e4bfaf72ccb0f093",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "d31d319cf1df35a24baa",
+          "url": "https://news.ycombinator.com/item?id=50840628",
+          "source": "Hacker News · Show HN AI",
+          "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+          "published_at": "2026-12-10T16:47:56Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Google развивает открытый плагин для проектирования и ревью с агентами",
+      "summary": "Репозиторий google/elephant-goldfish-model описывает открытый плагин для проектирования и ревью программного обеспечения с помощью агентов. С 2 декабря счётчик GitHub вырос на 2011 звёзд и достиг 26 589.",
+      "why_it_matters": "",
+      "id": "ba687bc53cec0160",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "bfb98faab773a443fc10",
+          "url": "https://github.com/google/elephant-goldfish-model",
+          "source": "GitHub · emerging agent projects",
+          "title": "google/elephant-goldfish-model",
+          "published_at": "2026-12-10T23:14:05.144599+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Sculta предлагает агентам движок 3D-моделирования на Rust",
+      "summary": "По описанию репозитория, Sculta — движок объёмного моделирования размером 1,2 МБ с поддержкой граничного представления геометрии, командной строкой и MCP-сервером. Авторы позиционируют его как самостоятельную альтернативу запуску Blender без графического интерфейса.",
+      "why_it_matters": "Командная строка и MCP дают два способа встроить построение геометрии в агентский процесс.",
+      "id": "c8d550d2d3b7937e",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "617f33d89aa73eea45bb",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "source": "GitHub · emerging agent projects",
+          "title": "wrong-nebula/sculta",
+          "published_at": "2026-12-10T23:14:05.144599+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Критическую уязвимость Microsoft IIS уже массово используют",
+      "summary": "По данным Ars Technica, десятки групп используют уязвимость CVE-2026-142748 в IIS ASP.NET для проникновения в облачную инфраструктуру, кражи учётных данных и установки вредоносного ПО. Microsoft выпустила исправление, а уязвимость обнаружила Searchlight Security, которая применяла модели OpenAI Daybreak при проверке безопасности IIS.",
+      "why_it_matters": "Для организаций с затронутыми сервисами IIS исправление закрывает уязвимость, которую уже используют для успешных вторжений.",
+      "id": "3ef44f191488608d",
+      "group": "technology",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "Ars Technica сообщает об успешных вторжениях в инфраструктуру организаций на фоне массовой эксплуатации уязвимости с оценкой 9,8 из 10.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "298dab46f33e680a31dd",
+          "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+          "source": "Ars Technica",
+          "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+          "published_at": "2026-12-10T21:02:53+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia намерена сохранять право собственности на системы для региональных облаков",
+      "summary": "На фоне дела о поставках чипов через Megaspeed Дженсен Хуанг сообщил в подготовленных показаниях Конгрессу, что Nvidia намерена сохранять право собственности на системы, которые поставляет региональным облачным провайдерам. По его словам, это лишит провайдеров возможности перепродавать оборудование и позволит Nvidia видеть, где находятся системы и кто ими пользуется.",
+      "why_it_matters": "Новая схема меняет условия поставок для региональных провайдеров и оставляет контроль за дальнейшей передачей систем у Nvidia.",
+      "id": "e18722029a240ff6",
+      "group": "technology",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-09",
+          "story_id": "0631493d95623281",
+          "date": "2026-12-09",
+          "title": "В США начали преследование троих обвиняемых в поставках чипов Nvidia в Китай"
+        }
+      ],
+      "sources": [
+        {
+          "id": "b9382a098cc3bf6a4ce4",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "source": "The Verge",
+          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+          "published_at": "2026-12-10T21:28:16+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "В пограничных системах шести стран обнаружили уязвимости, открывавшие доступ к паспортным данным",
+      "summary": "Исследователь Итон Звир сообщил, что уязвимости в пограничных системах шести стран открывали доступ к персональным данным миллионов людей и позволяли менять визовые решения. По его отчёту, уязвимости во всех затронутых системах устранены.",
+      "why_it_matters": "Сбой затронул и конфиденциальность паспортных данных, и целостность визовых решений.",
+      "id": "00fbbf002062385e",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "bf48d9be6062696d9a77",
+          "url": "https://meduza.io/news/2026/12/10/v-sistemah-pogrankontrolya-shesti-stran-nashli-krupnuyu-uyazvimost-v-otkrytom-dostupe-okazalis-pasporta-sema-altmana-billa-geytsa-printsa-garri-i-megan",
+          "source": "Медуза",
+          "title": "В системах пограничного контроля шести стран нашли крупную уязвимость. В открытом доступе оказались паспорта Сэма Альтмана, Билла Гейтса, принца Гарри и Меган Маркл",
+          "published_at": "2026-12-10T19:17:12+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Гади Айзенкот сменил Биньямина Нетаниягу на посту премьера Израиля",
+      "summary": "Кнессет выразил доверие новому коалиционному правительству Гади Айзенкота 58 голосами против 50, после чего кабинет привели к присяге. Блок Айзенкота располагает 54 местами при 61, необходимом для парламентского большинства, а Нетаниягу в новый кабинет не вошёл.",
+      "why_it_matters": "Правительство сменилось в условиях продолжающейся войны, и у блока нового премьера 54 места из 120.",
+      "id": "474b0f448ed98361",
+      "group": "world",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "Вступление нового кабинета в должность завершило премьерство Нетаниягу и передало руководство страной во время войны правительству без собственного парламентского большинства.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "f54c26acd62216238be7",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+          "published_at": "2026-12-10T21:51:00+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "0e46eed9c0b9dab7464c",
+          "url": "https://meduza.io/news/2026/12/10/gadi-ayzenkot-stal-novym-premierom-izrailya-netaniyagu-v-pravitelstve-ne-budet",
+          "source": "Медуза",
+          "title": "Гади Айзенкот стал новым премьером Израиля. Нетаниягу в правительстве не будет",
+          "published_at": "2026-12-10T20:29:11+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "63abec0287f9bab9c313",
+          "url": "https://www.bbc.com/russian/articles/c6lyw8nvr4r3o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News Русская служба",
+          "title": "В Израиле — новое правительство. Гади Айзенкот сменил Биньямина Нетаньяху на посту премьер-министра",
+          "published_at": "2026-12-10T20:22:40+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "a4c1fe422e9e7ade101c",
+          "url": "https://news.ycombinator.com/item?id=50844068",
+          "source": "Hacker News · top stories",
+          "title": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
+          "published_at": "2026-12-10T20:38:34Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Великобритания ввела визовые меры в отношении Эритреи",
+      "summary": "UK Visas and Immigration обновила руководство по рассмотрению заявлений на гостевые визы в связи с введением визовых мер в отношении Эритреи. Опубликованная выдержка не раскрывает содержание мер.",
+      "why_it_matters": "",
+      "id": "f61b5f7013c3eecb",
+      "group": "uk",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "258dd0f27b6bc8b5381a",
+          "url": "https://www.gov.uk/government/publications/visit-guidance",
+          "source": "UK Visas and Immigration",
+          "title": "Guidance: Visit: caseworker guidance",
+          "published_at": "2026-12-10T15:03:55+00:00",
+          "text_kind": "page"
+        }
+      ]
+    },
+    {
+      "title": "Просроченные BRP больше не принимают для продления пребывания по украинской схеме",
+      "summary": "UK Visas and Immigration сообщила в двух обновлённых руководствах, что просроченные биометрические карты ВНЖ (BRP) больше нельзя использовать при подаче заявления по программе Ukraine Permission Extension.",
+      "why_it_matters": "",
+      "id": "bbe175911985fa55",
+      "group": "uk",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "a10e80c6b756a00da8cb",
+          "url": "https://www.gov.uk/guidance/ukrainian-nationals-in-the-uk-visa-support",
+          "source": "UK Visas and Immigration",
+          "title": "Ukrainian nationals in the UK: visa support",
+          "published_at": "2026-12-10T15:40:27+00:00",
+          "text_kind": "page"
+        },
+        {
+          "id": "efda9c5be6e90a800510",
+          "url": "https://www.gov.uk/guidance/support-for-family-members-of-british-nationals-in-ukraine-and-ukrainian-nationals-in-ukraine-and-the-uk",
+          "source": "UK Visas and Immigration",
+          "title": "UK visa support for Ukrainian nationals",
+          "published_at": "2026-12-10T15:40:16+00:00",
+          "text_kind": "page"
+        }
+      ]
+    },
+    {
+      "title": "Киев сообщил о трёхсторонних переговорах по новой гуманитарной миссии",
+      "summary": "По словам украинского омбудсмена Дмитрия Лубинца, Украина, Россия и США обсуждают гуманитарную миссию в двух населённых пунктах в Херсонской и Запорожской областях, и Киев ждёт подтверждения от российской стороны. В конце октября в ходе предыдущей миссии из Олешек эвакуировали несколько сотен человек.",
+      "why_it_matters": "Если стороны договорятся, миссия может распространить опыт эвакуации из Олешек ещё на два населённых пункта.",
+      "id": "47f804df752582c4",
+      "group": "peace",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "764de4a8c005eb40a874",
+          "url": "https://meduza.io/news/2026/12/10/rossiya-ukraina-i-ssha-obsuzhdayut-novuyu-gumanitarnuyu-missiyu-v-hersonskoy-i-zaporozhskoy-oblastyah-zayavil-ukrainskiy-ombudsmen",
+          "source": "Медуза",
+          "title": "Россия, Украина и США обсуждают новую гуманитарную миссию в Херсонской и Запорожской областях, заявил украинский омбудсмен",
+          "published_at": "2026-12-10T18:02:55+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2301,
+    "candidates": 100,
+    "selected": 14,
+    "sources_ok": 23,
+    "sources_total": 23
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1457,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 36,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 38,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 71,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 1,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    }
+  ],
+  "usage": {}
+}

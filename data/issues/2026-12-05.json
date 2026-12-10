@@ -1,0 +1,318 @@
+{
+  "version": 1,
+  "id": "2026-12-05",
+  "date": "2026-12-05",
+  "created_at": "2026-12-05T23:59:59.999999+00:00",
+  "title": "Утренний обзор",
+  "intro": "Datasette показала, как агент исследует данные в SQLite и аннотирует графики. Автор GitVolt 2.0 рассказал, как использовал субагентов при переносе интерфейса и сколько стоила разработка, а OpenAI и Anthropic назвали новый срок перехода на постквантовую криптографию.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Datasette Agent доступен в превью для анализа данных SQLite",
+      "summary": "Саймон Уиллисон показал, как Datasette Agent исследует данные в SQLite и через Datasette Charts добавляет к графику аннотации, объясняющие пробел в данных. Превью можно попробовать после входа через GitHub. В сопутствующей версии datasette-llm 0.2a0 стандартные команды LLM, включая настройку API-ключей, доступны через подкоманду datasette llm.",
+      "why_it_matters": "В превью можно проверить, как агент справляется с исследованием таблиц и пояснением графиков.",
+      "id": "8f455682db3563fa",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "457c231f24523e069138",
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+          "source": "Simon Willison",
+          "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+          "published_at": "2026-12-05T23:57:34+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "28dabc43588392fb680b",
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+          "source": "Simon Willison",
+          "title": "datasette-llm 0.2a0",
+          "published_at": "2026-12-05T23:12:52+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "GitVolt 2.0 перешёл на GPUI с проверкой интерфейса субагентами",
+      "summary": "Автор GitVolt 2.0 перевёл Git-клиент с Tauri и CEF на GPUI и использовал группы субагентов Haiku для сравнения старого и нового интерфейсов. По его словам, для выявления мелких различий в поведении потребовалось много ручного тестирования. За весь проект автор насчитал 27,7 млрд токенов, оценил их в $8,9 тыс. по тарифам API и сообщил, что фактически потратил около $185 на подписки.",
+      "why_it_matters": "Кейс показывает, какую часть проверки интерфейса автор поручил субагентам и где сохранилась ручная работа.",
+      "id": "86b9a6a1e5465495",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "e632fbd56efa56a004cf",
+          "url": "https://news.ycombinator.com/item?id=50771404",
+          "source": "Hacker News · Show HN AI",
+          "title": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
+          "published_at": "2026-12-05T08:17:20Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Mistral продвигает Vibe как агента для больших кодовых баз",
+      "summary": "Mistral позиционирует Vibe как агента для работы с крупными кодовыми базами. Обсуждение страницы продукта на Hacker News набрало 489 баллов и 170 комментариев, а краткая публикация не раскрывает конкретных возможностей или результатов на больших репозиториях.",
+      "why_it_matters": "",
+      "id": "c7d1905d1cbff0f7",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "fb85f7578359e00ff222",
+          "url": "https://news.ycombinator.com/item?id=50774578",
+          "source": "Hacker News · AI coding",
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "published_at": "2026-12-05T15:38:36Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI и Anthropic ускорили переход своих систем на постквантовую криптографию",
+      "summary": "После совместного призыва восьми компаний ускорить переход OpenAI и Anthropic объявили, что перенесли собственную миграцию с горизонта нескольких лет на первое полугодие 2027 года и планируют завершить её раньше для критических систем. Компании сообщили, что независимо обнаружили слабости в используемой в интернете криптографии при испытаниях ещё не выпущенных моделей, и заявили, что находки не затрагивают постквантовые стандарты NIST.",
+      "why_it_matters": "",
+      "id": "8ac2ec6efe37f01e",
+      "group": "technology",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-03",
+          "story_id": "3e41fbe2bc8d5a80",
+          "date": "2026-12-03",
+          "title": "Восемь технологических компаний призвали к переходу на постквантовое шифрование"
+        }
+      ],
+      "sources": [
+        {
+          "id": "eabf53011189aa8c5560",
+          "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+          "source": "Simon Willison",
+          "title": "Quoting Joint statement from OpenAI and Anthropic",
+          "published_at": "2026-12-05T18:13:53+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "4f74d0be62886077cb1d",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "source": "OpenAI News",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "published_at": "2026-12-05T09:00:00+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "4dc1b7a8c0508de0bbda",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "Anthropic News",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "published_at": "2026-12-05T00:00:00+00:00",
+          "text_kind": "page"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2231,
+    "candidates": 25,
+    "selected": 4,
+    "sources_ok": 21,
+    "sources_total": 21
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 63,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 96,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 92,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 97,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 92,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1457,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 36,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 38,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 90,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 4,
+      "error": null
+    }
+  ],
+  "usage": {},
+  "retrospective": true,
+  "coverage_note": "Ретроспектива по сохранившимся публикациям с датами. Ленты могут быть неполными; HN-баллы отражают внимание на момент сбора. Тексты могли получить последующие правки. Это не точная копия утреннего выпуска того дня."
+}

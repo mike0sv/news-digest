@@ -1,0 +1,358 @@
+{
+  "version": 1,
+  "id": "2026-12-03",
+  "date": "2026-12-03",
+  "created_at": "2026-12-03T23:59:59.999999+00:00",
+  "title": "Утренний обзор",
+  "intro": "Claude Code расширил возможности облачных сессий и удалённого управления агентами, а Google представила превью изменений инструкций и инструментов в Gemini API прямо по ходу диалога. В выпуске также есть опыт параллельной работы агентов в нескольких репозиториях и совместный призыв восьми компаний перейти на постквантовую криптографию.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Claude Code v2.1.335 и v2.1.336 расширили возможности облачных сессий",
+      "summary": "В v2.1.335 облачные сессии научились загружать плагины и моды из .claude/skills репозитория, а пользователи платных планов получили возможность добавлять удалённые MCP-серверы как коннекторы claude.ai из терминала. Команда /claude-api harness-audit ищет в коде харнесса решения, рассчитанные на старые модели, и предлагает изменения в виде diff. В v2.1.336 через Remote Control можно отвечать на запросы разрешений от агентов, работающих в том же процессе, а для фоновых shell-команд в Agent SDK и облачных сессиях появился настраиваемый тайм-аут. Обе версии исправляют случаи, когда остановленная работа повторно запускалась после перезапуска сессии.",
+      "why_it_matters": "Облачные сессии могут подхватывать плагины проекта из репозитория, а запросы разрешений от агентов можно обрабатывать удалённо.",
+      "id": "499d7db8a8f52797",
+      "group": "agents",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "Поддержка плагинов и модов из репозитория переносит часть настроек агентской разработки в облачные сессии, а удалённые подтверждения расширяют управление работающими агентами.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "97276f5c115fb4dadad9",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+          "source": "Claude Code releases",
+          "title": "v2.1.335",
+          "published_at": "2026-12-03T00:17:36+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "56d181441129aabe729d",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+          "source": "Claude Code releases",
+          "title": "v2.1.336",
+          "published_at": "2026-12-03T20:16:11+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Gemini API представил превью изменения инструкций и инструментов по ходу диалога",
+      "summary": "Google анонсировала предварительную версию функции, позволяющей менять инструкции и инструменты в ходе разговора в Gemini API. В анонсе не указаны поддерживаемые модели и условия доступа.",
+      "why_it_matters": "Приложение сможет менять доступные агенту инструменты при переходе к следующему этапу задачи в рамках одного диалога.",
+      "id": "b0d5eee0ebe7e651",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "75e5dd0c4a7c72c11966",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "source": "Google AI",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "published_at": "2026-12-03T18:00:00+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Meta создаёт отдельные наборы Git worktree для задач в нескольких репозиториях",
+      "summary": "Автор открытого инструмента Meta представил его новую версию на Rust, которая создаёт изолированные наборы Git worktree только для репозиториев, затронутых задачей. По словам автора, команда ежедневно использует Meta примерно со 110 вложенными репозиториями и запускает десятки агентов в отдельных наборах worktree.",
+      "why_it_matters": "Несколько агентов могут параллельно работать над изменениями в разных сочетаниях репозиториев, сохраняя для каждого репозитория собственные права доступа и CI.",
+      "id": "19c888bf840f18f7",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "75d6cfc0b3f877be0101",
+          "url": "https://news.ycombinator.com/item?id=50746858",
+          "source": "Hacker News · agents",
+          "title": "Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust",
+          "published_at": "2026-12-03T15:07:59Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Intuit и OpenAI представили NightFalcon для расследований в сфере безопасности",
+      "summary": "По сообщению OpenAI, NightFalcon использует данные о рабочих процессах Intuit для автоматизации расследований и подготовки рекомендаций по устранению проблем. Компания не привела показателей эффективности системы.",
+      "why_it_matters": "",
+      "id": "6eddf2e803cbd46f",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "4cb875fa8c036c79f5f0",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "source": "OpenAI News",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "published_at": "2026-12-03T14:00:00+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "ArkType 3.0 добавил предварительную компиляцию валидаторов TypeScript",
+      "summary": "В ArkType 3.0 появился опциональный этап сборки @ark/aot, который компилирует схемы в JavaScript. По внутренним тестам автора, полученный код выполняет валидацию в 15 раз быстрее Zod 4, а агенты обычно справлялись с миграцией с первой попытки.",
+      "why_it_matters": "Это пример того, как автор библиотеки использует агентов для миграции на новый этап сборки.",
+      "id": "89cc38ff20feb5c7",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "6d7a9c23ec902ac1ca05",
+          "url": "https://news.ycombinator.com/item?id=50749041",
+          "source": "Hacker News · agents",
+          "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+          "published_at": "2026-12-03T17:15:40Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Восемь технологических компаний призвали к переходу на постквантовое шифрование",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI и Oracle выступили с совместным заявлением о переходе на постквантовую криптографию. Глава Cloudflare Мэттью Принс назвал переход срочным и сослался на брифинг, подробности которого публично не раскрыл.",
+      "why_it_matters": "",
+      "id": "3e41fbe2bc8d5a80",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "992686e9c7cda3b9c947",
+          "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+          "source": "Simon Willison",
+          "title": "Quoting Matthew Prince",
+          "published_at": "2026-12-03T05:06:41+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Казахстан вернул не менее 15 граждан из российских частей и зоны боевых действий",
+      "summary": "По данным Би-би-си, за два месяца Казахстан добился возвращения как минимум 15 своих граждан из российских воинских частей и зоны боевых действий и продолжает работу по возвращению людей, которых принуждали подписывать контракты. Кыргызстан направил Москве ноту с требованием вернуть своего гражданина из воронежской части, куда, по словам родственников, его доставили принудительно.",
+      "why_it_matters": "Две страны добиваются через официальные каналы возвращения своих граждан из российских воинских частей.",
+      "id": "2446e95a66cc9d71",
+      "group": "russia",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "f67f392497e098fdabce",
+          "url": "https://www.bbc.com/russian/articles/cw5y1qjd34zno?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News Русская служба",
+          "title": "«Поехал работать охранником». Казахстан и Кыргызстан начали требовать от Москвы вернуть их граждан с войны",
+          "published_at": "2026-12-03T04:34:29+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 1844,
+    "candidates": 27,
+    "selected": 7,
+    "sources_ok": 20,
+    "sources_total": 21
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": false,
+      "count": 0,
+      "error": "RuntimeError"
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 16,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 12,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1457,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 36,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 38,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 90,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 8,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 2,
+      "error": null
+    }
+  ],
+  "usage": {},
+  "retrospective": true,
+  "coverage_note": "Ретроспектива по сохранившимся публикациям с датами. Ленты могут быть неполными; HN-баллы отражают внимание на момент сбора. Тексты могли получить последующие правки. Это не точная копия утреннего выпуска того дня."
+}

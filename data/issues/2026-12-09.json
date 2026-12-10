@@ -1,0 +1,486 @@
+{
+  "version": 1,
+  "id": "2026-12-09",
+  "date": "2026-12-09",
+  "created_at": "2026-12-09T23:59:59.999999+00:00",
+  "title": "Утренний обзор",
+  "intro": "Codex научился запускать и возобновлять облачные задачи из скриптов, а Google AI Ultra открыл доступ к Gemini 4 в семи сторонних агентах. Новая альфа OpenAI Agents SDK убрала лимит вызовов модели по умолчанию. ФРС США повысила ставку, а NASA завершило миссию Mars Odyssey после 25 лет работы.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Codex 0.175.0 добавил запуск облачных задач из скриптов",
+      "summary": "Команда codex exec --cloud запускает облачные задачи, возобновляет существующие облачные сессии и передаёт результаты потоком в JSON. Команда /diff теперь показывает подготовленные, неподготовленные и неотслеживаемые изменения во всём Git worktree даже при вызове из подпапки. Плагины могут объявлять хуки в plugin.json с существующим механизмом подтверждения. Прежние команды codex cloud и codex apply удалены.",
+      "why_it_matters": "Внешний оркестратор может запускать облачную работу, продолжать её в той же сессии и обрабатывать результаты программно.",
+      "id": "f2c3a114d8e9cece",
+      "group": "agents",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "Стабильный релиз даёт скриптам полноценную точку входа для запуска и возобновления облачных задач с машиночитаемым выводом.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "ef941f27734bd4e9bad5",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+          "source": "Codex releases",
+          "title": "0.175.0",
+          "published_at": "2026-12-09T01:53:45+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Google AI Ultra даёт доступ к Gemini 4 в семи сторонних агентах",
+      "summary": "После появления pull request о поддержке планов Google AI в Pi компания официально перечислила инструменты, в которых подписчики Google AI Ultra могут использовать Gemini 4. В список вошли Amp Code, fx от Vercel, Hermes Agent, omp, OpenClaw, OpenCode и Pi.",
+      "why_it_matters": "Подписчики Ultra получают доступ к Gemini 4 прямо в поддерживаемых инструментах, которыми уже пользуются.",
+      "id": "396bcc21b9b2a160",
+      "group": "agents",
+      "is_update": true,
+      "important": true,
+      "importance_reason": "Google открыла доступ к модели по действующей подписке сразу в семи сторонних агентах.",
+      "previous_stories": [
+        {
+          "issue_id": "2026-11-29",
+          "story_id": "386887f87d3816e6",
+          "date": "2026-11-29",
+          "title": "Google добавляет официальную поддержку планов Google AI в агента Pi"
+        }
+      ],
+      "sources": [
+        {
+          "id": "24af17d4f6e9c01a9376",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "source": "Google AI",
+          "title": "Try your Google AI Ultra plan in eligible coding agents",
+          "published_at": "2026-12-09T22:30:00+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "c03ccc8a252d69000705",
+          "url": "https://news.ycombinator.com/item?id=50830140",
+          "source": "Hacker News · AI coding",
+          "title": "Google AI Ultra plan in eligible coding agents",
+          "published_at": "2026-12-09T22:38:06Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI Agents SDK v1.0.0-alpha.6 добавил выбор провайдера для каждого агента",
+      "summary": "После появления управления запущенными шагами в alpha.5 новая версия позволяет назначать провайдера каждому агенту и использовать учётную запись ChatGPT для локального запуска. Историю можно хранить через Responses API или импортировать текстовый диалог из Classic SQLite. Вместо прежнего лимита в 10 вызовов модели на запуск в ветке v1 по умолчанию теперь действует max_turns=None. При включённом Guardian каждый вызов подключённого MCP-инструмента, включая операции чтения, по умолчанию проходит отдельную проверку с дополнительным запросом к модели.",
+      "why_it_matters": "Без явного лимита повторяющиеся вызовы инструментов или передачи задачи между агентами могут продолжать увеличивать расходы.",
+      "id": "1bc2412f5b783b2b",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-07",
+          "story_id": "91e35752c81dbdec",
+          "date": "2026-12-07",
+          "title": "OpenAI Agents SDK v1.0.0-alpha.5 расширил управление запущенными агентами"
+        }
+      ],
+      "sources": [
+        {
+          "id": "cfc2143870a368b919d7",
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6",
+          "source": "OpenAI Agents SDK",
+          "title": "OpenAI Agents SDK v1.0.0-alpha.6",
+          "published_at": "2026-12-09T05:58:13+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Claude Code v2.1.341 исправил перезапуск фоновых задач и регрессию Vertex",
+      "summary": "Версия v2.1.341 исправляет регрессию v2.1.340, при которой Vertex отклонял запросы с учётными данными, указывающими на собственный сервис токенов. Фоновые сессии после перезапуска больше не должны повторять первый запрос или вызов инструмента, а задачи по расписанию — дублироваться между сессиями. Облачный /code-review теперь учитывает REVIEW.md репозитория, а параметр customHeadersHelper позволяет добавлять к запросам заголовки с короткоживущими токенами для шлюза.",
+      "why_it_matters": "Исправления уменьшают риск повторного выполнения фоновых операций и возвращают правила репозитория в облачное ревью.",
+      "id": "331763142600c040",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-08",
+          "story_id": "9216c544f45887f8",
+          "date": "2026-12-08",
+          "title": "Claude Code v2.1.340 перенёс управление приложениями macOS в фон"
+        }
+      ],
+      "sources": [
+        {
+          "id": "4c4af2f7b88d62ce61c9",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+          "source": "Claude Code releases",
+          "title": "v2.1.341",
+          "published_at": "2026-12-09T20:25:55+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Datasette Agent подключил локальные модели через llama.cpp",
+      "summary": "Альфа-плагин datasette-llama-server 0.1a0 добавляет в Datasette интерфейс для установки и выбора локальных моделей GGUF. Для macOS вышел пакет datasette-llama-server-mac 1.1.1a0 со встроенным бинарником llama-server. Саймон Уиллисон показал анализ данных и построение панели в Datasette Apps с моделями Qwen 3.5 4B (2,7 ГБ) и Qwen 4 35B-A3B (58,8 ГБ).",
+      "why_it_matters": "После установки модели весь показанный процесс от анализа данных до построения панели может работать офлайн.",
+      "id": "664bc24f283da863",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "bdc4caaf08bc9b9b9f25",
+          "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+          "source": "Simon Willison",
+          "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+          "published_at": "2026-12-09T23:56:27+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "1bbd1bbba6b6a80ed1a4",
+          "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+          "source": "Simon Willison",
+          "title": "datasette-llama-server-mac 1.1.1a0",
+          "published_at": "2026-12-09T22:58:54+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "8e1f3261dca77971c98b",
+          "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+          "source": "Simon Willison",
+          "title": "datasette-llama-server 0.1a0",
+          "published_at": "2026-12-09T22:49:53+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI Agents SDK v0.27.0 добавил идентификаторы вызовов в события Realtime",
+      "summary": "События начала и окончания вызова инструмента в Realtime теперь содержат идентификатор вызова. Обработчики трассировки могут отдельно включить получение идентификаторов вызовов функций. Релиз также исправляет закрытие последовательных MCP-подключений после повторной попытки и работу HTTP-сессий после перенаправления в пределах того же источника.",
+      "why_it_matters": "По идентификатору можно сопоставить начало и окончание конкретного вызова инструмента в журнале.",
+      "id": "c6ed12230e4dc30b",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "ef488c591331a9f81377",
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
+          "source": "OpenAI Agents SDK",
+          "title": "v0.27.0",
+          "published_at": "2026-12-09T18:22:19+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Разработчик выпустил открытое геометрическое ядро, созданное с помощью coding-агентов",
+      "summary": "Автор за год разработал на TypeScript геометрическое ядро для архитектурного проектирования и опубликовал его под Apache 2.0. Оно работает в браузере и Node, строит точные поверхности и позволяет разворачивать подходящие формы в плоские выкройки. К ядру прилагаются модуль импорта и экспорта STEP и MCP-сервер. По словам автора, он сам принимал проектные решения, а агенты помогали ему сопровождать код и справляться с объёмом тестирования.",
+      "why_it_matters": "",
+      "id": "3ee5ae3c634f42c5",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "2f04620ff5e13fe501c4",
+          "url": "https://news.ycombinator.com/item?id=50822260",
+          "source": "Hacker News · Show HN AI",
+          "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+          "published_at": "2026-12-09T13:21:22Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "ФРС США повысила ставку и допустила дальнейшие повышения в 2027 году",
+      "summary": "По сообщению BBC, Федеральная резервная система США повысила процентную ставку и дала понять, что в 2027 году вероятны дальнейшие повышения.",
+      "why_it_matters": "Решение влияет на стоимость заимствований в США и на ожидания по долларовым ставкам.",
+      "id": "2691999c877b5831",
+      "group": "world",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "ФРС изменила стоимость краткосрочного фондирования в долларах и обозначила возможность дальнейшего ужесточения денежной политики.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "fb4b58c9cacd627e1830",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "published_at": "2026-12-09T21:02:37+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "NASA завершило 25-летнюю миссию Mars Odyssey",
+      "summary": "Наземная команда отправила Mars Odyssey команду завершения миссии после падения давления в баках, указывавшего на скорое исчерпание топлива. За 25 лет аппарат обнаружил обширные залежи льда у марсианских полюсов и служил ретранслятором связи между Землёй и марсоходами.",
+      "why_it_matters": "",
+      "id": "dc6b466981f8d371",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "850204c7f1439894e47d",
+          "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+          "source": "Ars Technica",
+          "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+          "published_at": "2026-12-09T23:04:03+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Google построит свой первый квантовый компьютер на площадке заказчика в MIT",
+      "summary": "Google и MIT заключили соглашение о размещении квантового компьютера в новой лаборатории Quantum Systems Laboratory. Google начнёт монтаж в 2027 году и рассчитывает запустить систему в 2028-м, после чего будет её эксплуатировать и обслуживать.",
+      "why_it_matters": "Впервые Google разместит собственную квантовую систему на площадке заказчика за пределами своих лабораторий.",
+      "id": "1e43c328e8a98bad",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "8929f90f1c57e8480fee",
+          "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
+          "source": "Ars Technica",
+          "title": "Google will spin up quantum computer at MIT in 2028",
+          "published_at": "2026-12-09T20:36:12+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "В США начали преследование троих обвиняемых в поставках чипов Nvidia в Китай",
+      "summary": "После слушаний в Конгрессе о возможной переправке чипов Nvidia в Китай американские прокуроры начали уголовное преследование троих мужчин, которых обвиняют в содействии таким поставкам через Megaspeed и другие компании. По данным Ars Technica, Минюст США ссылается на рассекреченную переписку и утверждает, что речь идёт о схеме на миллиарды долларов.",
+      "why_it_matters": "Обвинения дают конкретное представление о масштабе поставок, которые прокуратура считает нарушением экспортного контроля США.",
+      "id": "0631493d95623281",
+      "group": "technology",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-11-30",
+          "story_id": "ef24b42a59775d60",
+          "date": "2026-11-30",
+          "title": "Nvidia: Хуанг и юрист компании будут давать показания Конгрессу на этой неделе"
+        }
+      ],
+      "sources": [
+        {
+          "id": "602e2687e6bc14b6be18",
+          "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+          "source": "Ars Technica",
+          "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+          "published_at": "2026-12-09T21:15:28+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2267,
+    "candidates": 68,
+    "selected": 11,
+    "sources_ok": 21,
+    "sources_total": 21
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 93,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 99,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 99,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 94,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1457,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 36,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 38,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 74,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 6,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 7,
+      "error": null
+    }
+  ],
+  "usage": {},
+  "retrospective": true,
+  "coverage_note": "Ретроспектива по сохранившимся публикациям с датами. Ленты могут быть неполными; HN-баллы отражают внимание на момент сбора. Тексты могли получить последующие правки. Это не точная копия утреннего выпуска того дня."
+}

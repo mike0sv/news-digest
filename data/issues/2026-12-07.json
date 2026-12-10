@@ -1,0 +1,394 @@
+{
+  "version": 1,
+  "id": "2026-12-07",
+  "date": "2026-12-07",
+  "created_at": "2026-12-07T23:59:59.999999+00:00",
+  "title": "Утренний обзор",
+  "intro": "Cursor открыл совместное управление облачными агентами, Claude Code расширил возможности Code Mode, а новая альфа OpenAI Agents SDK добавила управление уже запущенными шагами. На моделях Cohere Transcribe 2 Уиллисон показал, как агент собрал живую расшифровку речи поверх модели, рассчитанной на готовые аудиофрагменты.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Cursor открыл совместное управление Cloud Agents",
+      "summary": "Коллеги могут добавлять контекст и менять ход работы уже запущенного агента через @Build в Slack и Microsoft Teams или @cursor в pull request на GitHub. Агент запускается под командной сервисной учётной записью, а авторизация, авторство коммитов и расходы привязаны к участнику, который направляет работу. Для совместного управления требуются включённые Team Followups, членство в одной команде Cursor и собственный доступ к репозиторию. Личные секреты, файлы и навыки в такой сеанс не загружаются.",
+      "why_it_matters": "Коллеги могут подхватить одну и ту же агентскую задачу в ходе исполнения с учётом прав каждого участника.",
+      "id": "19efc8cd67eea460",
+      "group": "agents",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "Совместное управление уже доступно в рабочих обсуждениях и pull request, с разграничением доступа и учётом расходов по участникам.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "e905cdda43e51be50f06",
+          "url": "https://cursor.com/changelog/multiplayer-slack",
+          "source": "Cursor changelog",
+          "title": "Multiplayer Agents Everywhere you Work",
+          "published_at": "2026-12-07T00:00:00+00:00",
+          "text_kind": "page"
+        }
+      ]
+    },
+    {
+      "title": "Claude Code v2.1.339 добавил Remote Control и фоновые задачи в Code Mode",
+      "summary": "В Code Mode теперь доступны Remote Control, /background и /fork, а в сеансах Remote Control можно смотреть вывод команд по мере выполнения. Haiku 5.5 появился в меню /model на Bedrock, Vertex и Foundry. Релиз исправил ошибочное удаление Git worktree с недавно сохранённой работой или активным workflow, а также пропуски и лишние запуски задач по расписанию.",
+      "why_it_matters": "Длительную задачу в Code Mode можно отправить в фон, а вывод её команд проверять удалённо.",
+      "id": "188d8f0663f419da",
+      "group": "agents",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "Релиз добавил в Code Mode доступные функции фонового и удалённого управления, а также устранил сценарии удаления рабочих деревьев с активной или недавно сохранённой работой.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "03ca4b746f60414a380c",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+          "source": "Claude Code releases",
+          "title": "v2.1.339",
+          "published_at": "2026-12-07T21:23:46+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI Agents SDK v1.0.0-alpha.5 расширил управление запущенными агентами",
+      "summary": "После проверки финального ответа по JSON Schema в alpha.4 новая альфа позволяет передать модель Pydantic и получить типизированный результат. Приложение может направлять уже запущенный шаг по его ID, остановить его после завершения текущих вызовов инструментов или отключить чтение потока, оставив шаг выполняться. SDK поддерживает передачу диалога именованному агенту и возобновление ожидающего подтверждения локального инструмента после перезапуска воркера. Пакеты с Codex 0.172.0 опубликованы в GitHub Releases.",
+      "why_it_matters": "Приложение может вмешиваться в длительный запуск и восстанавливать ожидающее подтверждение при перезапуске воркера.",
+      "id": "91e35752c81dbdec",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-04",
+          "story_id": "ac8dbc4ef350c314",
+          "date": "2026-12-04",
+          "title": "OpenAI Agents SDK v1.0.0-alpha.4 добавил проверку ответов и контрольные точки в Redis"
+        }
+      ],
+      "sources": [
+        {
+          "id": "bbbe8319271c751136d0",
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
+          "source": "OpenAI Agents SDK",
+          "title": "OpenAI Agents SDK v1.0.0-alpha.5",
+          "published_at": "2026-12-07T19:05:24+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Cohere выпустила Transcribe 2, а Уиллисон собрал с Claude Code живую расшифровку",
+      "summary": "Cohere выпустила две модели распознавания речи под Apache 2.0, полноразмерную на 4,32 ГБ и Nano на 933 МБ. Саймон Уиллисон использовал Claude Opus 5.5 через Remote Control, чтобы собрать веб-приложение для записи и расшифровки аудио. Приложение имитирует потоковое распознавание, повторно обрабатывая растущий фрагмент до 20 секунд, поэтому уже показанные слова могут меняться.",
+      "why_it_matters": "Эксперимент показал, как получить вывод по мере речи от модели без потокового режима, с повторной обработкой аудио и возможной правкой уже выведенных слов.",
+      "id": "1094e80b4862f7b4",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "8968235e411dff2d9ee3",
+          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+          "source": "Simon Willison",
+          "title": "A web app for running live transcription through Cohere Transcribe 2",
+          "published_at": "2026-12-07T21:46:56+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "fa99cfc6320a867ea5f7",
+          "url": "https://news.ycombinator.com/item?id=50799662",
+          "source": "Hacker News · top stories",
+          "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+          "published_at": "2026-12-07T19:49:54Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Frostbyte даёт coding-агентам доступ к плану продукта через MCP",
+      "summary": "Автор Frostbyte представил на Show HN трекер задач и релизов с подключением Claude Code, Codex и Cursor через MCP. По его описанию, в начале сеанса агент читает активную задачу, текущий релиз и записанные решения, а затем обновляет их по ходу работы. Бесплатный план включает один проект и до 250 задач.",
+      "why_it_matters": "Агент может поддерживать план и историю решений в общем трекере, где команда видит изменения между сеансами.",
+      "id": "8b1e9aff9a1c902c",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "546654126f5ec514d5a3",
+          "url": "https://news.ycombinator.com/item?id=50802246",
+          "source": "Hacker News · agents",
+          "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+          "published_at": "2026-12-07T23:38:36Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "datasette-llm 0.3a0 добавил выбор разрешённых моделей через веб-интерфейс",
+      "summary": "Пользователи с правом manage-llm-models могут выбрать модель по умолчанию для каждого назначения и задать, какие модели разрешены или заблокированы. Настройки из datasette.yaml имеют приоритет, а веб-интерфейс показывает, кто и что изменил.",
+      "why_it_matters": "Команды могут ограничивать выбор моделей для отдельных задач и отслеживать изменения настроек в одном месте.",
+      "id": "9601b7c0564c6a42",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "3c8e42a7c31f40c7728d",
+          "url": "https://simonwillison.net/2026/Dec/7/llm/",
+          "source": "Simon Willison",
+          "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+          "published_at": "2026-12-07T23:57:32+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "c1172191f043c57f3af3",
+          "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+          "source": "Simon Willison",
+          "title": "datasette-llm 0.3a0",
+          "published_at": "2026-12-07T07:03:41+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "На Hacker News обсуждают разрыв между быстрым прототипом и готовым приложением",
+      "summary": "Автор тайм-трекера рассказал, что после публикации дизайна получил за пять минут ИИ-копию, которая, по его оценке, работала со множеством ошибок. В исходном приложении ему пришлось отдельно отлаживать часовые пояса, офлайн-режим, синхронизацию между устройствами и согласованность состояния между вкладками. Ветка собрала 913 комментариев.",
+      "why_it_matters": "В этом случае скорость создания копии ничего не говорит о том, как она обрабатывает сценарии, на которые ушла основная инженерная работа.",
+      "id": "84bd81032c4bd39f",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "01cc0bebaf92ab2ecfe5",
+          "url": "https://news.ycombinator.com/item?id=50797973",
+          "source": "Hacker News · Show HN AI",
+          "title": "Ask HN: Is learning a waste of time?",
+          "published_at": "2026-12-07T17:37:36Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "В oss-security сообщили о перехвате TCP-портов в Linux",
+      "summary": "Согласно сообщению, опубликованному в рассылке oss-security, непривилегированные пользователи могут перехватывать TCP-порты в ядрах Linux начиная с версии 4.11. В краткой записи нет сведений о затронутых конфигурациях или исправлении.",
+      "why_it_matters": "Проблема потенциально затрагивает системы, где непривилегированные пользователи работают на одном хосте с сетевыми службами.",
+      "id": "9e218b5fe7431d9c",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "46a43daff890c1d45f45",
+          "url": "https://news.ycombinator.com/item?id=50800677",
+          "source": "Hacker News · top stories",
+          "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+          "published_at": "2026-12-07T21:06:26Z",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2245,
+    "candidates": 37,
+    "selected": 8,
+    "sources_ok": 21,
+    "sources_total": 21
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 79,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 97,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 95,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 98,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 93,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1457,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 36,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 38,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 83,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 5,
+      "error": null
+    }
+  ],
+  "usage": {},
+  "retrospective": true,
+  "coverage_note": "Ретроспектива по сохранившимся публикациям с датами. Ленты могут быть неполными; HN-баллы отражают внимание на момент сбора. Тексты могли получить последующие правки. Это не точная копия утреннего выпуска того дня."
+}

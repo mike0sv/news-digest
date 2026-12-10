@@ -1,0 +1,308 @@
+{
+  "version": 1,
+  "id": "2026-12-06",
+  "date": "2026-12-06",
+  "created_at": "2026-12-06T23:59:59.999999+00:00",
+  "title": "Утренний обзор",
+  "intro": "Саймон Уиллисон показал, как собрать панель данных внутри Datasette. На Hacker News обсуждают память агентов и то, как проверять написанный ими код. Ещё один заметный спор вызвало сообщение о расходе токенов Claude на подготовку отчётов об ошибках.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Datasette Apps позволяет создавать панели данных внутри Datasette",
+      "summary": "Плагин Datasette Apps запускает приложения на HTML и JavaScript в песочнице с контролируемым доступом к запросам к подключённым базам. Саймон Уиллисон показал, как с его помощью собрать панель по наблюдениям за пеликанами из iNaturalist.",
+      "why_it_matters": "Для собственной панели можно использовать данные из уже подключённой базы, не вынося интерфейс за пределы Datasette.",
+      "id": "daf461dd078463d4",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "3159b97282b2cc36732f",
+          "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+          "source": "Simon Willison",
+          "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+          "published_at": "2026-12-06T21:40:29+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "На Hacker News обсуждают, подходят ли pull request для ревью кода агентов",
+      "summary": "Автор ветки Ask HN поставил вопрос о том, как проводить ревью, если человек, открывший pull request, мог не писать код сам и не до конца понимать изменения. Обсуждение собрало 47 комментариев.",
+      "why_it_matters": "Если автор pull request не может объяснить изменения, ревьюеру приходится восстанавливать замысел по коду и тестам.",
+      "id": "4f9a05e1eb16ec9d",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "6894eb2de6a0e095e502",
+          "url": "https://news.ycombinator.com/item?id=50780860",
+          "source": "Hacker News · Show HN AI",
+          "title": "Ask HN: Are PRs still the right way to review AI written code?",
+          "published_at": "2026-12-06T04:08:14Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Публикация о памяти агентов собрала 211 комментариев на Hacker News",
+      "summary": "Статья «The bitter lesson for agent memory» набрала 716 баллов и 211 комментариев на Hacker News. В краткой записи приведён заголовок, без аргументов и результатов статьи.",
+      "why_it_matters": "",
+      "id": "a2ce747c8ab3b7d1",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "9cef888d608ddd98e1d9",
+          "url": "https://news.ycombinator.com/item?id=50779419",
+          "source": "Hacker News · agents",
+          "title": "The bitter lesson for agent memory",
+          "published_at": "2026-12-06T00:06:28Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Opsh представили как терминального ИИ-помощника для Linux-серверов",
+      "summary": "В публикации Show HN Opsh описан как терминальный ИИ-помощник для работы с Linux-серверами по SSH. Поддерживаемые операции и настройки прав доступа в кратком описании не указаны.",
+      "why_it_matters": "",
+      "id": "29ea0e38fdd09601",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "acadd84f53bd199b6369",
+          "url": "https://news.ycombinator.com/item?id=50785564",
+          "source": "Hacker News · Show HN AI",
+          "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+          "published_at": "2026-12-06T17:20:26Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "На Hacker News обсуждают сообщение о расходе токенов Claude на отчёты об ошибках",
+      "summary": "В публикации, на которую ссылается обсуждение, утверждается, что Claude расходует токены пользователя на подготовку отчётов об ошибках для Anthropic. Условия и объём расхода в краткой записи не указаны.",
+      "why_it_matters": "Если сообщение подтвердится, отправка отчёта об ошибке может расходовать часть пользовательской квоты.",
+      "id": "2479d6be6f2e5d71",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "d3c629629aa01979f2bb",
+          "url": "https://news.ycombinator.com/item?id=50788769",
+          "source": "Hacker News · top stories",
+          "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+          "published_at": "2026-12-06T22:53:09Z",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2228,
+    "candidates": 24,
+    "selected": 5,
+    "sources_ok": 21,
+    "sources_total": 21
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 69,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 96,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 93,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 97,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 92,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1457,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 36,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 38,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 82,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 1,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 4,
+      "error": null
+    }
+  ],
+  "usage": {},
+  "retrospective": true,
+  "coverage_note": "Ретроспектива по сохранившимся публикациям с датами. Ленты могут быть неполными; HN-баллы отражают внимание на момент сбора. Тексты могли получить последующие правки. Это не точная копия утреннего выпуска того дня."
+}
