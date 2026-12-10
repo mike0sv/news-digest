@@ -124,10 +124,11 @@ class PipelineTests(unittest.TestCase):
         write_json(self.root/'data/issues/2026-11-23.json', issue)
         older = {**issue, 'id':'2026-11-22', 'date':'2026-11-22'}
         write_json(self.root/'data/issues/2026-11-22.json', older)
-        with patch.dict('os.environ', {'TELEGRAM_BOT_TOKEN':'secret','TELEGRAM_CHAT_ID':'1'}), patch(
+        with patch('digest.publish.sleep') as wait, patch.dict('os.environ', {'TELEGRAM_BOT_TOKEN':'secret','TELEGRAM_CHAT_ID':'1'}), patch(
                 'digest.publish.post_json', return_value={'ok':True,'result':{'message_id':7}}) as post:
             deliver(self.root, issue_ids=['2026-11-23', '2026-11-22', '2026-11-23'])
         self.assertEqual(post.call_count, 2)
+        wait.assert_called_once_with(1.1)
         self.assertIn('2026-11-22', post.call_args_list[0].args[1]['text'])
         self.assertIn('2026-11-23', post.call_args_list[1].args[1]['text'])
 

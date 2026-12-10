@@ -8,6 +8,7 @@ import json
 import os
 from pathlib import Path
 import shutil
+from time import sleep
 from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
 
@@ -162,6 +163,7 @@ def deliver(root, *, issue_ids=None):
     today = datetime.now(ZoneInfo(config["timezone"])).date().isoformat()
     issues = ([read_json(archived[value]) for value in selected] if selected is not None else
               [read_json(archived[value]) for value in sorted(archived) if value[:10] == today])
+    sent = 0
     for issue in issues:
         if issue.get("retrospective") and selected is None:
             continue
@@ -192,6 +194,8 @@ def deliver(root, *, issue_ids=None):
             receipts[issue["id"]] = {**previous, "delivery_uncertain": True,
                 "attempted_at": datetime.now(timezone.utc).isoformat()}
             write_json(receipts_path, all_receipts)
+        if sent:
+            sleep(1.1)  # Telegram asks for at most one message per second in a chat.
         response = post_json("https://api.telegram.org/bot" + token + "/" + method,
                              payload, {}, retries=0)
         if response.get("ok") is not True:
@@ -208,4 +212,5 @@ def deliver(root, *, issue_ids=None):
             "message_id": message_id, "hash": fingerprint}
         receipts[issue["id"]].pop("delivery_uncertain", None)
         write_json(receipts_path, all_receipts)
+        sent += 1
         print(f"Delivered issue {issue['id']}.")
