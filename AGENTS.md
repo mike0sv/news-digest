@@ -41,6 +41,8 @@ Generated public issues live in `data/issues/`. `.runtime/` and `site/` are igno
   application accepts overnight runs. GitHub can omit/delay triggers; do not promise an SLA.
   Retries must reuse the issue and confirmed receipt. A new send with an uncertain
   outcome blocks automatic resends until the chat is checked and receipt reconciled.
+- Serialized workflow runs must check out the latest `main` for generation, not their
+  event SHA: a queued dispatch can predate the preceding run's saved delivery receipts.
 - Successful push/manual runs and state=active do not validate scheduled triggers.
   Distinguish missing run objects from failed jobs; do not claim a scheduler cause or
   confirmed recovery without evidence from actual schedule events or GitHub Support.
