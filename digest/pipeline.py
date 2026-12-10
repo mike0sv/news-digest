@@ -136,6 +136,15 @@ def make_prompt(candidates, history, config):
         "No URL is supplied: the application attaches verified original URLs by article ID.\n"
         f"Personal preferences: {config['instructions']}\n"
     )
+    if config.get("historical"):
+        instructions += (
+            f"This is a retrospective for calendar day {config['historical_date']} "
+            f"in {config['timezone']}. Include only developments known by the end of that day. "
+            "Source bodies may have been edited later: exclude later dated updates, additions "
+            "and hindsight even when the article's original publication date is earlier. "
+            "Omit a claim when its timing cannot be established. HN scores are observed now, "
+            "not on the historical day; do not describe them as that day's scores.\n"
+        )
     public_articles = [{**{key: article[key] for key in
                         ["title", "source", "group", "published_at", "text", "text_kind"]},
                         "id": article.get("ref", article["id"])} for article in candidates]
@@ -175,6 +184,8 @@ def prepare(root, *, now=None, scheduled=False, force=False, date=None):
         config["lookback_hours"] = (now - start).total_seconds() / 3600
     local = now.astimezone(ZoneInfo(config["timezone"]))
     day = local.date().isoformat()
+    if historical:
+        config["historical_date"] = day
     existing = any(path.stem[:10] == day for path in issue_files(root))
     runtime = root / ".runtime"
     runtime.mkdir(exist_ok=True)

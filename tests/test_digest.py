@@ -234,6 +234,9 @@ class PipelineTests(unittest.TestCase):
         with patch('digest.signals.collect_historical',return_value=(
                 [article('past',published_at=past.isoformat())],[{'ok':True}])):
             prepare(self.root,now=NOW,date='2026-11-22')
+        prompt = (self.root/'.runtime/prompt.txt').read_text()
+        self.assertIn('retrospective for calendar day 2026-11-22', prompt)
+        self.assertIn('exclude later dated updates', prompt)
         issue=generate_issue(self.root)
         self.assertTrue(issue['retrospective'])
         self.assertEqual(read_json(self.root/'data/state.json')['selected']['future'],'2026-11-23')
