@@ -55,6 +55,8 @@ That workflow persists refreshed auth even after failures, then pushes only gene
 issues/state/status and dispatches public `digest.yml`. This public workflow publishes
 only; do not reintroduce subscription auth or model calls here. Date/force generation
 inputs live in the private repository. Public `date` only suppresses automatic delivery.
+Public persistence may write only `data/telegraph.json` and `data/deliveries.json`;
+never restore a full data snapshot over issues/state/status from the private generator.
 
 ## Add a source
 
