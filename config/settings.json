@@ -4,7 +4,7 @@
   "language": "Russian",
   "timezone": "Europe/London",
   "morning_hour": 0,
-  "provider": "claude-cli",
+  "provider": "codex",
   "model": "",
   "max_stories": 16,
   "max_candidates": 100,

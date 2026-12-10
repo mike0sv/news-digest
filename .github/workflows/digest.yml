@@ -1,23 +1,14 @@
-name: Digest and Pages
+name: Publish digest and Pages
 on:
   push:
     branches: [main]
     paths-ignore: ['data/**', 'README.md', 'tests/**']
-  schedule:
-    # Start at 00:49 London to leave room for GitHub scheduler delays before morning.
-    # Existing issues and confirmed Telegram receipts make repeats idempotent.
-    - cron: '49 0 * * *'
-      timezone: 'Europe/London'
   workflow_dispatch:
     inputs:
       date:
-        description: 'Day YYYY-MM-DD (empty = today; historical runs do not send Telegram)'
+        description: 'Historical publication only: suppress automatic Telegram delivery (generation is in the private repository)'
         type: string
         default: ''
-      force:
-        description: Create an additional edition today
-        type: boolean
-        default: false
       deliver_issues:
         description: 'Explicit archive IDs, comma-separated: deliver existing issues, including retrospectives'
         type: string
@@ -28,7 +19,7 @@ concurrency:
   group: digest-and-pages
   cancel-in-progress: false
 jobs:
-  generate:
+  publish:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -58,60 +49,6 @@ jobs:
           with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as output:
               output.write('## Trigger metadata\n```json\n' + json.dumps(record, indent=2) + '\n```\n')
           PY
-      - name: Prepare source articles
-        id: prepare
-        if: inputs.deliver_issues == ''
-        env:
-          DIGEST_PROVIDER: ${{ vars.DIGEST_PROVIDER }}
-          DIGEST_MODEL: ${{ vars.DIGEST_MODEL }}
-          SCHEDULED: ${{ github.event_name == 'schedule' }}
-          FORCE: ${{ inputs.force }}
-          ISSUE_DATE: ${{ inputs.date }}
-          GITHUB_TOKEN: ${{ github.token }}
-        run: |
-          python - <<'PY'
-          import os
-          from pathlib import Path
-          from digest.pipeline import prepare
-          prepare(Path.cwd(), scheduled=os.environ['SCHEDULED'] == 'true',
-                  force=os.environ['FORCE'] == 'true', date=os.environ.get('ISSUE_DATE') or None)
-          PY
-      - name: Install Claude Code when selected
-        if: steps.prepare.outputs.needs_model == 'true' && steps.prepare.outputs.provider == 'claude-cli'
-        run: |
-          npm install --global @anthropic-ai/claude-code
-          claude --version
-      - name: Curate with Codex
-        if: steps.prepare.outputs.needs_model == 'true' && steps.prepare.outputs.provider == 'codex'
-        uses: openai/codex-action@54e817e77767f274e7e9ceb9da755fb5c62ce25d # v1
-        with:
-          openai-api-key: ${{ secrets.OPENAI_API_KEY }}
-          prompt-file: .runtime/prompt.txt
-          output-schema-file: .runtime/schema.json
-          output-file: .runtime/result.json
-          model: ${{ steps.prepare.outputs.model }}
-          sandbox: read-only
-          safety-strategy: drop-sudo
-          codex-args: '["--ephemeral", "--disable", "shell_tool", "--disable", "apps", "--disable", "plugins", "--disable", "browser_use", "-c", "web_search=\"disabled\""]'
-      - name: Generate and validate issue
-        if: steps.prepare.outputs.ready == 'true'
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-        run: |
-          python - <<'PY'
-          from pathlib import Path
-          from digest.pipeline import generate_issue, read_json
-          root = Path.cwd()
-          job = read_json(root / '.runtime/job.json')
-          result = root / '.runtime/result.json'
-          external = result if job['config']['provider'] == 'codex' and job['candidates'] else None
-          if external and not result.exists():
-              raise SystemExit('Codex produced no output; refusing an implicit fallback')
-          generate_issue(root, response_file=external)
-          PY
       - name: Publish full issues for Instant View
         env:
           TELEGRAPH_ACCESS_TOKEN: ${{ secrets.TELEGRAPH_ACCESS_TOKEN }}
@@ -131,7 +68,7 @@ jobs:
           path: site/
           retention-days: 1
   persist:
-    needs: generate
+    needs: publish
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:

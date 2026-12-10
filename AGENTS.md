@@ -47,6 +47,15 @@ Generated public issues live in `data/issues/`. `.runtime/` and `site/` are igno
   Distinguish missing run objects from failed jobs; do not claim a scheduler cause or
   confirmed recovery without evidence from actual schedule events or GitHub Support.
 
+## Private subscription generation
+
+Daily generation runs in private `mike0sv/news-digest-generator`, using an isolated
+managed ChatGPT session stored in its `codex-subscription` environment secret.
+That workflow persists refreshed auth even after failures, then pushes only generated
+issues/state/status and dispatches public `digest.yml`. This public workflow publishes
+only; do not reintroduce subscription auth or model calls here. Date/force generation
+inputs live in the private repository. Public `date` only suppresses automatic delivery.
+
 ## Add a source
 
 1. Add a unique `id`, readable `name`, HTTPS `url` and existing `group` to settings.
