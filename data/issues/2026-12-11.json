@@ -1,0 +1,318 @@
+{
+  "version": 1,
+  "id": "2026-12-11",
+  "date": "2026-12-11",
+  "created_at": "2026-12-11T15:53:00.012818+00:00",
+  "title": "Утренний обзор",
+  "intro": "В центре выпуска — новые функции Codex для работы с плагинами и облачными задачами, а также сообщение о неисправленных уязвимостях в широко используемом пакете orjson. В Украине произошли две атаки с многочисленными жертвами: удар по автобусу в Запорожье и взрыв автомобиля в Киеве.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Codex 0.177.0 добавил каталог плагинов и сохранение состояния при переключении задач",
+      "summary": "В Codex Cloud появился поиск установленных ChatGPT-плагинов через /plugins и автодополнение упоминаний. Можно переключаться между диалогами, боковыми чатами и задачами Command Center, сохраняя текущий вывод и состояние редактора; также добавлены карточки проверки автоматизаций и экспорт OpenTelemetry через управляемый шлюз.",
+      "why_it_matters": "Функции упрощают управление плагинами и несколькими облачными задачами из одного интерфейса.",
+      "id": "3de16e5561f84e4b",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "490fc3710df8175bf137",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+          "source": "Codex releases",
+          "title": "0.177.0",
+          "published_at": "2026-12-11T00:32:06+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Популярный пакет orjson остался без исправления после обнаружения критических уязвимостей",
+      "summary": "Trail of Bits обнаружила критические уязвимости в Python-библиотеке orjson и не смогла добиться выпуска исправления. Саймон Уиллисон указывает, что пакет загружают 227 миллионов раз в месяц и используют, среди прочего, vLLM, AutoGPT, Streamlit и DSPy; он предлагает убрать зависимость или перейти на форк meteorjson при обработке недоверенного JSON.",
+      "why_it_matters": "Уязвимости могут затронуть множество приложений, а отсутствие исправления сохраняет риск для систем, обрабатывающих недоверенные данные.",
+      "id": "767a0707d2ab64a9",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "fb3cbca66bd377f51626",
+          "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+          "source": "Simon Willison",
+          "title": "Unpatched critical vulnerabilities in orjson",
+          "published_at": "2026-12-11T08:30:19+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Удар по автобусу в Запорожье: по предварительным данным, погибли 20 человек",
+      "summary": "Глава областной администрации Михаил Семикин сообщил, что российский удар пришёлся по муниципальному автобусу в Запорожье; предварительно погибли 20 человек и 16 ранены. Президент Украины Владимир Зеленский заявил, что удар был целенаправленным и что повторные удары произошли рядом во время оказания помощи.",
+      "why_it_matters": "Атака с большим числом жертв среди гражданских стала одним из наиболее тяжёлых описанных в материалах эпизодов дня.",
+      "id": "8fc8630029691648",
+      "group": "peace",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "1ace60c3bc79ec6d9456",
+          "url": "https://meduza.io/news/2026/12/11/rossiya-udarila-po-zaporozhyu-pogibli-20-chelovek",
+          "source": "Медуза",
+          "title": "Россия ударила по автобусу в Запорожье. Погибли 20 человек",
+          "published_at": "2026-12-11T14:05:06+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Взрыв автомобиля в Киеве убил высокопоставленных украинских военных",
+      "summary": "Украинская прокуратура квалифицировала взрыв в центре Киева как теракт. По сообщениям СМИ со ссылкой на источники, среди погибших были бригадный генерал Сергей Сирченко, подполковник Богдан Калинюк и майор Виктор Романюк; BBC со ссылкой на источники в армии сообщила о четырёх погибших в общей сложности.",
+      "why_it_matters": "Взрыв в столице привёл к гибели нескольких высокопоставленных офицеров во время войны.",
+      "id": "2667602f28849628",
+      "group": "peace",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "b19c3c9495e45ff5dfbd",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+          "published_at": "2026-12-11T14:22:47+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "683ac53539de2ca58c74",
+          "url": "https://www.bbc.com/russian/articles/cwd01mx91kv0o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News Русская служба",
+          "title": "При взрыве машины в Киеве погиб генерал ВСУ Сергей Сирченко и еще три человека",
+          "published_at": "2026-12-11T14:55:26+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "c0d96b9e1878f6d4f588",
+          "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Cubans' mental health at breaking point as US blockade bites",
+          "published_at": "2026-12-11T06:03:06+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2292,
+    "candidates": 100,
+    "selected": 4,
+    "sources_ok": 23,
+    "sources_total": 23
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1457,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 25,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 38,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 76,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 1,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 2,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    }
+  ],
+  "usage": {
+    "initial": {},
+    "repair": {}
+  }
+}
