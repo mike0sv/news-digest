@@ -1,0 +1,500 @@
+{
+  "version": 1,
+  "id": "2026-12-12",
+  "date": "2026-12-12",
+  "created_at": "2026-12-12T15:08:30.242147+00:00",
+  "title": "Утренний обзор",
+  "intro": "В центре выпуска — запуск флагманской модели GPT‑6.3 Astra и новые возможности Claude Code. В дипломатии вокруг Украины обсуждается праздничное прекращение огня, а Сенат США одобрил временное финансирование правительства.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    }
+  ],
+  "stories": [
+    {
+      "title": "OpenAI выпустила флагманскую модель GPT‑6.3 Astra",
+      "summary": "OpenAI представила GPT‑6.3 Astra как модель для сложных задач. По данным компании, она быстрее GPT‑6.2 Astra, а пользователям ChatGPT Plus, Pro и Business увеличивают лимит использования в три раза; скорость обработки запросов API повышается на 25%. В Responses API доступны обработка аудио, анализ видео через инструмент и экспериментальный режим длительного рассуждения сроком до 24 часов. Саймон Уиллисон приводит сильные результаты на Terminal-Bench 4.1, но это сравнение не устанавливает превосходство модели во всех задачах.",
+      "why_it_matters": "Увеличение лимитов и доступные API-возможности расширяют практическое использование флагманской модели в агентских сценариях.",
+      "id": "a191e206f495e03f",
+      "group": "agents",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "Новый флагман OpenAI получил более высокие лимиты для платных пользователей и API-возможности для длительной работы, аудио и видео.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "ba4a52074ba011041080",
+          "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "source": "Simon Willison",
+          "title": "GPT-6.3 Astra",
+          "published_at": "2026-12-11T22:30:41+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "c530ccf1893932c2fbed",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "OpenAI News",
+          "title": "Introducing GPT‑6.3 Astra",
+          "published_at": "2026-12-11T19:00:00+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Claude Code v2.1.346 расширил возможности песочницы и телеметрии",
+      "summary": "В v2.1.346 для macOS добавили настройку sandbox.allowNewRepositories, разрешающую песочнице клонировать или создавать Git-репозитории внутри проекта. OpenTelemetry теперь может включать системные промпты и дополнительные сведения о запросах и инструментах; передача промптов по умолчанию выключена. Релиз также исправляет широкий набор проблем, в том числе повторный запуск остановленных задач, потерю результата субагентами и преждевременное завершение команд с тайм-аутом свыше 10 минут.",
+      "why_it_matters": "Настраиваемый доступ к репозиториям и более подробная телеметрия помогают встраивать Claude Code в контролируемые рабочие процессы.",
+      "id": "11d3d4b66ea359cd",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-10",
+          "story_id": "b6ae03f0112aa2ab",
+          "date": "2026-12-10",
+          "title": "Claude Code v2.1.345 возобновляет остановленные рабочие процессы"
+        }
+      ],
+      "sources": [
+        {
+          "id": "2e704767775667bc5bfc",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+          "source": "Claude Code releases",
+          "title": "v2.1.346",
+          "published_at": "2026-12-11T19:54:56+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "LangGraph 1.3.3 исправил обработку параллельных запусков TranscriptChannel",
+      "summary": "LangGraph 1.3.3 исправляет завершение двух запусков в одном потоке TranscriptChannel и останавливает асинхронный запуск, если не удалось сохранить контрольную точку. В версии также объявлена устаревшей потоковая передача событий v3; SDK 0.4.17 отдельно помечает устаревшим client.threads.stream().",
+      "why_it_matters": "",
+      "id": "72b7d34135ae6df1",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-10",
+          "story_id": "84ab44f219ac59df",
+          "date": "2026-12-10",
+          "title": "LangGraph 1.3.2 добавил TranscriptChannel и исправил возобновление подграфов"
+        }
+      ],
+      "sources": [
+        {
+          "id": "899ef80483cc608e2e32",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.3",
+          "source": "LangGraph releases",
+          "title": "langgraph==1.3.3",
+          "published_at": "2026-12-12T00:30:23+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "3f98d17201c981692628",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.17",
+          "source": "LangGraph releases",
+          "title": "langgraph-sdk==0.4.17",
+          "published_at": "2026-12-12T00:27:42+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Datasette Agent теперь помогает составлять GraphQL-запросы",
+      "summary": "В datasette-graphql 3.2a0 добавили необязательную интеграцию с Datasette Agent: агент получает инструменты для составления и проверки GraphQL-запросов к данным SQLite. Саймон Уиллисон показал эту функцию на примере запроса к данным о пеликанах.",
+      "why_it_matters": "Это конкретный пример того, как агент встраивается в существующий аналитический инструмент и помогает проверять запросы к данным.",
+      "id": "b4ccf63e1d9d52bb",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "921bd3f501f17f11b29f",
+          "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+          "source": "Simon Willison",
+          "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+          "published_at": "2026-12-11T23:52:35+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "ceabf40805ab1a5b5cc1",
+          "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+          "source": "Simon Willison",
+          "title": "datasette-graphql 3.2a0",
+          "published_at": "2026-12-11T21:16:05+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "У нескольких популярных агентских проектов выросло число звёзд на GitHub",
+      "summary": "За сутки affaan-m/ECC прибавил 433 звезды, Google elephant-goldfish-model — 154, Sculta — 757, а ARTEX — 1005. ECC предлагает навыки, память и инструменты безопасности для нескольких coding-агентов; elephant-goldfish-model — открытый плагин для проектирования и ревью, Sculta — компактный Rust-движок 3D-моделирования с CLI и MCP, а ARTEX заявлен как self-hosted система автоматизированного тестирования на проникновение. Счётчики показывают внимание сообщества, но сами по себе не подтверждают качество или внедрение.",
+      "why_it_matters": "Рост внимания к инструментам для ревью, оркестрации работы и проверки безопасности отражает разные направления разработки агентских систем.",
+      "id": "38ff18e237cf28f1",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "7d4dbdef5af5ddb9e442",
+          "url": "https://github.com/affaan-m/ECC",
+          "source": "GitHub · active agent projects",
+          "title": "affaan-m/ECC",
+          "published_at": "2026-12-12T15:08:30.242147+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "bcd619737478839bb0e3",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "source": "GitHub · emerging agent projects",
+          "title": "BaaRai/ARTEX",
+          "published_at": "2026-12-12T15:08:30.242147+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "04b6c272af03ad0d905c",
+          "url": "https://github.com/google/elephant-goldfish-model",
+          "source": "GitHub · emerging agent projects",
+          "title": "google/elephant-goldfish-model",
+          "published_at": "2026-12-12T15:08:30.242147+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "818d16f3842d7d6d48ef",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "source": "GitHub · emerging agent projects",
+          "title": "wrong-nebula/sculta",
+          "published_at": "2026-12-12T15:08:30.242147+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Разработчики набирают популярность у посредников для доступа к планам разных AI-сервисов",
+      "summary": "Репозитории deepseek-harness и Hermes Agent описывают агентские харнессы с плагинами и персонализацией; число звёзд за сутки выросло на 370 и 303 соответственно. Magpie предлагает объединять оплаченные планы Claude, ChatGPT, Copilot и других сервисов с переключением на следующий при исчерпании лимита. Отдельный плагин dsh заявляет бесплатный доступ без лимита к DeepSeek V4.1 Flash и Kimi K3, однако в предоставленных сведениях нет независимой проверки условий или устойчивости такого доступа.",
+      "why_it_matters": "Появляются инструменты, упрощающие смену моделей и объединение квот, но заявленные условия доступа требуют осторожной оценки.",
+      "id": "38822c6904666e04",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "20571eaed9f03c59c64c",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "source": "GitHub · active agent projects",
+          "title": "deepseek-ai/deepseek-harness",
+          "published_at": "2026-12-12T15:08:30.242147+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "e2abaf52c7abef3c127d",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "source": "GitHub · active agent projects",
+          "title": "NousResearch/hermes-agent",
+          "published_at": "2026-12-12T15:08:30.242147+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "53c87dc609350b0de2f5",
+          "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+          "source": "GitHub · emerging agent projects",
+          "title": "Ebony-Vinyl/dsh-our-free-model",
+          "published_at": "2026-12-12T15:08:30.242147+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "d95f615b88b37c058fc9",
+          "url": "https://github.com/yetone/magpie",
+          "source": "GitHub · emerging agent projects",
+          "title": "yetone/magpie",
+          "published_at": "2026-12-12T15:08:30.242147+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Россия и Украина поддержали обсуждение праздничного перемирия",
+      "summary": "По сообщению BBC, Владимир Путин и Владимир Зеленский отдельно говорили с Дональдом Трампом о предложениях перемирия и возможном обмене пленными. В статье «Медузы» со ссылкой на Трампа говорится, что Путин согласился на прекращение огня 31 декабря — 2 января и 6–8 января; Зеленский поддержал идею, предложив также 24–26 декабря, но согласия Москвы на эти даты пока нет. Bloomberg со ссылкой на источники утверждает, что в Кремле не рассчитывают на прорыв переговоров и стремятся сохранить диалог с Трампом.",
+      "why_it_matters": "Стороны обсуждают конкретные даты прекращения огня и обмен пленными, хотя согласованного графика пока нет.",
+      "id": "b24f7e0485a2082c",
+      "group": "peace",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-10",
+          "story_id": "47f804df752582c4",
+          "date": "2026-12-10",
+          "title": "Киев сообщил о трёхсторонних переговорах по новой гуманитарной миссии"
+        }
+      ],
+      "sources": [
+        {
+          "id": "00210db668654bf1af6b",
+          "url": "https://www.theguardian.com/world/2026/dec/12/ukraine-war-briefing-putin-agrees-to-holiday-ceasefire-and-prisoner-swap-in-constructive-trump-call",
+          "source": "The Guardian · Ukraine",
+          "title": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call",
+          "published_at": "2026-12-12T02:56:14+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "dcfc781987a2806d85b9",
+          "url": "https://meduza.io/feature/2026/12/12/voyna",
+          "source": "Медуза",
+          "title": "Война. 1753-й день. Кремль не верит в успех мирных переговоров, но согласен на праздничное перемирие",
+          "published_at": "2026-12-12T13:05:07+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "afcca09af93dd4ddffba",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "published_at": "2026-12-12T06:02:14+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Сенат США одобрил временное финансирование правительства до 19 марта",
+      "summary": "Сенат принял законопроект о финансировании правительства США до 19 марта 2027 года и направил его президенту Дональду Трампу на подпись. По сообщению Reuters, документ также предусматривает расходы на военные корабли, кибербезопасность и оборонные программы в области ИИ, а также передачу Бюро авторского права под контроль президента.",
+      "why_it_matters": "Продление финансирования снимает непосредственную угрозу шатдауна и устраняет повод для озвученной Трампом угрозы прекратить поддержку Украины.",
+      "id": "2321a58524393191",
+      "group": "world",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "c74ca8600ab0cfb0cd04",
+          "url": "https://meduza.io/news/2026/12/12/senat-ssha-odobril-zakonoproekt-o-finansirovanii-pravitelstva-tramp-ugrozhal-ostanovit-podderzhku-ukrainy-v-sluchae-shatdauna",
+          "source": "Медуза",
+          "title": "Сенат США одобрил законопроект о финансировании правительства. Трамп угрожал остановить поддержку Украины в случае шатдауна",
+          "published_at": "2026-12-12T13:41:02+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "9bec0049a773ab53fc1d",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "published_at": "2026-12-12T03:54:14+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2291,
+    "candidates": 96,
+    "selected": 8,
+    "sources_ok": 23,
+    "sources_total": 23
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1459,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 32,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 37,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 69,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 2,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 2,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    }
+  ],
+  "usage": {}
+}
