@@ -1,0 +1,465 @@
+{
+  "version": 1,
+  "id": "2026-12-14",
+  "date": "2026-12-14",
+  "created_at": "2026-12-14T14:57:43.654481+00:00",
+  "title": "Утренний обзор",
+  "intro": "Главное за день — Россия объявила три коротких праздничных перемирия, а в Израиле одобрили комиссию по расследованию провала перед нападением 7 октября. В AI-агентской разработке заметен интерес к нескольким инструментам, но счётчики GitHub показывают только внимание сообщества.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Москва объявила три праздничных перемирия в Украине",
+      "summary": "Минобороны РФ объявило о прекращении боевых действий на 24–26 декабря, 31 декабря — 2 января и 6–8 января; ведомство заявило, что прекратит удары по всей территории Украины, и пригрозило ответом в случае нарушения перемирия украинской стороной. Это конкретизация предложения о праздничном перемирии, которое обсуждали Путин, Трамп и Зеленский: Зеленский поддержал идею и настаивал на включении 24–26 декабря.",
+      "why_it_matters": "Объявленные даты создают возможность краткой паузы в боевых действиях, хотя соблюдение перемирия ещё предстоит проверить.",
+      "id": "b2948eaad1b44816",
+      "group": "peace",
+      "is_update": true,
+      "important": true,
+      "importance_reason": "Объявлено прекращение огня на нескольких конкретных отрезках по всей территории Украины — это существенное дипломатическое и военное действие, хотя пока не известно, будет ли оно соблюдаться.",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-12",
+          "story_id": "b24f7e0485a2082c",
+          "date": "2026-12-12",
+          "title": "Россия и Украина поддержали обсуждение праздничного перемирия"
+        }
+      ],
+      "sources": [
+        {
+          "id": "07ea170436c6768cb3c2",
+          "url": "https://meduza.io/news/2026/12/14/minoborony-rf-ob-yavilo-o-peremirii-na-novyy-god-i-rozhdestvo-kak-katolicheskoe-tak-i-pravoslavnoe",
+          "source": "Медуза",
+          "title": "Минобороны РФ объявило о трех перемириях на Новый год и Рождество",
+          "published_at": "2026-12-14T13:19:17+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "В Израиле одобрили комиссию по расследованию событий 7 октября",
+      "summary": "Правительство Израиля единогласно одобрило государственную следственную комиссию, которая изучит решения властей и обстоятельства, предшествовавшие нападению ХАМАС 7 октября 2023 года, а также действия во время нападения и последующей войны. По данным BBC, это первое расследование такого уровня, посвящённое провалам властей, которые позволили нападению состояться.",
+      "why_it_matters": "Комиссия высокого уровня расследует ответственность государства за крупнейший кризис безопасности в современной истории Израиля.",
+      "id": "4675cccd3b69b2c4",
+      "group": "world",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "Создание высшей государственной комиссии запускает официальное расследование провалов властей перед масштабным нападением и их действий во время войны.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "436b6295575fed7aadd6",
+          "url": "https://www.bbc.com/russian/articles/cwj3kd7jx06po?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News Русская служба",
+          "title": "Правительство Израиля одобрило создание госкомиссии для расследования обстоятельств, приведших к нападению ХАМАС 7 октября 2023 года",
+          "published_at": "2026-12-14T14:46:00+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "88be31aa1986d993997f",
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "published_at": "2026-12-14T14:14:09+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Несколько агентских инструментов прибавили звёзды на GitHub",
+      "summary": "За сутки ECC прибавил 584 звезды, deepseek-harness — 593, Hermes Agent — 643, ARTEX — 1293, а Sculta — 3295. Проекты предлагают, соответственно, набор функций для coding-агентов, расширяемый харнесс, персонализируемого агента, self-hosted систему тестирования на проникновение и компактный Rust-движок 3D-моделирования с CLI и MCP; прирост звёзд показывает внимание, но не подтверждает качество или внедрение.",
+      "why_it_matters": "Интерес сообщества охватывает инструменты для агентской разработки, безопасности и 3D-моделирования, но данных об их практическом применении здесь нет.",
+      "id": "2cc0ebca4b0cf99f",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-13",
+          "story_id": "9f8f04bde0cc46c0",
+          "date": "2026-12-13",
+          "title": "У нескольких агентских проектов выросло число звёзд на GitHub"
+        }
+      ],
+      "sources": [
+        {
+          "id": "678e89c8b21f1975e2f1",
+          "url": "https://github.com/affaan-m/ECC",
+          "source": "GitHub · active agent projects",
+          "title": "affaan-m/ECC",
+          "published_at": "2026-12-14T14:57:43.654481+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "3e8c8c061b07c5f47798",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "source": "GitHub · active agent projects",
+          "title": "deepseek-ai/deepseek-harness",
+          "published_at": "2026-12-14T14:57:43.654481+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "1dcdb7d87ffe781ad83f",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "source": "GitHub · active agent projects",
+          "title": "NousResearch/hermes-agent",
+          "published_at": "2026-12-14T14:57:43.654481+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "fa6f6013175058c0e755",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "source": "GitHub · emerging agent projects",
+          "title": "BaaRai/ARTEX",
+          "published_at": "2026-12-14T14:57:43.654481+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "3fbec22fedbb7f15637e",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "source": "GitHub · emerging agent projects",
+          "title": "wrong-nebula/sculta",
+          "published_at": "2026-12-14T14:57:43.654481+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "FreeHand предлагает экспериментальный харнесс с одним инструментом bash",
+      "summary": "Эксперимент Microsoft FreeHand оставляет агенту один инструмент bash, короткий промпт и управление собственным контекстом; встроенный счётчик показывает контекст, стоимость и время. Авторы утверждают, что предзаданные рабочие процессы помогают менее сильным моделям, но ограничивают передовые; независимых сравнений в описании нет.",
+      "why_it_matters": "Проект проверяет подход, при котором агенту предоставляют меньше заданной структуры и больше контроля над собственным рабочим процессом.",
+      "id": "b53b195a19b070dd",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-13",
+          "story_id": "c7b95f4f19873f7d",
+          "date": "2026-12-13",
+          "title": "FreeHand предлагает харнесс с минимальным набором инструкций и инструментов"
+        }
+      ],
+      "sources": [
+        {
+          "id": "8cc52beec9a61013319e",
+          "url": "https://github.com/microsoft/FreeHand",
+          "source": "GitHub · emerging agent projects",
+          "title": "microsoft/FreeHand",
+          "published_at": "2026-12-14T14:57:43.654481+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Magpie объединяет оплаченные планы AI-сервисов для разных агентов",
+      "summary": "Magpie заявляет, что позволяет использовать оплаченные планы Claude, ChatGPT, Copilot, GLM Coding Plan и Kimi Code в разных агентах и переключаться на следующий сервис после исчерпания лимита. За сутки репозиторий прибавил 359 звёзд; условия такого доступа и его надёжность не проверены в предоставленных материалах.",
+      "why_it_matters": "",
+      "id": "b972727d5ed21de1",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-13",
+          "story_id": "2e51bfcfb9fcea0c",
+          "date": "2026-12-13",
+          "title": "Magpie объединяет оплаченные планы нескольких AI-сервисов для агентских инструментов"
+        }
+      ],
+      "sources": [
+        {
+          "id": "3fc389dc9bece575ca49",
+          "url": "https://github.com/yetone/magpie",
+          "source": "GitHub · emerging agent projects",
+          "title": "yetone/magpie",
+          "published_at": "2026-12-14T14:57:43.654481+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Плагин для dsh обещает бесплатный доступ к сторонним моделям без лимита",
+      "summary": "Репозиторий dsh-our-free-model заявляет, что после установки плагина можно без регистрации и API-ключа использовать DeepSeek V4.1 Flash и Kimi K3 без ограничений. За сутки проект прибавил 355 звёзд, но источник доступа и условия использования в предоставленных сведениях не проверены.",
+      "why_it_matters": "",
+      "id": "94018fd7e78b8538",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-13",
+          "story_id": "590cc4736ecfa8f5",
+          "date": "2026-12-13",
+          "title": "Плагин для dsh обещает бесплатный доступ к сторонним моделям без лимита"
+        }
+      ],
+      "sources": [
+        {
+          "id": "2b4ae23c02ee30013cf1",
+          "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+          "source": "GitHub · emerging agent projects",
+          "title": "Ebony-Vinyl/dsh-our-free-model",
+          "published_at": "2026-12-14T14:57:43.654481+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Демо GPT‑6.3 Astra показывает создание анимации и 3D-сцен с помощью кода",
+      "summary": "Саймон Уиллисон описал эксперименты с GPT‑6.3 Astra Ultra: модель создала короткую анимацию из сгенерированных изображений, написав для неё движок на C++, а также предложила изменения для игровой RTS, ещё не включённые в основную ветку проекта. Автор отмечает, что ChatGPT незаметно подмешал в диалог личный контекст из памяти; его оценки и примеры являются личными наблюдениями, а не независимым сравнением модели.",
+      "why_it_matters": "Эксперименты дают конкретный пример генерации моделью кода для мультимедиа, одновременно показывая, как функция памяти может влиять на результат без явного запроса.",
+      "id": "a69db850bafd0979",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-12",
+          "story_id": "a191e206f495e03f",
+          "date": "2026-12-12",
+          "title": "OpenAI выпустила флагманскую модель GPT‑6.3 Astra"
+        }
+      ],
+      "sources": [
+        {
+          "id": "e778e8e8502a35e8eaba",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "source": "Simon Willison",
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "published_at": "2026-12-13T22:16:51+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "В материалах о британских визах обновили руководство по EU Settlement Scheme",
+      "summary": "UK Visas and Immigration обновила инструкцию для сотрудников, рассматривающих заявки по EU Settlement Scheme: согласно изменению Immigration Rules HC 584, BRP больше нельзя использовать как подтверждение личности и гражданства. Это обновление руководства, а не сообщение о новом общем изменении правил пребывания.",
+      "why_it_matters": "Заявителям по этой схеме следует учитывать, что BRP исключён из указанного перечня документов для подтверждения личности и гражданства.",
+      "id": "9b1e6db8718e7b7a",
+      "group": "uk",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "8dbc920647c146610665",
+          "url": "https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance",
+          "source": "UK Visas and Immigration",
+          "title": "Guidance: EU Settlement Scheme: caseworker guidance",
+          "published_at": "2026-12-14T09:42:46+00:00",
+          "text_kind": "page"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2270,
+    "candidates": 83,
+    "selected": 8,
+    "sources_ok": 23,
+    "sources_total": 23
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1459,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 23,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 35,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 55,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 2,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 6,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    }
+  ],
+  "usage": {}
+}
