@@ -1748,7 +1748,7 @@
       "group": "agents",
       "published_at": "2026-11-19T18:00:00+00:00",
       "discovered_at": "2026-11-23T22:10:10.546926+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "d47c74f9a7ce43a8bb22": {
       "id": "d47c74f9a7ce43a8bb22",
@@ -1759,7 +1759,7 @@
       "group": "agents",
       "published_at": "2026-11-19T17:00:00+00:00",
       "discovered_at": "2026-11-23T22:10:10.546926+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "00a064e6720eae62fd0b": {
       "id": "00a064e6720eae62fd0b",
@@ -1770,7 +1770,7 @@
       "group": "agents",
       "published_at": "2026-11-18T17:00:00+00:00",
       "discovered_at": "2026-11-23T22:10:10.546926+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "b451aff394adbb427d3a": {
       "id": "b451aff394adbb427d3a",
@@ -1781,7 +1781,7 @@
       "group": "agents",
       "published_at": "2026-11-17T17:00:00+00:00",
       "discovered_at": "2026-11-23T22:10:10.546926+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "dfc32ad6652396f06f7a": {
       "id": "dfc32ad6652396f06f7a",
@@ -1902,7 +1902,7 @@
       "group": "agents",
       "published_at": "2026-11-20T00:00:00+00:00",
       "discovered_at": "2026-11-23T22:10:10.546926+00:00",
-      "text_kind": "page"
+      "text_kind": "metadata"
     },
     "e308a84a77ae00d83193": {
       "id": "e308a84a77ae00d83193",
@@ -5296,17 +5296,6 @@
       "discovered_at": "2026-11-23T23:04:08.866975+00:00",
       "text_kind": "feed"
     },
-    "11bfb616c2334a0766d0": {
-      "id": "11bfb616c2334a0766d0",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.316",
-      "title": "v2.1.316",
-      "source": "Claude Code releases",
-      "source_id": "claude-code",
-      "group": "agents",
-      "published_at": "2026-10-31T01:01:35+00:00",
-      "discovered_at": "2026-11-23T23:04:08.866975+00:00",
-      "text_kind": "feed"
-    },
     "8d603faf83b5cd3544c0": {
       "id": "8d603faf83b5cd3544c0",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.67.0",
@@ -5373,17 +5362,6 @@
       "discovered_at": "2026-11-23T23:04:08.866975+00:00",
       "text_kind": "feed"
     },
-    "582160ce18a0a359cc08": {
-      "id": "582160ce18a0a359cc08",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.67.0-nightly.20261031.g6814e00d6",
-      "title": "Release v0.67.0-nightly.20261031.g6814e00d6",
-      "source": "Gemini CLI releases",
-      "source_id": "gemini-cli",
-      "group": "agents",
-      "published_at": "2026-10-31T01:19:32+00:00",
-      "discovered_at": "2026-11-23T23:04:08.866975+00:00",
-      "text_kind": "feed"
-    },
     "d9dbdb581f79f750ac49": {
       "id": "d9dbdb581f79f750ac49",
       "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.42",
@@ -5436,39 +5414,6 @@
       "source_id": "langgraph",
       "group": "agents",
       "published_at": "2026-11-03T18:10:30+00:00",
-      "discovered_at": "2026-11-23T23:04:08.866975+00:00",
-      "text_kind": "feed"
-    },
-    "c8d7e83ca588d28d5329": {
-      "id": "c8d7e83ca588d28d5329",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.19",
-      "title": "langgraph==1.2.19",
-      "source": "LangGraph releases",
-      "source_id": "langgraph",
-      "group": "agents",
-      "published_at": "2026-10-30T22:23:43+00:00",
-      "discovered_at": "2026-11-23T23:04:08.866975+00:00",
-      "text_kind": "feed"
-    },
-    "c2fd4aed31d0713e4a34": {
-      "id": "c2fd4aed31d0713e4a34",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointsqlite%3D%3D3.1.3",
-      "title": "langgraph-checkpoint-sqlite==3.1.3",
-      "source": "LangGraph releases",
-      "source_id": "langgraph",
-      "group": "agents",
-      "published_at": "2026-10-30T22:18:54+00:00",
-      "discovered_at": "2026-11-23T23:04:08.866975+00:00",
-      "text_kind": "feed"
-    },
-    "a355eee0fdeac4804671": {
-      "id": "a355eee0fdeac4804671",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.11",
-      "title": "langgraph-sdk==0.4.11",
-      "source": "LangGraph releases",
-      "source_id": "langgraph",
-      "group": "agents",
-      "published_at": "2026-10-30T22:17:59+00:00",
       "discovered_at": "2026-11-23T23:04:08.866975+00:00",
       "text_kind": "feed"
     },
@@ -17046,7 +16991,7 @@
       "group": "agents",
       "published_at": "2026-12-01T08:10:00+00:00",
       "discovered_at": "2026-12-01T16:42:40.251222+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "d873171dd425dab3f465": {
       "id": "d873171dd425dab3f465",
@@ -19703,7 +19648,7 @@
       "group": "agents",
       "published_at": "2026-12-02T07:47:58+00:00",
       "discovered_at": "2026-12-02T22:08:03.164772+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "ebcfec7c9567507a332f": {
       "id": "ebcfec7c9567507a332f",
@@ -19714,7 +19659,7 @@
       "group": "agents",
       "published_at": "2026-12-02T06:22:10+00:00",
       "discovered_at": "2026-12-02T22:08:03.164772+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "b6b696f15133d869629a": {
       "id": "b6b696f15133d869629a",
@@ -19725,7 +19670,7 @@
       "group": "agents",
       "published_at": "2026-12-02T02:16:28+00:00",
       "discovered_at": "2026-12-02T22:08:03.164772+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "9008af39ddbd4abfdc4c": {
       "id": "9008af39ddbd4abfdc4c",
@@ -19736,7 +19681,7 @@
       "group": "agents",
       "published_at": "2026-12-01T21:58:37+00:00",
       "discovered_at": "2026-12-02T22:08:03.164772+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "c3d33d0efece7869b471": {
       "id": "c3d33d0efece7869b471",
@@ -19747,7 +19692,7 @@
       "group": "agents",
       "published_at": "2026-12-01T19:28:23+00:00",
       "discovered_at": "2026-12-02T22:08:03.164772+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "e81c88043e6f4c03fcdd": {
       "id": "e81c88043e6f4c03fcdd",
@@ -19758,7 +19703,7 @@
       "group": "agents",
       "published_at": "2026-12-01T17:24:17+00:00",
       "discovered_at": "2026-12-02T22:08:03.164772+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "9a218bb1562c959032e3": {
       "id": "9a218bb1562c959032e3",
@@ -20662,7 +20607,7 @@
     "b377a7b01730b19e8a43": {
       "id": "b377a7b01730b19e8a43",
       "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_campaign=rss&at_medium=RSS",
-      "title": "Война в Украине: Москва заявила о прекращении ударов на фронте и вглубь украинской территории — на Новый год и Рождество в декабре и январе",
+      "title": "Война в Украине: Москва и Киев обменялись 500 пленными с каждой стороны",
       "source": "BBC News Русская служба",
       "source_id": "bbc-ru",
       "group": "russia",
@@ -23741,7 +23686,7 @@
       "group": "agents",
       "published_at": "2026-12-06T21:40:29+00:00",
       "discovered_at": "2026-12-10T23:14:05.144599+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "457c231f24523e069138": {
       "id": "457c231f24523e069138",
@@ -23752,7 +23697,7 @@
       "group": "agents",
       "published_at": "2026-12-05T23:57:34+00:00",
       "discovered_at": "2026-12-10T23:14:05.144599+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "28dabc43588392fb680b": {
       "id": "28dabc43588392fb680b",
@@ -23763,7 +23708,7 @@
       "group": "agents",
       "published_at": "2026-12-05T23:12:52+00:00",
       "discovered_at": "2026-12-10T23:14:05.144599+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "eabf53011189aa8c5560": {
       "id": "eabf53011189aa8c5560",
@@ -23774,7 +23719,7 @@
       "group": "agents",
       "published_at": "2026-12-05T18:13:53+00:00",
       "discovered_at": "2026-12-10T23:14:05.144599+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "a3f9a00ccdccfb7d7f5a": {
       "id": "a3f9a00ccdccfb7d7f5a",
@@ -24396,7 +24341,7 @@
       "group": "technology",
       "published_at": "2026-12-10T22:31:22+00:00",
       "discovered_at": "2026-12-10T23:14:05.144599+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "298dab46f33e680a31dd": {
       "id": "298dab46f33e680a31dd",
@@ -24407,7 +24352,7 @@
       "group": "technology",
       "published_at": "2026-12-10T21:02:53+00:00",
       "discovered_at": "2026-12-10T23:14:05.144599+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "2f2294c7a403b140e3aa": {
       "id": "2f2294c7a403b140e3aa",
@@ -25123,7 +25068,7 @@
       "group": "uk",
       "published_at": "2026-12-09T15:43:27+00:00",
       "discovered_at": "2026-12-10T23:14:05.144599+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "2cc054db9fd4eec6bea2": {
       "id": "2cc054db9fd4eec6bea2",
@@ -25134,7 +25079,7 @@
       "group": "uk",
       "published_at": "2026-12-09T15:43:10+00:00",
       "discovered_at": "2026-12-10T23:14:05.144599+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "2d97df425049d15420b6": {
       "id": "2d97df425049d15420b6",
@@ -25156,7 +25101,7 @@
       "group": "uk",
       "published_at": "2026-12-09T15:42:25+00:00",
       "discovered_at": "2026-12-10T23:14:05.144599+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "3fe991477ef921ffb6bf": {
       "id": "3fe991477ef921ffb6bf",
@@ -25167,7 +25112,7 @@
       "group": "uk",
       "published_at": "2026-12-09T15:41:01+00:00",
       "discovered_at": "2026-12-10T23:14:05.144599+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "c12358e9d6a98334d7f5": {
       "id": "c12358e9d6a98334d7f5",
@@ -25178,7 +25123,7 @@
       "group": "uk",
       "published_at": "2026-12-09T15:40:14+00:00",
       "discovered_at": "2026-12-10T23:14:05.144599+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "e4ea11afefa6af19971c": {
       "id": "e4ea11afefa6af19971c",
@@ -25376,7 +25321,7 @@
       "group": "russia",
       "published_at": "2026-12-09T00:00:00+00:00",
       "discovered_at": "2026-12-10T23:14:05.144599+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "aaa914e3107e1b00c53e": {
       "id": "aaa914e3107e1b00c53e",
@@ -25574,7 +25519,7 @@
       "group": "russia",
       "published_at": "2026-12-09T12:03:14+00:00",
       "discovered_at": "2026-12-10T23:14:05.144599+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "fa2643f8875cecf71d1f": {
       "id": "fa2643f8875cecf71d1f",
@@ -25585,7 +25530,7 @@
       "group": "russia",
       "published_at": "2026-12-08T12:19:22+00:00",
       "discovered_at": "2026-12-10T23:14:05.144599+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "f219c3ae9894bcbde289": {
       "id": "f219c3ae9894bcbde289",
@@ -25976,7 +25921,7 @@
       "group": "peace",
       "published_at": "2026-12-10T12:14:56+00:00",
       "discovered_at": "2026-12-10T23:14:05.144599+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "cecdaf55666ec3fc56de": {
       "id": "cecdaf55666ec3fc56de",
@@ -25987,7 +25932,7 @@
       "group": "peace",
       "published_at": "2026-12-10T16:23:31+00:00",
       "discovered_at": "2026-12-10T23:14:05.144599+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "a80585e976731ddce72e": {
       "id": "a80585e976731ddce72e",
@@ -25998,7 +25943,7 @@
       "group": "peace",
       "published_at": "2026-12-10T15:37:31+00:00",
       "discovered_at": "2026-12-10T23:14:05.144599+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "50c0e1680b7201e87045": {
       "id": "50c0e1680b7201e87045",
@@ -26009,7 +25954,7 @@
       "group": "peace",
       "published_at": "2026-12-10T05:00:19+00:00",
       "discovered_at": "2026-12-10T23:14:05.144599+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "af3465b275f637212709": {
       "id": "af3465b275f637212709",
@@ -26020,7 +25965,7 @@
       "group": "peace",
       "published_at": "2026-12-10T01:17:53+00:00",
       "discovered_at": "2026-12-10T23:14:05.144599+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "f0cb32ffddcdc568e66e": {
       "id": "f0cb32ffddcdc568e66e",
@@ -26031,7 +25976,7 @@
       "group": "peace",
       "published_at": "2026-12-09T17:10:54+00:00",
       "discovered_at": "2026-12-10T23:14:05.144599+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "698997cc22474d3d90ba": {
       "id": "698997cc22474d3d90ba",
@@ -27692,7 +27637,7 @@
       "group": "technology",
       "published_at": "2026-12-11T13:34:23+00:00",
       "discovered_at": "2026-12-11T15:53:00.012818+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "3087069858687facca5e": {
       "id": "3087069858687facca5e",
@@ -27703,7 +27648,7 @@
       "group": "technology",
       "published_at": "2026-12-11T11:00:59+00:00",
       "discovered_at": "2026-12-11T15:53:00.012818+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "b19c3c9495e45ff5dfbd": {
       "id": "b19c3c9495e45ff5dfbd",
@@ -28469,7 +28414,7 @@
       "group": "peace",
       "published_at": "2026-12-11T06:00:49+00:00",
       "discovered_at": "2026-12-11T15:53:00.012818+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "2711db52a37316409096": {
       "id": "2711db52a37316409096",
@@ -28480,7 +28425,7 @@
       "group": "peace",
       "published_at": "2026-12-11T01:19:41+00:00",
       "discovered_at": "2026-12-11T15:53:00.012818+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "ce12686138b9d80cbfcf": {
       "id": "ce12686138b9d80cbfcf",
@@ -29363,7 +29308,7 @@
       "group": "technology",
       "published_at": "2026-12-12T12:11:14+00:00",
       "discovered_at": "2026-12-12T15:08:30.242147+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "4585ec5ff7b7e2383ec9": {
       "id": "4585ec5ff7b7e2383ec9",
@@ -29374,7 +29319,7 @@
       "group": "technology",
       "published_at": "2026-12-12T11:00:57+00:00",
       "discovered_at": "2026-12-12T15:08:30.242147+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "ad5cfe47c0ff4229a2f8": {
       "id": "ad5cfe47c0ff4229a2f8",
@@ -29385,7 +29330,7 @@
       "group": "technology",
       "published_at": "2026-12-11T22:44:19+00:00",
       "discovered_at": "2026-12-12T15:08:30.242147+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "6335e5a055f9f1e167f2": {
       "id": "6335e5a055f9f1e167f2",
@@ -29396,7 +29341,7 @@
       "group": "technology",
       "published_at": "2026-12-11T22:24:07+00:00",
       "discovered_at": "2026-12-12T15:08:30.242147+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "7b4bc58727c13eef2a44": {
       "id": "7b4bc58727c13eef2a44",
@@ -29405,7 +29350,7 @@
       "source": "Ars Technica",
       "source_id": "ars",
       "group": "technology",
-      "published_at": "2026-12-11T21:44:27+00:00",
+      "published_at": "2026-12-15T13:30:27+00:00",
       "discovered_at": "2026-12-12T15:08:30.242147+00:00",
       "text_kind": "feed"
     },
@@ -29418,7 +29363,7 @@
       "group": "technology",
       "published_at": "2026-12-11T21:21:37+00:00",
       "discovered_at": "2026-12-12T15:08:30.242147+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "509a09f02ddfa8fe3f9f": {
       "id": "509a09f02ddfa8fe3f9f",
@@ -29429,7 +29374,7 @@
       "group": "technology",
       "published_at": "2026-12-11T20:07:30+00:00",
       "discovered_at": "2026-12-12T15:08:30.242147+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "439d009b53874e9643e3": {
       "id": "439d009b53874e9643e3",
@@ -29440,7 +29385,7 @@
       "group": "technology",
       "published_at": "2026-12-11T19:49:32+00:00",
       "discovered_at": "2026-12-12T15:08:30.242147+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "d9680d025abc3315eff4": {
       "id": "d9680d025abc3315eff4",
@@ -29451,7 +29396,7 @@
       "group": "technology",
       "published_at": "2026-12-11T19:25:36+00:00",
       "discovered_at": "2026-12-12T15:08:30.242147+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "f0026e261d542c885af2": {
       "id": "f0026e261d542c885af2",
@@ -29462,7 +29407,7 @@
       "group": "technology",
       "published_at": "2026-12-11T19:05:47+00:00",
       "discovered_at": "2026-12-12T15:08:30.242147+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "07e94ad32eeeb17dcaed": {
       "id": "07e94ad32eeeb17dcaed",
@@ -29473,7 +29418,7 @@
       "group": "technology",
       "published_at": "2026-12-11T18:41:06+00:00",
       "discovered_at": "2026-12-12T15:08:30.242147+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "a15e849e01896130227d": {
       "id": "a15e849e01896130227d",
@@ -29484,7 +29429,7 @@
       "group": "technology",
       "published_at": "2026-12-11T18:13:47+00:00",
       "discovered_at": "2026-12-12T15:08:30.242147+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "5a5136b0a598497990e5": {
       "id": "5a5136b0a598497990e5",
@@ -29495,7 +29440,7 @@
       "group": "technology",
       "published_at": "2026-12-11T16:25:10+00:00",
       "discovered_at": "2026-12-12T15:08:30.242147+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "b68feb48aa2a71ebfa1d": {
       "id": "b68feb48aa2a71ebfa1d",
@@ -29506,7 +29451,7 @@
       "group": "technology",
       "published_at": "2026-12-11T16:08:58+00:00",
       "discovered_at": "2026-12-12T15:08:30.242147+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "c54f330fe93cfe0929f4": {
       "id": "c54f330fe93cfe0929f4",
@@ -29707,7 +29652,7 @@
       "group": "russia",
       "published_at": "2026-12-13T19:31:32+00:00",
       "discovered_at": "2026-12-12T15:08:30.242147+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "4a5bf7ac422d2dfd6e03": {
       "id": "4a5bf7ac422d2dfd6e03",
@@ -29729,7 +29674,7 @@
       "group": "russia",
       "published_at": "2026-12-12T04:10:01+00:00",
       "discovered_at": "2026-12-12T15:08:30.242147+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "d3ab4de01fa66d47aecd": {
       "id": "d3ab4de01fa66d47aecd",
@@ -29740,7 +29685,7 @@
       "group": "russia",
       "published_at": "2026-12-12T12:30:45+00:00",
       "discovered_at": "2026-12-12T15:08:30.242147+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "1957ae7086e417e95c43": {
       "id": "1957ae7086e417e95c43",
@@ -29762,7 +29707,7 @@
       "group": "russia",
       "published_at": "2026-12-12T09:31:06+00:00",
       "discovered_at": "2026-12-12T15:08:30.242147+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "701a94c42be81062909c": {
       "id": "701a94c42be81062909c",
@@ -30953,8 +30898,7 @@
       "group": "agents",
       "published_at": "2026-12-12T21:59:07+00:00",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed",
-      "ref": "A73"
+      "text_kind": "feed"
     },
     "4fe65cbc93b0ecf0b212": {
       "id": "4fe65cbc93b0ecf0b212",
@@ -30965,8 +30909,7 @@
       "group": "agents",
       "published_at": "2026-12-12T20:04:12+00:00",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed",
-      "ref": "A77"
+      "text_kind": "feed"
     },
     "e3b26e5322bd2d5c0417": {
       "id": "e3b26e5322bd2d5c0417",
@@ -30977,8 +30920,7 @@
       "group": "agents",
       "published_at": "2026-12-12T17:32:19+00:00",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed",
-      "ref": "A81"
+      "text_kind": "feed"
     },
     "0576741ce87bead7f5c4": {
       "id": "0576741ce87bead7f5c4",
@@ -30989,8 +30931,7 @@
       "group": "agents",
       "published_at": "2026-12-13T01:28:47+00:00",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed",
-      "ref": "A67"
+      "text_kind": "feed"
     },
     "809d5ea15c65ed5e7d25": {
       "id": "809d5ea15c65ed5e7d25",
@@ -31001,8 +30942,7 @@
       "group": "agents",
       "published_at": "2026-12-12T23:54:53+00:00",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed",
-      "ref": "A69"
+      "text_kind": "feed"
     },
     "4c67cf659ca71700c4f2": {
       "id": "4c67cf659ca71700c4f2",
@@ -31013,8 +30953,7 @@
       "group": "agents",
       "published_at": "2026-12-12T23:35:39+00:00",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed",
-      "ref": "A71"
+      "text_kind": "feed"
     },
     "fe87995bad3e183eee67": {
       "id": "fe87995bad3e183eee67",
@@ -31025,7 +30964,7 @@
       "group": "technology",
       "published_at": "2026-12-13T13:00:00+00:00",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "6cdfccfe5e211bc722cc": {
       "id": "6cdfccfe5e211bc722cc",
@@ -31036,7 +30975,7 @@
       "group": "technology",
       "published_at": "2026-12-12T19:13:02+00:00",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "a9bb80f03bcf56140926": {
       "id": "a9bb80f03bcf56140926",
@@ -31094,7 +31033,7 @@
       "group": "technology",
       "published_at": "2026-12-13T12:05:14+00:00",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "28ae4668ffb7dceb47dd": {
       "id": "28ae4668ffb7dceb47dd",
@@ -31105,7 +31044,7 @@
       "group": "world",
       "published_at": "2026-12-13T10:38:08+00:00",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "8d70d362978c9340c265": {
       "id": "8d70d362978c9340c265",
@@ -31212,7 +31151,7 @@
       "group": "world",
       "published_at": "2026-12-13T00:02:27+00:00",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "c004a4c057221b6c0cd3": {
       "id": "c004a4c057221b6c0cd3",
@@ -31223,7 +31162,7 @@
       "group": "world",
       "published_at": "2026-12-13T00:27:57+00:00",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "937f527e42597bbb1fbd": {
       "id": "937f527e42597bbb1fbd",
@@ -31258,7 +31197,7 @@
       "group": "russia",
       "published_at": "2026-12-13T12:54:12+00:00",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "d23e0eda12bdea59cb9e": {
       "id": "d23e0eda12bdea59cb9e",
@@ -31269,7 +31208,7 @@
       "group": "russia",
       "published_at": "2026-12-13T08:03:17+00:00",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "9f26ed5746e3cb8d9e85": {
       "id": "9f26ed5746e3cb8d9e85",
@@ -31291,7 +31230,7 @@
       "group": "russia",
       "published_at": "2026-12-12T22:14:13+00:00",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "faff4fafb0c77b6608f3": {
       "id": "faff4fafb0c77b6608f3",
@@ -31302,7 +31241,7 @@
       "group": "russia",
       "published_at": "2026-12-12T17:57:05+00:00",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "9e8517ecf4e723c1bbb0": {
       "id": "9e8517ecf4e723c1bbb0",
@@ -31452,8 +31391,7 @@
       "group": "peace",
       "published_at": "2026-12-12T20:15:54+00:00",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed",
-      "ref": "A40"
+      "text_kind": "feed"
     },
     "fe7bb18475ab2638daa0": {
       "id": "fe7bb18475ab2638daa0",
@@ -31464,7 +31402,7 @@
       "group": "technology",
       "published_at": "2026-12-12T21:44:48Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "946d55900a2635917b70": {
       "id": "946d55900a2635917b70",
@@ -31475,7 +31413,7 @@
       "group": "technology",
       "published_at": "2026-12-12T18:11:14Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "c246c7b30bfd0ae13334": {
       "id": "c246c7b30bfd0ae13334",
@@ -31497,7 +31435,7 @@
       "group": "technology",
       "published_at": "2026-12-12T22:48:46Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "c7d69b590eac795a8cce": {
       "id": "c7d69b590eac795a8cce",
@@ -31508,7 +31446,7 @@
       "group": "technology",
       "published_at": "2026-12-12T20:19:27Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "95b1be2cd30d35f964bf": {
       "id": "95b1be2cd30d35f964bf",
@@ -31519,7 +31457,7 @@
       "group": "technology",
       "published_at": "2026-12-12T17:42:47Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "f8473c5730a30e806c52": {
       "id": "f8473c5730a30e806c52",
@@ -31530,7 +31468,7 @@
       "group": "technology",
       "published_at": "2026-12-12T17:02:50Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "625b4eef8d28f76d8909": {
       "id": "625b4eef8d28f76d8909",
@@ -31541,7 +31479,7 @@
       "group": "technology",
       "published_at": "2026-12-13T04:16:47Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "403507d7b06e6d545b22": {
       "id": "403507d7b06e6d545b22",
@@ -31552,7 +31490,7 @@
       "group": "technology",
       "published_at": "2026-12-12T17:04:55Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "2c4203d6cbacfa218a8b": {
       "id": "2c4203d6cbacfa218a8b",
@@ -31574,7 +31512,7 @@
       "group": "technology",
       "published_at": "2026-12-13T05:21:47Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "97c3a1d88fa6d6800325": {
       "id": "97c3a1d88fa6d6800325",
@@ -31585,7 +31523,7 @@
       "group": "technology",
       "published_at": "2026-12-13T00:21:40Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "9ee1e274b4bda26422ab": {
       "id": "9ee1e274b4bda26422ab",
@@ -31607,7 +31545,7 @@
       "group": "technology",
       "published_at": "2026-12-13T01:05:38Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "091a17e7e4a825924874": {
       "id": "091a17e7e4a825924874",
@@ -31618,7 +31556,7 @@
       "group": "technology",
       "published_at": "2026-12-12T15:44:21Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "2a22cccdccef0b8bf808": {
       "id": "2a22cccdccef0b8bf808",
@@ -31629,7 +31567,7 @@
       "group": "technology",
       "published_at": "2026-12-12T15:10:30Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "af35e8ade349292c21bb": {
       "id": "af35e8ade349292c21bb",
@@ -31640,7 +31578,7 @@
       "group": "technology",
       "published_at": "2026-12-12T21:00:02Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "3e84cf06cb56e8f2ad64": {
       "id": "3e84cf06cb56e8f2ad64",
@@ -31663,7 +31601,7 @@
       "group": "technology",
       "published_at": "2026-12-12T17:52:08Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "354599a116ca5cf59fb2": {
       "id": "354599a116ca5cf59fb2",
@@ -31685,7 +31623,7 @@
       "group": "technology",
       "published_at": "2026-12-12T21:13:04Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "e0d0662f948a29034b05": {
       "id": "e0d0662f948a29034b05",
@@ -31696,7 +31634,7 @@
       "group": "technology",
       "published_at": "2026-12-13T04:34:55Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "3d41be22ece6dd7f5146": {
       "id": "3d41be22ece6dd7f5146",
@@ -31707,7 +31645,7 @@
       "group": "technology",
       "published_at": "2026-12-12T20:33:39Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "d5ce4b6aa0050d918aeb": {
       "id": "d5ce4b6aa0050d918aeb",
@@ -31729,7 +31667,7 @@
       "group": "technology",
       "published_at": "2026-12-13T13:10:05Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "bff3a4eedcf5db9aa2d6": {
       "id": "bff3a4eedcf5db9aa2d6",
@@ -31740,7 +31678,7 @@
       "group": "technology",
       "published_at": "2026-12-12T21:35:37Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "ce6040cfb7f1b1f1f840": {
       "id": "ce6040cfb7f1b1f1f840",
@@ -31751,7 +31689,7 @@
       "group": "technology",
       "published_at": "2026-12-13T04:45:00Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "aeae44589b0d3d563d3c": {
       "id": "aeae44589b0d3d563d3c",
@@ -31773,7 +31711,7 @@
       "group": "technology",
       "published_at": "2026-12-12T22:17:45Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "62ea4fa44c4c27fa2a36": {
       "id": "62ea4fa44c4c27fa2a36",
@@ -31784,7 +31722,7 @@
       "group": "agents",
       "published_at": "2026-12-12T18:35:46Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A79"
     },
     "fb68c370765a9840d454": {
@@ -31796,7 +31734,7 @@
       "group": "technology",
       "published_at": "2026-12-13T01:03:29Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "fe0f06fa7f9ea47a1a87": {
       "id": "fe0f06fa7f9ea47a1a87",
@@ -31818,7 +31756,7 @@
       "group": "technology",
       "published_at": "2026-12-13T10:33:27Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "576072c60ee6d1e9c48f": {
       "id": "576072c60ee6d1e9c48f",
@@ -31829,7 +31767,7 @@
       "group": "agents",
       "published_at": "2026-12-12T16:36:49Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "0afe0cc5bc9ff452da07": {
       "id": "0afe0cc5bc9ff452da07",
@@ -31840,7 +31778,7 @@
       "group": "agents",
       "published_at": "2026-12-12T17:58:30Z",
       "discovered_at": "2026-12-13T13:56:22.882978+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "f49ded858a12351fb155": {
       "id": "f49ded858a12351fb155",
@@ -32249,8 +32187,7 @@
       "group": "agents",
       "published_at": "2026-12-14T01:16:10+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
-      "ref": "A45"
+      "text_kind": "feed"
     },
     "c7705fb4ece042b3e30f": {
       "id": "c7705fb4ece042b3e30f",
@@ -32261,8 +32198,7 @@
       "group": "agents",
       "published_at": "2026-12-13T23:45:15+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
-      "ref": "A49"
+      "text_kind": "feed"
     },
     "e778e8e8502a35e8eaba": {
       "id": "e778e8e8502a35e8eaba",
@@ -32273,8 +32209,7 @@
       "group": "agents",
       "published_at": "2026-12-13T22:16:51+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
-      "ref": "A53"
+      "text_kind": "feed"
     },
     "a4cd47f53ff6ae201d17": {
       "id": "a4cd47f53ff6ae201d17",
@@ -32285,7 +32220,7 @@
       "group": "technology",
       "published_at": "2026-12-14T12:00:00+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A14"
     },
     "74117042e959bb6b0ad2": {
@@ -32297,7 +32232,7 @@
       "group": "technology",
       "published_at": "2026-12-14T10:36:50+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A32"
     },
     "f39ba0158385aaf494c5": {
@@ -32309,7 +32244,7 @@
       "group": "technology",
       "published_at": "2026-12-13T19:43:13+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A57"
     },
     "f89367413d06df9a600a": {
@@ -32321,7 +32256,7 @@
       "group": "technology",
       "published_at": "2026-12-13T15:34:23+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A60"
     },
     "dd5cc1bdc2f8f37c593d": {
@@ -32333,7 +32268,7 @@
       "group": "technology",
       "published_at": "2026-12-13T15:30:00+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A63"
     },
     "799f01580f7d276254f3": {
@@ -32345,7 +32280,7 @@
       "group": "technology",
       "published_at": "2026-12-13T15:28:44+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "41831c64d0bc84a25fd0": {
       "id": "41831c64d0bc84a25fd0",
@@ -32356,7 +32291,7 @@
       "group": "technology",
       "published_at": "2026-12-13T15:00:00+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "1ffbb9cf19a6205565ed": {
       "id": "1ffbb9cf19a6205565ed",
@@ -32367,7 +32302,7 @@
       "group": "technology",
       "published_at": "2026-12-13T14:00:00+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "98cb62bde7e76e145a13": {
       "id": "98cb62bde7e76e145a13",
@@ -32378,7 +32313,7 @@
       "group": "technology",
       "published_at": "2026-12-14T12:00:59+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A8"
     },
     "d5bf3c95c75b42866208": {
@@ -32390,7 +32325,7 @@
       "group": "world",
       "published_at": "2026-12-14T09:43:56+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A38"
     },
     "88be31aa1986d993997f": {
@@ -32402,7 +32337,7 @@
       "group": "world",
       "published_at": "2026-12-14T14:14:09+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A9"
     },
     "6a1e5fdf351b7f4d2ddc": {
@@ -32414,7 +32349,7 @@
       "group": "world",
       "published_at": "2026-12-14T09:15:49+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A47"
     },
     "404cae7c691e370f68d3": {
@@ -32426,7 +32361,7 @@
       "group": "world",
       "published_at": "2026-12-14T06:57:45+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A55"
     },
     "88f70dc49c9e9ae6e992": {
@@ -32438,7 +32373,7 @@
       "group": "world",
       "published_at": "2026-12-14T14:11:36+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A15"
     },
     "68ac26e34baadefc8f03": {
@@ -32450,7 +32385,7 @@
       "group": "world",
       "published_at": "2026-12-14T12:38:03+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A21"
     },
     "51a9e7da227acb4e4bef": {
@@ -32462,7 +32397,7 @@
       "group": "world",
       "published_at": "2026-12-14T12:36:25+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A27"
     },
     "0b0a4008f29aa58ad5ab": {
@@ -32474,7 +32409,7 @@
       "group": "world",
       "published_at": "2026-12-14T10:55:44+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A33"
     },
     "ca200ec9d903038b20e4": {
@@ -32486,7 +32421,7 @@
       "group": "world",
       "published_at": "2026-12-14T05:17:58+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A61"
     },
     "6b19e6f6c9208881967f": {
@@ -32498,7 +32433,7 @@
       "group": "world",
       "published_at": "2026-12-14T07:54:07+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A51"
     },
     "5533e537215d79c737d2": {
@@ -32510,7 +32445,7 @@
       "group": "world",
       "published_at": "2026-12-13T20:59:41+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A70"
     },
     "1fdd84a5e70252da2464": {
@@ -32522,7 +32457,7 @@
       "group": "world",
       "published_at": "2026-12-14T05:18:43+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A58"
     },
     "cd078b7a235e7a9f9cd1": {
@@ -32534,7 +32469,7 @@
       "group": "world",
       "published_at": "2026-12-13T18:45:13+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A76"
     },
     "5996a1f7e7de7c02c4b4": {
@@ -32546,7 +32481,7 @@
       "group": "world",
       "published_at": "2026-12-13T20:10:42+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A72"
     },
     "0e6b2e528c9b979ba16e": {
@@ -32558,7 +32493,7 @@
       "group": "world",
       "published_at": "2026-12-14T09:19:52+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A43"
     },
     "9ad820351937095b760f": {
@@ -32570,7 +32505,7 @@
       "group": "world",
       "published_at": "2026-12-14T01:45:17+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A64"
     },
     "905b6761e0109a02ffbe": {
@@ -32582,7 +32517,7 @@
       "group": "world",
       "published_at": "2026-12-13T19:02:42+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A74"
     },
     "8b18d56db2cd809a8b57": {
@@ -32594,8 +32529,7 @@
       "group": "world",
       "published_at": "2026-12-14T14:56:59+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
-      "ref": "A3"
+      "text_kind": "feed"
     },
     "983ce9a1f6a83ae2b3af": {
       "id": "983ce9a1f6a83ae2b3af",
@@ -32606,7 +32540,7 @@
       "group": "world",
       "published_at": "2026-12-14T00:28:12+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A66"
     },
     "eef1b78c3ec90cd10526": {
@@ -32618,7 +32552,7 @@
       "group": "world",
       "published_at": "2026-12-13T23:34:11+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A68"
     },
     "9533a618b026fd0d5a90": {
@@ -32631,7 +32565,7 @@
       "published_at": "2026-12-14T11:18:32+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
       "text_kind": "page",
-      "ref": "A4"
+      "ref": "A46"
     },
     "a3d9be4d776ba053bfae": {
       "id": "a3d9be4d776ba053bfae",
@@ -32642,8 +32576,7 @@
       "group": "uk",
       "published_at": "2026-12-14T09:48:49+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "page",
-      "ref": "A10"
+      "text_kind": "feed"
     },
     "8dbc920647c146610665": {
       "id": "8dbc920647c146610665",
@@ -32654,8 +32587,7 @@
       "group": "uk",
       "published_at": "2026-12-14T09:42:46+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "page",
-      "ref": "A16"
+      "text_kind": "feed"
     },
     "cf410608f4693842ff07": {
       "id": "cf410608f4693842ff07",
@@ -32666,7 +32598,7 @@
       "group": "uk",
       "published_at": "2026-12-14T09:21:48+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "page",
+      "text_kind": "metadata",
       "ref": "A22"
     },
     "5468a0a00f09d539061b": {
@@ -32678,7 +32610,7 @@
       "group": "uk",
       "published_at": "2026-12-14T09:21:12+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "page",
+      "text_kind": "metadata",
       "ref": "A28"
     },
     "436b6295575fed7aadd6": {
@@ -32690,8 +32622,7 @@
       "group": "russia",
       "published_at": "2026-12-14T14:46:00+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
-      "ref": "A5"
+      "text_kind": "feed"
     },
     "2d6dc921194a2af7571b": {
       "id": "2d6dc921194a2af7571b",
@@ -32702,7 +32633,7 @@
       "group": "russia",
       "published_at": "2026-12-14T08:40:13+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "9d68ae7f1a780a00d7cd": {
       "id": "9d68ae7f1a780a00d7cd",
@@ -32733,7 +32664,7 @@
       "source": "BBC News Русская служба",
       "source_id": "bbc-ru",
       "group": "russia",
-      "published_at": "2026-12-14T10:33:45+00:00",
+      "published_at": "2026-12-14T16:42:20+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
       "text_kind": "feed"
     },
@@ -32746,8 +32677,7 @@
       "group": "russia",
       "published_at": "2026-12-14T13:17:45+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
-      "ref": "A44"
+      "text_kind": "feed"
     },
     "1c286df69245352997b7": {
       "id": "1c286df69245352997b7",
@@ -32758,7 +32688,7 @@
       "group": "russia",
       "published_at": "2026-12-13T21:05:54+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "6a7abaaac2346af5af33": {
       "id": "6a7abaaac2346af5af33",
@@ -32780,7 +32710,7 @@
       "group": "russia",
       "published_at": "2026-12-14T14:31:36+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A11"
     },
     "f57f28ea81e1b192cd51": {
@@ -32792,7 +32722,7 @@
       "group": "russia",
       "published_at": "2026-12-14T14:28:03+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A17"
     },
     "7324af0e1f54a8f0bfcb": {
@@ -32804,7 +32734,7 @@
       "group": "russia",
       "published_at": "2026-12-14T13:59:00+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A23"
     },
     "f5dde4e4d99893549788": {
@@ -32816,7 +32746,7 @@
       "group": "russia",
       "published_at": "2026-12-14T13:23:36+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A29"
     },
     "07ea170436c6768cb3c2": {
@@ -32828,7 +32758,7 @@
       "group": "russia",
       "published_at": "2026-12-14T13:19:17+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A34"
     },
     "322f535b2ac4e346c5fa": {
@@ -32840,7 +32770,7 @@
       "group": "russia",
       "published_at": "2026-12-14T13:17:56+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A39"
     },
     "c8e9e44e6f5205a5e3ad": {
@@ -32852,7 +32782,7 @@
       "group": "russia",
       "published_at": "2026-12-14T13:08:15+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A48"
     },
     "cef91190515676af5fd0": {
@@ -32864,7 +32794,7 @@
       "group": "russia",
       "published_at": "2026-12-14T12:51:50+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A52"
     },
     "34073d7394f90391d29b": {
@@ -32876,7 +32806,7 @@
       "group": "russia",
       "published_at": "2026-12-14T12:21:15+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "347d1dfc72c238c6eb20": {
       "id": "347d1dfc72c238c6eb20",
@@ -32887,7 +32817,7 @@
       "group": "russia",
       "published_at": "2026-12-14T11:54:11+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "c989455e5ca469352389": {
       "id": "c989455e5ca469352389",
@@ -32898,7 +32828,7 @@
       "group": "russia",
       "published_at": "2026-12-14T11:46:41+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "71109ccf9e133609a77f": {
       "id": "71109ccf9e133609a77f",
@@ -32909,7 +32839,7 @@
       "group": "russia",
       "published_at": "2026-12-14T11:00:17+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "11ee6bd7f2f51d3f3566": {
       "id": "11ee6bd7f2f51d3f3566",
@@ -32920,7 +32850,7 @@
       "group": "russia",
       "published_at": "2026-12-14T10:27:23+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "a457128ad95c801f4d1a": {
       "id": "a457128ad95c801f4d1a",
@@ -32931,7 +32861,7 @@
       "group": "russia",
       "published_at": "2026-12-14T09:33:02+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "4b381227d50bc5dc9488": {
       "id": "4b381227d50bc5dc9488",
@@ -32942,7 +32872,7 @@
       "group": "russia",
       "published_at": "2026-12-14T09:08:44+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "d96b906e503fa2252ca6": {
       "id": "d96b906e503fa2252ca6",
@@ -32953,7 +32883,7 @@
       "group": "russia",
       "published_at": "2026-12-14T07:46:41+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "6b5a643104ad38a85474": {
       "id": "6b5a643104ad38a85474",
@@ -32964,7 +32894,7 @@
       "group": "russia",
       "published_at": "2026-12-14T07:44:09+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "f2f740042dd21ab775a5": {
       "id": "f2f740042dd21ab775a5",
@@ -32975,7 +32905,7 @@
       "group": "russia",
       "published_at": "2026-12-14T07:13:44+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "7a42b44c737f38210c86": {
       "id": "7a42b44c737f38210c86",
@@ -32986,7 +32916,7 @@
       "group": "russia",
       "published_at": "2026-12-14T06:58:24+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "500ad3cf770183ffee13": {
       "id": "500ad3cf770183ffee13",
@@ -32997,7 +32927,7 @@
       "group": "russia",
       "published_at": "2026-12-14T06:36:19+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "99c072a92cb1e1634acc": {
       "id": "99c072a92cb1e1634acc",
@@ -33008,7 +32938,7 @@
       "group": "russia",
       "published_at": "2026-12-14T06:16:40+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "ebd0ef1493d597ca3a93": {
       "id": "ebd0ef1493d597ca3a93",
@@ -33019,7 +32949,7 @@
       "group": "russia",
       "published_at": "2026-12-14T06:01:55+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "41412e71bf57ccf01d49": {
       "id": "41412e71bf57ccf01d49",
@@ -33030,7 +32960,7 @@
       "group": "russia",
       "published_at": "2026-12-14T05:48:15+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "f5d0396b3779423d9f3f": {
       "id": "f5d0396b3779423d9f3f",
@@ -33041,7 +32971,7 @@
       "group": "russia",
       "published_at": "2026-12-14T05:20:43+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "69ed9ebd18cd21afeb8b": {
       "id": "69ed9ebd18cd21afeb8b",
@@ -33052,7 +32982,7 @@
       "group": "russia",
       "published_at": "2026-12-14T05:00:06+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "fd2099eddf6dcc177cae": {
       "id": "fd2099eddf6dcc177cae",
@@ -33063,7 +32993,7 @@
       "group": "russia",
       "published_at": "2026-12-13T18:18:12+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "6425508610ee381383f5": {
       "id": "6425508610ee381383f5",
@@ -33074,7 +33004,7 @@
       "group": "russia",
       "published_at": "2026-12-13T17:19:48+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "d759bd83441e1eb93db3": {
       "id": "d759bd83441e1eb93db3",
@@ -33085,7 +33015,7 @@
       "group": "russia",
       "published_at": "2026-12-13T17:19:12+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "c65b2b59a6a8d547f425": {
       "id": "c65b2b59a6a8d547f425",
@@ -33096,7 +33026,7 @@
       "group": "russia",
       "published_at": "2026-12-13T15:59:47+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "e37346b44af786b20445": {
       "id": "e37346b44af786b20445",
@@ -33107,31 +33037,29 @@
       "group": "russia",
       "published_at": "2026-12-13T14:52:34+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "05f9e05a14afbd372ead": {
       "id": "05f9e05a14afbd372ead",
       "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-      "title": "Putin to address G20 by video link but will not speak about Ukraine – latest updates",
+      "title": "World leaders gather at Trump’s Mar-a-lago resort – as it happened",
       "source": "The Guardian · Ukraine",
       "source_id": "guardian-ukraine",
       "group": "peace",
-      "published_at": "2026-12-14T14:57:22+00:00",
+      "published_at": "2026-12-15T06:07:03+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
-      "ref": "A6"
+      "text_kind": "feed"
     },
     "d0d62f9bbf7fb730af2c": {
       "id": "d0d62f9bbf7fb730af2c",
       "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
-      "title": "EU split over Russian tourism ban – Europe live",
+      "title": "EU split over Russian tourism ban – as it happened",
       "source": "The Guardian · Ukraine",
       "source_id": "guardian-ukraine",
       "group": "peace",
-      "published_at": "2026-12-14T14:49:22+00:00",
+      "published_at": "2026-12-14T15:33:29+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
-      "ref": "A12"
+      "text_kind": "feed"
     },
     "68f79da61dc86c9d4d97": {
       "id": "68f79da61dc86c9d4d97",
@@ -33142,8 +33070,7 @@
       "group": "peace",
       "published_at": "2026-12-14T12:00:50+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
-      "ref": "A18"
+      "text_kind": "feed"
     },
     "ef9ffdd1a3ea4be45130": {
       "id": "ef9ffdd1a3ea4be45130",
@@ -33154,8 +33081,7 @@
       "group": "peace",
       "published_at": "2026-12-14T12:00:22+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
-      "ref": "A24"
+      "text_kind": "feed"
     },
     "270818bc06a568b9ca96": {
       "id": "270818bc06a568b9ca96",
@@ -33166,8 +33092,7 @@
       "group": "peace",
       "published_at": "2026-12-14T00:38:30+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
-      "ref": "A30"
+      "text_kind": "feed"
     },
     "84240f2911de0eb56b57": {
       "id": "84240f2911de0eb56b57",
@@ -33178,8 +33103,7 @@
       "group": "peace",
       "published_at": "2026-12-13T20:00:12+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
-      "ref": "A35"
+      "text_kind": "feed"
     },
     "708bca9e840cce1bed78": {
       "id": "708bca9e840cce1bed78",
@@ -33190,8 +33114,7 @@
       "group": "technology",
       "published_at": "2026-12-14T11:52:31Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
-      "ref": "A20"
+      "text_kind": "feed"
     },
     "d6f7c8786be57d1c1073": {
       "id": "d6f7c8786be57d1c1073",
@@ -33202,7 +33125,7 @@
       "group": "agents",
       "published_at": "2026-12-12T21:18:38Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A75"
     },
     "8ae94da9666152f5602a": {
@@ -33214,8 +33137,7 @@
       "group": "technology",
       "published_at": "2026-12-14T12:40:17Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
-      "ref": "A2"
+      "text_kind": "feed"
     },
     "d447a67b49d1cf9275d9": {
       "id": "d447a67b49d1cf9275d9",
@@ -33226,7 +33148,7 @@
       "group": "technology",
       "published_at": "2026-12-13T19:39:58Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "2e77078ff31181774645": {
       "id": "2e77078ff31181774645",
@@ -33237,7 +33159,7 @@
       "group": "technology",
       "published_at": "2026-12-13T14:28:14Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "54fcf538b0c0a36472c6": {
       "id": "54fcf538b0c0a36472c6",
@@ -33248,8 +33170,7 @@
       "group": "technology",
       "published_at": "2026-12-13T23:31:19Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
-      "ref": "A54"
+      "text_kind": "feed"
     },
     "85dd5c6499a957d30e78": {
       "id": "85dd5c6499a957d30e78",
@@ -33260,8 +33181,7 @@
       "group": "technology",
       "published_at": "2026-12-14T01:37:28Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
-      "ref": "A37"
+      "text_kind": "feed"
     },
     "633b02f51097aa6f6868": {
       "id": "633b02f51097aa6f6868",
@@ -33272,7 +33192,7 @@
       "group": "technology",
       "published_at": "2026-12-13T13:22:22Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "01d76b94a27de41bc5e7": {
       "id": "01d76b94a27de41bc5e7",
@@ -33283,7 +33203,7 @@
       "group": "technology",
       "published_at": "2026-12-13T19:06:06Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "cf908ba93c4c9c88a05d": {
       "id": "cf908ba93c4c9c88a05d",
@@ -33294,7 +33214,7 @@
       "group": "technology",
       "published_at": "2026-12-13T14:14:38Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "eb5f38289c5f4822abd2": {
       "id": "eb5f38289c5f4822abd2",
@@ -33305,7 +33225,7 @@
       "group": "technology",
       "published_at": "2026-12-13T12:37:27Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "840ed98cd859396281aa": {
       "id": "840ed98cd859396281aa",
@@ -33327,7 +33247,7 @@
       "group": "technology",
       "published_at": "2026-12-13T14:26:20Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "25334ab40b78c7e9314b": {
       "id": "25334ab40b78c7e9314b",
@@ -33338,8 +33258,7 @@
       "group": "technology",
       "published_at": "2026-12-14T00:31:21Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
-      "ref": "A50"
+      "text_kind": "feed"
     },
     "203263f55c2bc1cafdfc": {
       "id": "203263f55c2bc1cafdfc",
@@ -33350,7 +33269,7 @@
       "group": "technology",
       "published_at": "2026-12-13T11:30:43Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "1f15bbe2ef023fa3da2d": {
       "id": "1f15bbe2ef023fa3da2d",
@@ -33361,7 +33280,7 @@
       "group": "technology",
       "published_at": "2026-12-13T03:53:26Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "dae288406db387e94f90": {
       "id": "dae288406db387e94f90",
@@ -33372,7 +33291,7 @@
       "group": "technology",
       "published_at": "2026-12-13T18:56:23Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "6b207a0b4e7c7cbfc38f": {
       "id": "6b207a0b4e7c7cbfc38f",
@@ -33394,7 +33313,7 @@
       "group": "technology",
       "published_at": "2026-12-13T15:46:35Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "40dceb6ef7dead7739a2": {
       "id": "40dceb6ef7dead7739a2",
@@ -33416,8 +33335,7 @@
       "group": "technology",
       "published_at": "2026-12-14T10:40:24Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
-      "ref": "A26"
+      "text_kind": "feed"
     },
     "ae821df63b1bc0b84b0d": {
       "id": "ae821df63b1bc0b84b0d",
@@ -33428,7 +33346,7 @@
       "group": "technology",
       "published_at": "2026-12-13T04:08:35Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "b8db7a4c387e10f7b416": {
       "id": "b8db7a4c387e10f7b416",
@@ -33439,7 +33357,7 @@
       "group": "technology",
       "published_at": "2026-12-12T23:24:58Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "6ec27ead27939e3c1e0f": {
       "id": "6ec27ead27939e3c1e0f",
@@ -33450,7 +33368,7 @@
       "group": "technology",
       "published_at": "2026-12-13T18:50:14Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "ca0bd997a938e0da94f3": {
       "id": "ca0bd997a938e0da94f3",
@@ -33461,8 +33379,7 @@
       "group": "technology",
       "published_at": "2026-12-14T00:33:06Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
-      "ref": "A46"
+      "text_kind": "feed"
     },
     "8a1cec9a4667c77b9d75": {
       "id": "8a1cec9a4667c77b9d75",
@@ -33484,7 +33401,7 @@
       "group": "technology",
       "published_at": "2026-12-12T19:38:39Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "9f40c47a2278414ceea1": {
       "id": "9f40c47a2278414ceea1",
@@ -33495,7 +33412,7 @@
       "group": "technology",
       "published_at": "2026-12-13T17:06:04Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed"
+      "text_kind": "metadata"
     },
     "bff87c6765b39adbac63": {
       "id": "bff87c6765b39adbac63",
@@ -33506,8 +33423,7 @@
       "group": "technology",
       "published_at": "2026-12-14T00:45:48Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
-      "ref": "A42"
+      "text_kind": "feed"
     },
     "a9da4d69cec054c4d48d": {
       "id": "a9da4d69cec054c4d48d",
@@ -33518,7 +33434,7 @@
       "group": "agents",
       "published_at": "2026-12-13T18:47:49Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A56"
     },
     "2791a32688946aaa6e11": {
@@ -33530,7 +33446,7 @@
       "group": "agents",
       "published_at": "2026-12-13T17:35:02Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A62"
     },
     "9c273603e006ba92b3da": {
@@ -33542,7 +33458,7 @@
       "group": "agents",
       "published_at": "2026-12-13T18:11:13Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A59"
     },
     "d0a6308da2eec8f64de5": {
@@ -33554,7 +33470,7 @@
       "group": "agents",
       "published_at": "2026-12-13T14:22:07Z",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "ref": "A65"
     },
     "678e89c8b21f1975e2f1": {
@@ -33566,7 +33482,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 322751,
       "date_kind": "discovery",
       "ref": "A1"
@@ -33580,7 +33496,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 294906,
       "date_kind": "discovery",
       "ref": "A7"
@@ -33594,7 +33510,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 272061,
       "date_kind": "discovery",
       "ref": "A13"
@@ -33608,7 +33524,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 220265,
       "date_kind": "discovery"
     },
@@ -33621,7 +33537,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 212936,
       "date_kind": "discovery"
     },
@@ -33634,7 +33550,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 188512,
       "date_kind": "discovery"
     },
@@ -33647,7 +33563,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 182196,
       "date_kind": "discovery"
     },
@@ -33660,7 +33576,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 160841,
       "date_kind": "discovery"
     },
@@ -33673,7 +33589,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 150787,
       "date_kind": "discovery"
     },
@@ -33686,7 +33602,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 143979,
       "date_kind": "discovery"
     },
@@ -33699,7 +33615,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 129198,
       "date_kind": "discovery"
     },
@@ -33712,7 +33628,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 123450,
       "date_kind": "discovery"
     },
@@ -33725,7 +33641,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 122881,
       "date_kind": "discovery"
     },
@@ -33738,7 +33654,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 121822,
       "date_kind": "discovery"
     },
@@ -33751,7 +33667,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 110086,
       "date_kind": "discovery"
     },
@@ -33764,7 +33680,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 98235,
       "date_kind": "discovery",
       "ref": "A19"
@@ -33778,7 +33694,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 48676,
       "date_kind": "discovery",
       "ref": "A25"
@@ -33792,7 +33708,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 41137,
       "date_kind": "discovery",
       "ref": "A31"
@@ -33806,7 +33722,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 25534,
       "date_kind": "discovery",
       "ref": "A36"
@@ -33820,7 +33736,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 11649,
       "date_kind": "discovery",
       "ref": "A41"
@@ -33834,7 +33750,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 10564,
       "date_kind": "discovery"
     },
@@ -33847,7 +33763,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 7682,
       "date_kind": "discovery"
     },
@@ -33860,7 +33776,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 7550,
       "date_kind": "discovery"
     },
@@ -33873,7 +33789,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 7409,
       "date_kind": "discovery"
     },
@@ -33886,7 +33802,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 7284,
       "date_kind": "discovery"
     },
@@ -33899,7 +33815,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 6888,
       "date_kind": "discovery"
     },
@@ -33912,7 +33828,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 6575,
       "date_kind": "discovery"
     },
@@ -33925,7 +33841,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 6344,
       "date_kind": "discovery"
     },
@@ -33938,7 +33854,7 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 6166,
       "date_kind": "discovery"
     },
@@ -33951,8 +33867,2686 @@
       "group": "agents",
       "published_at": "2026-12-14T14:57:43.654481+00:00",
       "discovered_at": "2026-12-14T14:57:43.654481+00:00",
-      "text_kind": "feed",
+      "text_kind": "metadata",
       "stars": 5918,
+      "date_kind": "discovery"
+    },
+    "e4d826c3323868c55d7d": {
+      "id": "e4d826c3323868c55d7d",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.4",
+      "title": "0.179.0-alpha.4",
+      "source": "Codex releases",
+      "source_id": "codex",
+      "group": "agents",
+      "published_at": "2026-12-15T16:40:51+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A66"
+    },
+    "e3f0a91cd8bab6965941": {
+      "id": "e3f0a91cd8bab6965941",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3",
+      "title": "0.179.0-alpha.3",
+      "source": "Codex releases",
+      "source_id": "codex",
+      "group": "agents",
+      "published_at": "2026-12-15T04:06:58+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A83"
+    },
+    "7353dca3b2c8d4f424fa": {
+      "id": "7353dca3b2c8d4f424fa",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.2",
+      "title": "0.178.0-alpha.5.2",
+      "source": "Codex releases",
+      "source_id": "codex",
+      "group": "agents",
+      "published_at": "2026-12-15T03:44:50+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A85"
+    },
+    "ee3d3cae2abad45faa85": {
+      "id": "ee3d3cae2abad45faa85",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.2",
+      "title": "0.179.0-alpha.2",
+      "source": "Codex releases",
+      "source_id": "codex",
+      "group": "agents",
+      "published_at": "2026-12-14T22:08:07+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A98"
+    },
+    "08137ca5f085a7837aea": {
+      "id": "08137ca5f085a7837aea",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.1",
+      "title": "0.178.0-alpha.5.1",
+      "source": "Codex releases",
+      "source_id": "codex",
+      "group": "agents",
+      "published_at": "2026-12-14T22:14:57+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A97"
+    },
+    "4c275b1aaf9c6c0a6c52": {
+      "id": "4c275b1aaf9c6c0a6c52",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.7",
+      "title": "0.178.0-alpha.7",
+      "source": "Codex releases",
+      "source_id": "codex",
+      "group": "agents",
+      "published_at": "2026-12-14T20:04:22+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A99"
+    },
+    "9b1e8aeb0591e5b03595": {
+      "id": "9b1e8aeb0591e5b03595",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.6",
+      "title": "0.178.0-alpha.6",
+      "source": "Codex releases",
+      "source_id": "codex",
+      "group": "agents",
+      "published_at": "2026-12-14T17:36:06+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "8d0fc907d526eb35d71b": {
+      "id": "8d0fc907d526eb35d71b",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "title": "v2.1.347",
+      "source": "Claude Code releases",
+      "source_id": "claude-code",
+      "group": "agents",
+      "published_at": "2026-12-14T19:55:28+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "6ae923bb2a943de6267f": {
+      "id": "6ae923bb2a943de6267f",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261215.ga637190d5",
+      "title": "Release v0.75.0-nightly.20261215.ga637190d5",
+      "source": "Gemini CLI releases",
+      "source_id": "gemini-cli",
+      "group": "agents",
+      "published_at": "2026-12-15T01:21:43+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A89"
+    },
+    "81c010e82a679ce981d6": {
+      "id": "81c010e82a679ce981d6",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.1",
+      "title": "Release v0.74.0-preview.1",
+      "source": "Gemini CLI releases",
+      "source_id": "gemini-cli",
+      "group": "agents",
+      "published_at": "2026-12-15T00:47:53+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A90"
+    },
+    "0e467a0a26455e9c6aee": {
+      "id": "0e467a0a26455e9c6aee",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7",
+      "title": "OpenAI Agents SDK v1.0.0-alpha.7",
+      "source": "OpenAI Agents SDK",
+      "source_id": "openai-agents",
+      "group": "agents",
+      "published_at": "2026-12-14T18:53:29+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "8eddf7d72cac2ccd65cd": {
+      "id": "8eddf7d72cac2ccd65cd",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2",
+      "title": "langgraph-cli==0.5.2",
+      "source": "LangGraph releases",
+      "source_id": "langgraph",
+      "group": "agents",
+      "published_at": "2026-12-15T17:57:10+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A60"
+    },
+    "ddf8ed4e434c92c09c45": {
+      "id": "ddf8ed4e434c92c09c45",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance%3D%3D0.0.3",
+      "title": "langgraph-checkpoint-conformance==0.0.3",
+      "source": "LangGraph releases",
+      "source_id": "langgraph",
+      "group": "agents",
+      "published_at": "2026-12-14T23:05:17+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A93"
+    },
+    "ea00eea6d3250ad26176": {
+      "id": "ea00eea6d3250ad26176",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0",
+      "title": "langgraph-checkpoint==4.4.0",
+      "source": "LangGraph releases",
+      "source_id": "langgraph",
+      "group": "agents",
+      "published_at": "2026-12-14T22:29:11+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A96"
+    },
+    "74d255a1c32cdbed35c5": {
+      "id": "74d255a1c32cdbed35c5",
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "title": "Ask HN: How do I stop getting dumber",
+      "source": "Simon Willison",
+      "source_id": "simon",
+      "group": "agents",
+      "published_at": "2026-12-15T15:58:40+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A69"
+    },
+    "3d130829cffe16e6733f": {
+      "id": "3d130829cffe16e6733f",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "source": "Simon Willison",
+      "source_id": "simon",
+      "group": "agents",
+      "published_at": "2026-12-14T23:52:55+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A92"
+    },
+    "bd333cb29006a72d3f6f": {
+      "id": "bd333cb29006a72d3f6f",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "title": "Quoting Sarah Drasner",
+      "source": "Simon Willison",
+      "source_id": "simon",
+      "group": "agents",
+      "published_at": "2026-12-14T23:01:10+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A94"
+    },
+    "b578db562ab9174439cd": {
+      "id": "b578db562ab9174439cd",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "title": "sqlite-utils 4.4",
+      "source": "Simon Willison",
+      "source_id": "simon",
+      "group": "agents",
+      "published_at": "2026-12-14T22:41:58+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A95"
+    },
+    "4e15380ee7ce05b52ce0": {
+      "id": "4e15380ee7ce05b52ce0",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "title": "The judgement bubble",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "group": "agents",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A49"
+    },
+    "e86aae62215a24bc76a7": {
+      "id": "e86aae62215a24bc76a7",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "title": "Dynamic Weird Machine Programming",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "group": "agents",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A53"
+    },
+    "297804c941d40c1c012f": {
+      "id": "297804c941d40c1c012f",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "group": "agents",
+      "published_at": "2026-12-15T06:00:00+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A81"
+    },
+    "4e8d7ac29fe69b03c9dc": {
+      "id": "4e8d7ac29fe69b03c9dc",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "group": "agents",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A79"
+    },
+    "974ad9b2839a5e5f6e74": {
+      "id": "974ad9b2839a5e5f6e74",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "group": "agents",
+      "published_at": "2026-12-14T20:00:00+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A100"
+    },
+    "db0dc8bb8f4891559202": {
+      "id": "db0dc8bb8f4891559202",
+      "url": "https://openai.com/index/meet-skydive",
+      "title": "Meet Skydive",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "group": "agents",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "062ab09e0119b326dbd6": {
+      "id": "062ab09e0119b326dbd6",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "group": "agents",
+      "published_at": "2026-12-14T12:00:00+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "07658956d3a447949aaa": {
+      "id": "07658956d3a447949aaa",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "title": "Is insurance the answer?",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "group": "agents",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "cf43bdf1328935a67eb6": {
+      "id": "cf43bdf1328935a67eb6",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "group": "agents",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "5410625b4f9dcddccce5": {
+      "id": "5410625b4f9dcddccce5",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "group": "agents",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "be7dd943d58146611d41": {
+      "id": "be7dd943d58146611d41",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "title": "How teams across MIXI build software with Codex",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "group": "agents",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "472a13cd5b8ace52619d": {
+      "id": "472a13cd5b8ace52619d",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "title": "A more helpful creative agent in Google Flow",
+      "source": "Google AI",
+      "source_id": "google-ai",
+      "group": "agents",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A57"
+    },
+    "d479c9a88cf521215d7c": {
+      "id": "d479c9a88cf521215d7c",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "source": "Google AI",
+      "source_id": "google-ai",
+      "group": "agents",
+      "published_at": "2026-12-15T17:30:00+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A63"
+    },
+    "3681d10be0013ba113fe": {
+      "id": "3681d10be0013ba113fe",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "title": "How scientists really use AI, according to new data",
+      "source": "Google AI",
+      "source_id": "google-ai",
+      "group": "agents",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A73"
+    },
+    "c5aed2515ead2fc7092c": {
+      "id": "c5aed2515ead2fc7092c",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "title": "3 things we learned from 60 million AI interactions",
+      "source": "Google AI",
+      "source_id": "google-ai",
+      "group": "agents",
+      "published_at": "2026-12-15T14:00:00+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A75"
+    },
+    "8613b98d30c20058ed6a": {
+      "id": "8613b98d30c20058ed6a",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "source": "Anthropic News",
+      "source_id": "anthropic",
+      "group": "agents",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "page",
+      "ref": "A91"
+    },
+    "7f12c5209fb980f67804": {
+      "id": "7f12c5209fb980f67804",
+      "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+      "title": "Bluesky gets an edit button",
+      "source": "The Verge",
+      "source_id": "verge",
+      "group": "technology",
+      "published_at": "2026-12-15T19:15:36+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A8"
+    },
+    "36b77b871f4efee63611": {
+      "id": "36b77b871f4efee63611",
+      "url": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
+      "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
+      "source": "The Verge",
+      "source_id": "verge",
+      "group": "technology",
+      "published_at": "2026-12-15T19:04:36+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A14"
+    },
+    "dacc1385a1e660ab84e9": {
+      "id": "dacc1385a1e660ab84e9",
+      "url": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
+      "title": "Of course the Avengers sat down with Kai Cenat",
+      "source": "The Verge",
+      "source_id": "verge",
+      "group": "technology",
+      "published_at": "2026-12-15T19:00:00+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A20"
+    },
+    "220902bd6d898580c0ac": {
+      "id": "220902bd6d898580c0ac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "source": "The Verge",
+      "source_id": "verge",
+      "group": "technology",
+      "published_at": "2026-12-15T19:00:00+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A26"
+    },
+    "7c5a6b862d6d7901e458": {
+      "id": "7c5a6b862d6d7901e458",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "title": "Muse AI now has a Windows app",
+      "source": "The Verge",
+      "source_id": "verge",
+      "group": "technology",
+      "published_at": "2026-12-15T18:46:25+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A38"
+    },
+    "17ed63382734bfc3ef5c": {
+      "id": "17ed63382734bfc3ef5c",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+      "source": "The Verge",
+      "source_id": "verge",
+      "group": "technology",
+      "published_at": "2026-12-15T18:12:17+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A44"
+    },
+    "3482788127ab5564e9a3": {
+      "id": "3482788127ab5564e9a3",
+      "url": "https://www.theverge.com/gadgets/1050034/nintendo-switch-2-pro-controller-deal-woot-holiday-sale-2026",
+      "title": "Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now",
+      "source": "The Verge",
+      "source_id": "verge",
+      "group": "technology",
+      "published_at": "2026-12-15T17:36:09+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A58"
+    },
+    "21047be2b005600b22ce": {
+      "id": "21047be2b005600b22ce",
+      "url": "https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on",
+      "title": "I tried Apple’s new indoor security camera",
+      "source": "The Verge",
+      "source_id": "verge",
+      "group": "technology",
+      "published_at": "2026-12-15T17:00:20+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A64"
+    },
+    "37cf59f57b777d6b5d90": {
+      "id": "37cf59f57b777d6b5d90",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "source": "The Verge",
+      "source_id": "verge",
+      "group": "technology",
+      "published_at": "2026-12-15T16:46:04+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "22162d103fd5b520d582": {
+      "id": "22162d103fd5b520d582",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "source": "The Verge",
+      "source_id": "verge",
+      "group": "technology",
+      "published_at": "2026-12-15T16:30:00+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "3e1fbe7f408a8143d4cb": {
+      "id": "3e1fbe7f408a8143d4cb",
+      "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
+      "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+      "source": "Ars Technica",
+      "source_id": "ars",
+      "group": "technology",
+      "published_at": "2026-12-15T19:44:38+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A2"
+    },
+    "aa74797187b444ee2bed": {
+      "id": "aa74797187b444ee2bed",
+      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "source": "Ars Technica",
+      "source_id": "ars",
+      "group": "technology",
+      "published_at": "2026-12-15T18:49:20+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A32"
+    },
+    "65243fa546e0dd39e442": {
+      "id": "65243fa546e0dd39e442",
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "source": "Ars Technica",
+      "source_id": "ars",
+      "group": "technology",
+      "published_at": "2026-12-15T18:00:31+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A50"
+    },
+    "6940d3b1ddb679a504e3": {
+      "id": "6940d3b1ddb679a504e3",
+      "url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
+      "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
+      "source": "Ars Technica",
+      "source_id": "ars",
+      "group": "technology",
+      "published_at": "2026-12-15T17:39:31+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A54"
+    },
+    "a2d9889e42ef9c221496": {
+      "id": "a2d9889e42ef9c221496",
+      "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+      "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+      "source": "Ars Technica",
+      "source_id": "ars",
+      "group": "technology",
+      "published_at": "2026-12-15T17:03:32+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A61"
+    },
+    "6cde74a891c5335252c6": {
+      "id": "6cde74a891c5335252c6",
+      "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+      "title": "Arctic saw record greening, worsening ocean acidification in 2026",
+      "source": "Ars Technica",
+      "source_id": "ars",
+      "group": "technology",
+      "published_at": "2026-12-15T15:33:28+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "b5875c0122ada8703763": {
+      "id": "b5875c0122ada8703763",
+      "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+      "title": "The satellite launch market is broken—how might we fix it?",
+      "source": "Ars Technica",
+      "source_id": "ars",
+      "group": "technology",
+      "published_at": "2026-12-15T14:55:42+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "0d362fdeb40d6694db37": {
+      "id": "0d362fdeb40d6694db37",
+      "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
+      "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
+      "source": "Ars Technica",
+      "source_id": "ars",
+      "group": "technology",
+      "published_at": "2026-12-15T14:32:10+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "83953c9eafac13db26b8": {
+      "id": "83953c9eafac13db26b8",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "source": "Ars Technica",
+      "source_id": "ars",
+      "group": "technology",
+      "published_at": "2026-12-14T21:38:06+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "7647fe34323c01d83c71": {
+      "id": "7647fe34323c01d83c71",
+      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+      "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+      "source": "Ars Technica",
+      "source_id": "ars",
+      "group": "technology",
+      "published_at": "2026-12-14T21:28:02+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "87231c3d4532340d7963": {
+      "id": "87231c3d4532340d7963",
+      "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
+      "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+      "source": "Ars Technica",
+      "source_id": "ars",
+      "group": "technology",
+      "published_at": "2026-12-14T21:18:21+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "ade235b8fa60cb0a017e": {
+      "id": "ade235b8fa60cb0a017e",
+      "url": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
+      "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
+      "source": "Ars Technica",
+      "source_id": "ars",
+      "group": "technology",
+      "published_at": "2026-12-14T21:00:25+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "4d9d358f842ec7481852": {
+      "id": "4d9d358f842ec7481852",
+      "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
+      "title": "The looming shortage of astronaut transportation is no longer theoretical",
+      "source": "Ars Technica",
+      "source_id": "ars",
+      "group": "technology",
+      "published_at": "2026-12-14T20:12:41+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "97181b81c82cf152efad": {
+      "id": "97181b81c82cf152efad",
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+      "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+      "source": "Ars Technica",
+      "source_id": "ars",
+      "group": "technology",
+      "published_at": "2026-12-14T19:47:27+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "c97333c5aca0bcec6921": {
+      "id": "c97333c5aca0bcec6921",
+      "url": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
+      "title": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
+      "source": "Ars Technica",
+      "source_id": "ars",
+      "group": "technology",
+      "published_at": "2026-12-14T19:42:07+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "017143eb5312d28e29af": {
+      "id": "017143eb5312d28e29af",
+      "url": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
+      "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
+      "source": "Ars Technica",
+      "source_id": "ars",
+      "group": "technology",
+      "published_at": "2026-12-14T17:55:56+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "ef3bb4821cbc4e7be790": {
+      "id": "ef3bb4821cbc4e7be790",
+      "url": "https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/",
+      "title": "The Nissan Sentra review: Someone remembered how to make a good car",
+      "source": "Ars Technica",
+      "source_id": "ars",
+      "group": "technology",
+      "published_at": "2026-12-14T17:20:58+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "375d85cd08ee87162bcf": {
+      "id": "375d85cd08ee87162bcf",
+      "url": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
+      "title": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
+      "source": "Ars Technica",
+      "source_id": "ars",
+      "group": "technology",
+      "published_at": "2026-12-14T17:10:12+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "89c2f170fe24c70ce34b": {
+      "id": "89c2f170fe24c70ce34b",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "source": "Ars Technica",
+      "source_id": "ars",
+      "group": "technology",
+      "published_at": "2026-12-14T17:00:04+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "eaa59613200b90a2d49f": {
+      "id": "eaa59613200b90a2d49f",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_campaign=rss&at_medium=RSS",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-15T17:38:11+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A21"
+    },
+    "034a16f39a4525125443": {
+      "id": "034a16f39a4525125443",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_campaign=rss&at_medium=RSS",
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-15T18:22:58+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A9"
+    },
+    "4adb0bb335176844e74d": {
+      "id": "4adb0bb335176844e74d",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_campaign=rss&at_medium=RSS",
+      "title": "Oklahoma town reels after police force quits following violent traffic stop",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-15T11:00:17+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A72"
+    },
+    "051a859871f4e3619698": {
+      "id": "051a859871f4e3619698",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_campaign=rss&at_medium=RSS",
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-15T17:02:38+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A33"
+    },
+    "10d6932a353ff1de3cd0": {
+      "id": "10d6932a353ff1de3cd0",
+      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_campaign=rss&at_medium=RSS",
+      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-15T16:49:01+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A45"
+    },
+    "6d38b4dfa0e8840153ad": {
+      "id": "6d38b4dfa0e8840153ad",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_campaign=rss&at_medium=RSS",
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-15T19:32:53+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A3"
+    },
+    "9a15bc0e568490de83b2": {
+      "id": "9a15bc0e568490de83b2",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_campaign=rss&at_medium=RSS",
+      "title": "Belgium confirms raids on houses linked to DR Congo president",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-15T16:49:17+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A39"
+    },
+    "22bec8f8a3fb6e4e8ac1": {
+      "id": "22bec8f8a3fb6e4e8ac1",
+      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_campaign=rss&at_medium=RSS",
+      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-15T11:32:52+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A55"
+    },
+    "b83d7a046033e275db19": {
+      "id": "b83d7a046033e275db19",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_campaign=rss&at_medium=RSS",
+      "title": "Three people injured after planes clip tails at JFK airport in New York",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-15T12:51:18+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A51"
+    },
+    "7f1a846224e047720b4f": {
+      "id": "7f1a846224e047720b4f",
+      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_campaign=rss&at_medium=RSS",
+      "title": "UN decries Haiti raids that killed nearly 300 people",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-15T17:32:27+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A27"
+    },
+    "b4a06d9b7ba08f2c9609": {
+      "id": "b4a06d9b7ba08f2c9609",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_campaign=rss&at_medium=RSS",
+      "title": "Top court asks for Air India crash report to be submitted confidentially",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-15T11:29:12+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A59"
+    },
+    "c6245b586b9aa7c2097a": {
+      "id": "c6245b586b9aa7c2097a",
+      "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_campaign=rss&at_medium=RSS",
+      "title": "Venezuela pardons more than 1,000 people detained over political protests",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-15T11:21:45+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A62"
+    },
+    "643a6b1c1b5c25e1f4d0": {
+      "id": "643a6b1c1b5c25e1f4d0",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_campaign=rss&at_medium=RSS",
+      "title": "US star Dionne Warwick, 86, announces retirement from performing",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-15T11:08:09+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A70"
+    },
+    "abf893d79d36c3974392": {
+      "id": "abf893d79d36c3974392",
+      "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_campaign=rss&at_medium=RSS",
+      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-15T07:53:08+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A76"
+    },
+    "32cfa3840291ddd670e2": {
+      "id": "32cfa3840291ddd670e2",
+      "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_campaign=rss&at_medium=RSS",
+      "title": "South Africa's poet laureate Wally Serote dies aged 82",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-15T11:19:06+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A65"
+    },
+    "666b4d2f2298bf4c3215": {
+      "id": "666b4d2f2298bf4c3215",
+      "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_campaign=rss&at_medium=RSS",
+      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-15T17:42:03+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A15"
+    },
+    "0235de4f95a9fbbe51d8": {
+      "id": "0235de4f95a9fbbe51d8",
+      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_campaign=rss&at_medium=RSS",
+      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-15T04:14:31+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A80"
+    },
+    "15437028b9c43fb30d0c": {
+      "id": "15437028b9c43fb30d0c",
+      "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_campaign=rss&at_medium=RSS",
+      "title": "Massive search operation after mine explosion in West Bengal",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-15T11:15:07+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A68"
+    },
+    "f503886663c06132e6bd": {
+      "id": "f503886663c06132e6bd",
+      "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_campaign=rss&at_medium=RSS",
+      "title": "'Some of them I do not like': Trump on G20 leaders",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-15T07:42:28+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A78"
+    },
+    "bf11a54699a17c22192f": {
+      "id": "bf11a54699a17c22192f",
+      "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_campaign=rss&at_medium=RSS",
+      "title": "Diplomacy and Trump branding collide at G20 summit",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-14T21:38:18+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A88"
+    },
+    "c305797231dfeb3a078d": {
+      "id": "c305797231dfeb3a078d",
+      "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_campaign=rss&at_medium=RSS",
+      "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-14T23:08:01+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A86"
+    },
+    "3150cf82b2e0d73da3c9": {
+      "id": "3150cf82b2e0d73da3c9",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_campaign=rss&at_medium=RSS",
+      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-15T08:47:52+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A74"
+    },
+    "a4030a90c84fc77bd5b6": {
+      "id": "a4030a90c84fc77bd5b6",
+      "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_campaign=rss&at_medium=RSS",
+      "title": "How India became the world's 'protest capital'",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-15T00:31:52+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A82"
+    },
+    "8362ebc4a3fcb5a7f8ec": {
+      "id": "8362ebc4a3fcb5a7f8ec",
+      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_campaign=rss&at_medium=RSS",
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "source": "BBC News · World",
+      "source_id": "bbc-world",
+      "group": "world",
+      "published_at": "2026-12-15T00:03:13+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A84"
+    },
+    "7fbf10cfd0dfb7257df8": {
+      "id": "7fbf10cfd0dfb7257df8",
+      "url": "https://www.gov.uk/government/publications/form-bos-guidance",
+      "title": "Guidance: Form B(OS): guidance",
+      "source": "UK Visas and Immigration",
+      "source_id": "ukvi",
+      "group": "uk",
+      "published_at": "2026-12-15T16:26:06+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "page",
+      "ref": "A4"
+    },
+    "d6f024075d315fc93e64": {
+      "id": "d6f024075d315fc93e64",
+      "url": "https://www.gov.uk/government/publications/common-travel-area",
+      "title": "Guidance: Common travel area (immigration staff guidance)",
+      "source": "UK Visas and Immigration",
+      "source_id": "ukvi",
+      "group": "uk",
+      "published_at": "2026-12-15T10:47:55+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "page",
+      "ref": "A10"
+    },
+    "00e3b8f6a77013e9d7d0": {
+      "id": "00e3b8f6a77013e9d7d0",
+      "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
+      "title": "Guidance: Register of licensed sponsors: students",
+      "source": "UK Visas and Immigration",
+      "source_id": "ukvi",
+      "group": "uk",
+      "published_at": "2026-12-15T08:55:38+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "page",
+      "ref": "A16"
+    },
+    "056310003d75922e1793": {
+      "id": "056310003d75922e1793",
+      "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
+      "title": "Guidance: Register of licensed sponsors: workers",
+      "source": "UK Visas and Immigration",
+      "source_id": "ukvi",
+      "group": "uk",
+      "published_at": "2026-12-15T08:54:57+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "page",
+      "ref": "A22"
+    },
+    "bebc081370ade60a167f": {
+      "id": "bebc081370ade60a167f",
+      "url": "https://www.gov.uk/government/publications/form-an-guidance",
+      "title": "Guidance: Form AN: guidance",
+      "source": "UK Visas and Immigration",
+      "source_id": "ukvi",
+      "group": "uk",
+      "published_at": "2026-12-14T15:53:05+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "page",
+      "ref": "A28"
+    },
+    "ddede4aa65d8a6f41db7": {
+      "id": "ddede4aa65d8a6f41db7",
+      "url": "https://www.gov.uk/government/publications/global-talent-appendix-w-workers",
+      "title": "Guidance: Global Talent: caseworker guidance",
+      "source": "UK Visas and Immigration",
+      "source_id": "ukvi",
+      "group": "uk",
+      "published_at": "2026-12-14T15:28:51+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "page",
+      "ref": "A34"
+    },
+    "d0c74af80260b3c66a7f": {
+      "id": "d0c74af80260b3c66a7f",
+      "url": "https://www.gov.uk/government/publications/form-mn1-guidance",
+      "title": "Guidance: Form MN1: guidance",
+      "source": "UK Visas and Immigration",
+      "source_id": "ukvi",
+      "group": "uk",
+      "published_at": "2026-12-14T15:19:29+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "page",
+      "ref": "A40"
+    },
+    "33cb0172cbd12666acc6": {
+      "id": "33cb0172cbd12666acc6",
+      "url": "https://www.bbc.com/russian/articles/cxyvdrqj0r98o?at_campaign=rss&at_medium=RSS",
+      "title": "Израиль и Евросоюз готовы начать отношения с чистого листа. Что изменится с уходом Нетаньяху?",
+      "source": "BBC News Русская служба",
+      "source_id": "bbc-ru",
+      "group": "russia",
+      "published_at": "2026-12-15T18:41:17+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A17"
+    },
+    "05dfde5c58ebe20e9833": {
+      "id": "05dfde5c58ebe20e9833",
+      "url": "https://www.bbc.com/russian/articles/cvlyjd3gxn8jo?at_campaign=rss&at_medium=RSS",
+      "title": "«Британия не хочет стратегического поражения России». Что имел в виду Энди Бернем?",
+      "source": "BBC News Русская служба",
+      "source_id": "bbc-ru",
+      "group": "russia",
+      "published_at": "2026-12-15T17:16:41+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A41"
+    },
+    "b9b5fbed6cdebf341c78": {
+      "id": "b9b5fbed6cdebf341c78",
+      "url": "https://www.bbc.com/russian/articles/c6wy94q31ne0o?at_campaign=rss&at_medium=RSS",
+      "title": "Трамп согласился дать показания под присягой по своему иску к Би-би-си на 10 млрд долларов",
+      "source": "BBC News Русская служба",
+      "source_id": "bbc-ru",
+      "group": "russia",
+      "published_at": "2026-12-15T18:21:14+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A23"
+    },
+    "63ee200c7e12c63cbc29": {
+      "id": "63ee200c7e12c63cbc29",
+      "url": "https://www.bbc.com/russian/articles/cmeq43jx39ewo?at_campaign=rss&at_medium=RSS",
+      "title": "Начался самый большой обмен пленными между Россией и Украиной — на первом этапе по формуле «500 на 500»",
+      "source": "BBC News Русская служба",
+      "source_id": "bbc-ru",
+      "group": "russia",
+      "published_at": "2026-12-15T15:35:32+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "deb473ec57c135ee7a0e": {
+      "id": "deb473ec57c135ee7a0e",
+      "url": "https://www.bbc.com/russian/articles/cx5y1ngp625qo?at_campaign=rss&at_medium=RSS",
+      "title": "«Это общая беда!» Как россияне помогают пострадавшим от взрывов в Сербии",
+      "source": "BBC News Русская служба",
+      "source_id": "bbc-ru",
+      "group": "russia",
+      "published_at": "2026-12-15T15:44:06+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "1c6a8c83eddb4ea3fada": {
+      "id": "1c6a8c83eddb4ea3fada",
+      "url": "https://www.bbc.com/russian/articles/c6n90rj38xewo?at_campaign=rss&at_medium=RSS",
+      "title": "Автопилот Tesla получил одобрение на всей территории Евросоюза",
+      "source": "BBC News Русская служба",
+      "source_id": "bbc-ru",
+      "group": "russia",
+      "published_at": "2026-12-15T16:22:48+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A56"
+    },
+    "8be65bcf1290f2f4d4d3": {
+      "id": "8be65bcf1290f2f4d4d3",
+      "url": "https://www.bbc.com/russian/articles/ckjwjelgj2ejo?at_campaign=rss&at_medium=RSS",
+      "title": "«Для танго нужны двое». Трамп не согласился с тем, что только Путин может остановить войну в Украине",
+      "source": "BBC News Русская служба",
+      "source_id": "bbc-ru",
+      "group": "russia",
+      "published_at": "2026-12-15T10:30:30+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "34370eb81093b6de1b57": {
+      "id": "34370eb81093b6de1b57",
+      "url": "https://www.bbc.com/russian/articles/cmlyd0e2n7gvo?at_campaign=rss&at_medium=RSS",
+      "title": "Выборы генсека ООН: Гутерриш уходит, но Совбез не может договориться о его преемнике. Последний раз такое было 30 лет назад",
+      "source": "BBC News Русская служба",
+      "source_id": "bbc-ru",
+      "group": "russia",
+      "published_at": "2026-12-15T12:38:01+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "114da3bdc3aea14501a6": {
+      "id": "114da3bdc3aea14501a6",
+      "url": "https://www.bbc.com/russian/articles/ckdd18yyev18o?at_campaign=rss&at_medium=RSS",
+      "title": "Полицейский в Оклахоме ударил электрошокером 70-летнюю женщину-водителя. В итоге весь полицейский участок ушел в отставку",
+      "source": "BBC News Русская служба",
+      "source_id": "bbc-ru",
+      "group": "russia",
+      "published_at": "2026-12-15T13:45:44+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "2a483928a696a2e5eb68": {
+      "id": "2a483928a696a2e5eb68",
+      "url": "https://www.bbc.com/russian/articles/cje39rkdl3rzo?at_campaign=rss&at_medium=RSS",
+      "title": "«Такое может случиться с кем угодно»: Джоанн Янг — о том, как муж 13 лет накачивал ее наркотиками и насиловал",
+      "source": "BBC News Русская служба",
+      "source_id": "bbc-ru",
+      "group": "russia",
+      "published_at": "2026-12-15T08:00:22+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "0af2e39b5aa76aa08930": {
+      "id": "0af2e39b5aa76aa08930",
+      "url": "https://www.bbc.com/russian/articles/ckm2mqp8nvn9o?at_campaign=rss&at_medium=RSS",
+      "title": "Взрыв в Сербии: что производил завод «Прва искра» и какую роль он играл в европейском ВПК",
+      "source": "BBC News Русская служба",
+      "source_id": "bbc-ru",
+      "group": "russia",
+      "published_at": "2026-12-15T04:18:18+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "f6504f20f5c91a03121c": {
+      "id": "f6504f20f5c91a03121c",
+      "url": "https://www.bbc.com/russian/podcasts/p076qqzl/p0ptcnwv?at_campaign=rss&at_medium=RSS",
+      "title": "Реакция на обращение Путина. Что он имел в виду?",
+      "source": "BBC News Русская служба",
+      "source_id": "bbc-ru",
+      "group": "russia",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "3f213057edb2fa661869": {
+      "id": "3f213057edb2fa661869",
+      "url": "https://www.bbc.com/russian/articles/cmn80en77yw4o?at_campaign=rss&at_medium=RSS",
+      "title": "Путин выступил на саммите G20. Почему ему удобен такой формат и как понимать его слова о Конституционном суде Украины?",
+      "source": "BBC News Русская служба",
+      "source_id": "bbc-ru",
+      "group": "russia",
+      "published_at": "2026-12-14T20:20:31+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "4cd96c17620ad244ac5c": {
+      "id": "4cd96c17620ad244ac5c",
+      "url": "https://www.bbc.com/russian/articles/cqx2xz6xw979o?at_campaign=rss&at_medium=RSS",
+      "title": "Россия, Украина и Трамп объявили о трех коротких перемириях на зимние праздники",
+      "source": "BBC News Русская служба",
+      "source_id": "bbc-ru",
+      "group": "russia",
+      "published_at": "2026-12-14T21:49:34+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "1f22b4fd8105d290ffc6": {
+      "id": "1f22b4fd8105d290ffc6",
+      "url": "https://www.bbc.com/russian/articles/cq0k60vg0l74o?at_campaign=rss&at_medium=RSS",
+      "title": "Птицы вместо окон и мостов. Европейский центробанк показал дизайн новых евро",
+      "source": "BBC News Русская служба",
+      "source_id": "bbc-ru",
+      "group": "russia",
+      "published_at": "2026-12-15T10:39:03+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "3cd8a51e1ea7c3cfbe5a": {
+      "id": "3cd8a51e1ea7c3cfbe5a",
+      "url": "https://www.bbc.com/russian/articles/cwd019j5dzero?at_campaign=rss&at_medium=RSS",
+      "title": "Уоррен Баффетт завещал миллионы долларов ветеранам компании Berkshire Hathaway",
+      "source": "BBC News Русская служба",
+      "source_id": "bbc-ru",
+      "group": "russia",
+      "published_at": "2026-12-15T11:15:32+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "273239035cdfa87f69cd": {
+      "id": "273239035cdfa87f69cd",
+      "url": "https://www.bbc.com/russian/articles/cxq6e3pzn8ddo?at_campaign=rss&at_medium=RSS",
+      "title": "Анализ Би-би-си: после взрыва в Сербии заметно более 2 000 поврежденных или разрушенных зданий",
+      "source": "BBC News Русская служба",
+      "source_id": "bbc-ru",
+      "group": "russia",
+      "published_at": "2026-12-14T16:18:30+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "d7cf8fdac338ebb3859f": {
+      "id": "d7cf8fdac338ebb3859f",
+      "url": "https://meduza.io/news/2026/12/15/film-minotavr-andreya-zvyagintseva-voshel-v-short-list-oskara",
+      "title": "Фильм «Минотавр» Андрея Звягинцева вошел в шорт-лист «Оскара»",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T19:25:34+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A5"
+    },
+    "e05f8f50a23e80093ea4": {
+      "id": "e05f8f50a23e80093ea4",
+      "url": "https://meduza.io/news/2026/12/15/britanskie-voennye-podgotovili-dva-plana-na-sluchay-napadeniya-rossii",
+      "title": "Британские военные подготовили два плана на случай нападения России",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T19:00:59+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A11"
+    },
+    "d48944aee4030b6924b2": {
+      "id": "d48944aee4030b6924b2",
+      "url": "https://meduza.io/news/2026/12/15/evrosoyuz-razreshil-ispolzovat-avtopilot-tesla-vo-vseh-stranah-bloka",
+      "title": "Евросоюз разрешил использовать автопилот Tesla во всех странах блока",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T18:18:19+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A29"
+    },
+    "04f3a838bdba27c3d6c0": {
+      "id": "04f3a838bdba27c3d6c0",
+      "url": "https://meduza.io/news/2026/12/15/na-zavode-v-serbii-gde-proizoshla-seriya-vzryvov-nazvali-dve-versii-sluchivshegosya-udar-molnii-ili-diversiya-no-groz-v-tot-den-ne-bylo",
+      "title": "На заводе в Сербии, где произошла серия взрывов, назвали две версии случившегося — удар молнии или диверсия. Но гроз в тот день не было",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T17:52:18+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A35"
+    },
+    "ea1d83d1c46a80ac50c1": {
+      "id": "ea1d83d1c46a80ac50c1",
+      "url": "https://meduza.io/feature/2026/12/15/putin-zayavil-chto-lichno-vpisal-v-tekst-gimna-rossii-strochku-tak-bylo-tak-est-i-tak-budet-vsegda-nedavno-on-dolgo-vspominal-druguyu-strochku-iz-toy-zhe-strofy-i-vse-ravno-oshibsya",
+      "title": "Путин заявил, что лично вписал в текст гимна России строчку «Так было, так есть и так будет всегда»… Недавно он долго и мучительно вспоминал другую строчку из той же строфы — и все равно ошибся",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T16:52:40+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A47"
+    },
+    "509429582cbf93ebc26c": {
+      "id": "509429582cbf93ebc26c",
+      "url": "https://meduza.io/news/2026/12/15/ukrainki-perezhivshie-seksualizirovannoe-nasilie-so-storony-rossiyskih-voennyh-podali-zhalobu-oon",
+      "title": "Украинки, пережившие сексуализированное насилие со стороны российских военных, подали жалобу в ООН",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T16:47:05+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A52"
+    },
+    "4520b48e4716cd6ef51c": {
+      "id": "4520b48e4716cd6ef51c",
+      "url": "https://meduza.io/feature/2026/12/15/putin-vydvinul-novoe-uslovie-dlya-zaklyucheniya-mira-vosstanovlenie-polnomochiy-konstitutsionnogo-suda-ukrainy-a-kak-etot-sud-svyazan-s-mirnym-dogovorom",
+      "title": "Путин выдвинул новое условие для заключения мира — «восстановление полномочий» Конституционного суда Украины. А как этот суд связан с мирным договором? И при чем тут довоенный конфликт Зеленского с олигархами?",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T16:22:46+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "041d70d7a1eda43e3caa": {
+      "id": "041d70d7a1eda43e3caa",
+      "url": "https://meduza.io/news/2026/12/15/yuzhnaya-koreya-pervoy-v-mire-zapustila-besplatnyy-ii-dlya-zhiteley",
+      "title": "Южная Корея — первой в мире — запустила бесплатный национальный ИИ для жителей",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T16:02:31+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "5d1a145f99e2b7072e9f": {
+      "id": "5d1a145f99e2b7072e9f",
+      "url": "https://meduza.io/news/2026/12/15/amiran-sardarov-obvinil-uchastnits-chata-protiv-nasiliya-v-organizatsii-travli-bloger-opublikoval-ih-dannye-teper-oni-poluchayut-ugrozy",
+      "title": "Амиран Сардаров обвинил участниц чата против насилия в организации травли. Блогер опубликовал их данные — теперь они получают угрозы",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T15:45:27+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "6c60c4fdaa901519130f": {
+      "id": "6c60c4fdaa901519130f",
+      "url": "https://meduza.io/news/2026/12/15/esli-so-mnoy-chto-to-proizoydet-proshu-vinit-fsb-politolog-kynev-zayavil-chto-sotrudniki-spetssluzhby-neodnokatno-prihodili-k-nemu-v-sizo-i-ugrozhali",
+      "title": "«Если со мной что-то произойдет, прошу винить ФСБ». Политолог Кынев заявил, что сотрудники спецслужбы неоднократно приходили к нему в СИЗО и угрожали",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T14:59:31+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "5b857c219ec81dbeb6c4": {
+      "id": "5b857c219ec81dbeb6c4",
+      "url": "https://meduza.io/news/2026/12/15/v-ukraine-ob-yavili-obyazatelnuyu-evakuatsiyu-iz-kamyshevahi-poselka-v-zaporozhskoy-oblasti-gde-iz-za-udara-rossii-pogibli-bolee-70-chelovek",
+      "title": "В Украине объявили обязательную эвакуацию из Камышевахи — поселка в Запорожской области, где из-за удара России погибли более 70 человек",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T14:42:21+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "2233fb7404f3f21dd297": {
+      "id": "2233fb7404f3f21dd297",
+      "url": "https://meduza.io/feature/2026/12/15/voyna",
+      "title": "Война. 1756-й день. Россия и Украина начали крупнейший обмен пленными. Это пока единственный результат осенних мирных переговоров в Абу-Даби",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T14:13:08+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "c8f318242f02e84f6bfe": {
+      "id": "c8f318242f02e84f6bfe",
+      "url": "https://meduza.io/feature/2026/12/15/ocherednoy-novyy-god-v-emigratsii-snova-bez-elki-i-seledki-pod-shuboy",
+      "title": "Очередной Новый год в эмиграции? Снова без елки и селедки под шубой? Расскажите, как вы заменили новогодние традиции из прошлой жизни",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T13:21:11+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "a97bbce91a5ac8d4e280": {
+      "id": "a97bbce91a5ac8d4e280",
+      "url": "https://meduza.io/news/2026/12/15/apple-otlozhila-zapusk-funktsiy-umnyh-chasov-svyazannyh-s-proslushivaniem-razgovorov",
+      "title": "Apple отложила запуск функций умных часов, связанных с прослушиванием разговоров",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T12:58:43+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "90f3845946d06e28e99a": {
+      "id": "90f3845946d06e28e99a",
+      "url": "https://meduza.io/news/2026/12/15/v-tailande-vvedut-turisticheskiy-sbor-450-batov-13-dollarov",
+      "title": "В Таиланде введут туристический сбор — 450 батов (13 долларов)",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T12:57:32+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "d8058f56c6dbd3f655e3": {
+      "id": "d8058f56c6dbd3f655e3",
+      "url": "https://meduza.io/feature/2026/12/15/zahodyat-kak-to-na-uzhin-sem-altman-sergey-lavrov-i-andrea-bochelli-a-tam-uzhe-zhdut-ilon-mask-s-nikolom-pashinyanom-takim-poluchilsya-uzhin-v-pomestie-trampa-v-chest-sammita-g20",
+      "title": "Заходят как-то на ужин Сэм Альтман, Сергей Лавров и Андреа Бочелли… А там уже ждут Илон Маск с Николом Пашиняном! Таким получился прием в поместье Трампа в честь саммита G20",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T12:44:25+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "e1c7a5687bfaa76caabd": {
+      "id": "e1c7a5687bfaa76caabd",
+      "url": "https://meduza.io/news/2026/12/15/umer-esche-odin-ranenyy-v-rezultate-ukrainskoy-ataki-po-taganrogu-v-spiske-pogibshih-17-chelovek",
+      "title": "Умер еще один раненый в результате украинской атаки по Таганрогу. В списке погибших 17 человек",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T12:44:21+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "3959b693e1d9ce13e3cf": {
+      "id": "3959b693e1d9ce13e3cf",
+      "url": "https://meduza.io/news/2026/12/15/merom-vladivostoka-stal-kirill-hizhinskiy-v-2023-godu-ego-sudili-za-nezakonnuyu-ohotu-vo-vremya-kotoroy-on-ranil-cheloveka",
+      "title": "Мэром Владивостока стал Кирилл Хижинский. В 2023 году его судили за незаконную охоту, во время которой он ранил человека",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T12:19:59+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "d1c28083f885a158e4a8": {
+      "id": "d1c28083f885a158e4a8",
+      "url": "https://meduza.io/news/2026/12/15/gosduma-poprosila-putina-uvekovechit-pamyat-dzerzhinskogo-za-progolosovali-vse-deputaty",
+      "title": "Госдума попросила Путина увековечить память Дзержинского. «За» проголосовали все депутаты",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T12:06:34+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "e1eda8206aec923078a6": {
+      "id": "e1eda8206aec923078a6",
+      "url": "https://meduza.io/news/2026/12/15/v-moskve-za-dva-dnya-osudili-dvuh-grazhdan-ssha-po-obvineniyu-v-kontrabande-narkotikov",
+      "title": "В Москве за два дня осудили двух граждан США по обвинению в контрабанде наркотиков",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T11:58:11+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "785f3daf884c0fb67278": {
+      "id": "785f3daf884c0fb67278",
+      "url": "https://meduza.io/news/2026/12/15/kitayskiy-student-pokazal-foto-s-400-i-pantsirey-zaschischayuschih-vorobievy-gory-v-moskve-tam-raspolozhen-ofis-docheri-putina",
+      "title": "Китайский студент показал фото С-400 и «Панцирей», защищающих Воробьевы горы в Москве. Там расположен офис дочери Путина",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T11:40:33+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "15838cff514e34a864d5": {
+      "id": "15838cff514e34a864d5",
+      "url": "https://meduza.io/news/2026/12/15/bloomberg-evropeyskie-razvedki-i-vlasti-schitayut-chto-rossiya-sobiraetsya-destabilizirovat-evropu-a-ne-voevat-s-ney",
+      "title": "Bloomberg: европейские разведки и власти считают, что Россия собирается дестабилизировать Европу, но не воевать с ней",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T11:04:56+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "f449e04657d6d196de99": {
+      "id": "f449e04657d6d196de99",
+      "url": "https://meduza.io/feature/2026/12/15/merts-i-meloni-raskritikovali-putina-na-sammite-g20-on-vystupal-po-videosvyazi-i-otklyuchilsya-srazu-posle-svoey-rechi-no-kak-zayavili-v-kremle-prodolzhil-slushat",
+      "title": "Мерц и Мелони обрушились на Путина с критикой на саммите G20. Перед этим он выступил по видеосвязи, заявив мировым лидерам, что не нападал на Украину, — а потом отключился. Но, как утверждает Кремль, продолжил слушать",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T10:44:18+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "6e30a9080e2cd48f9608": {
+      "id": "6e30a9080e2cd48f9608",
+      "url": "https://meduza.io/feature/2026/12/15/u-rossiyskih-zhurnalistov-perebravshihsya-v-latviyu-opyat-problemy-neskolko-chelovek-ne-smogli-prodlit-svoi-dokumenty-i-poluchili-trebovanie-nemedlenno-pokinut-stranu",
+      "title": "У российских журналистов, перебравшихся в Латвию, опять проблемы. Несколько человек не смогли продлить свои документы и получили требование «немедленно покинуть страну». Это напугало все сообщество сотрудников СМИ, работающих в изгнании",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T09:42:04+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "f591779f4fa21ec78af1": {
+      "id": "f591779f4fa21ec78af1",
+      "url": "https://meduza.io/news/2026/12/15/v-sverdlovskoy-oblasti-proizoshel-vzryv-gaza-v-pyatietazhnom-dome-zdanie-chastichno-razrusheno-odin-chelovek-pogib",
+      "title": "В Свердловской области произошел взрыв газа в пятиэтажном доме. Здание частично разрушено. Два человека погибли",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T09:24:55+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "c35e4850163130e7eae1": {
+      "id": "c35e4850163130e7eae1",
+      "url": "https://meduza.io/news/2026/12/15/openai-predstavila-skydive-novyy-rezhim-dlya-golosovogo-upravleniya-kompyuterom-s-pomoschyu-chatgpt",
+      "title": "OpenAI представила Skydive — новый режим для голосового управления компьютером с помощью ChatGPT",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T09:06:42+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "7023771a573afe344abb": {
+      "id": "7023771a573afe344abb",
+      "url": "https://meduza.io/news/2026/12/15/klienty-t-banka-pozhalovalis-na-massovyy-sboy",
+      "title": "Клиенты «Т-Банка» пожаловались на массовый сбой",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T08:17:15+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "98d581316b4710d50db8": {
+      "id": "98d581316b4710d50db8",
+      "url": "https://meduza.io/news/2026/12/15/v-rossii-sobirayutsya-vzimat-platu-za-proezd-gruzovikov-po-regionalnym-trassam",
+      "title": "В России собираются взимать плату за проезд грузовиков по региональным трассам",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T07:39:19+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "6808a97d883f3e357fc1": {
+      "id": "6808a97d883f3e357fc1",
+      "url": "https://meduza.io/news/2026/12/15/boris-dzhonson-raskritikoval-endi-bernema-za-slova-o-tom-chto-velikobritaniya-ne-stremitsya-k-strategicheskomu-porazheniyu-rossii",
+      "title": "Борис Джонсон раскритиковал Энди Бернэма за слова о том, что Великобритания не стремится к «стратегическому поражению» России",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T07:21:47+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "bea0718fe85f74989806": {
+      "id": "bea0718fe85f74989806",
+      "url": "https://meduza.io/news/2026/12/15/etsb-pokazal-novyy-dizayn-banknot-evro-s-ptitsami-i-rekami",
+      "title": "ЕЦБ показал новый дизайн банкнот евро — с птицами и реками",
+      "source": "Медуза",
+      "source_id": "meduza",
+      "group": "russia",
+      "published_at": "2026-12-15T06:59:19+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "4482b200e63816a2596e": {
+      "id": "4482b200e63816a2596e",
+      "url": "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange",
+      "title": "Russia and Ukraine to exchange record 3,400 prisoners over two days",
+      "source": "The Guardian · Ukraine",
+      "source_id": "guardian-ukraine",
+      "group": "peace",
+      "published_at": "2026-12-15T13:55:35+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A48"
+    },
+    "9a91cac4e909e775473c": {
+      "id": "9a91cac4e909e775473c",
+      "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+      "title": "Trump scrambles to get G20 summit back on track after Lavrov controversy",
+      "source": "The Guardian · Ukraine",
+      "source_id": "guardian-ukraine",
+      "group": "peace",
+      "published_at": "2026-12-15T19:16:15+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A6"
+    },
+    "96387a39e3ec93d44175": {
+      "id": "96387a39e3ec93d44175",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+      "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – as it happened",
+      "source": "The Guardian · Ukraine",
+      "source_id": "guardian-ukraine",
+      "group": "peace",
+      "published_at": "2026-12-15T18:10:40+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A12"
+    },
+    "70c85e5ab09c04c9ac4e": {
+      "id": "70c85e5ab09c04c9ac4e",
+      "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
+      "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
+      "source": "The Guardian · Ukraine",
+      "source_id": "guardian-ukraine",
+      "group": "peace",
+      "published_at": "2026-12-15T17:42:51+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A18"
+    },
+    "a8349143e4d42eb9f2be": {
+      "id": "a8349143e4d42eb9f2be",
+      "url": "https://www.theguardian.com/us-news/2026/dec/15/trump-friendship-putin-ukraine-uk-ambassador",
+      "title": "Trump’s ‘friendship’ with Putin blocking Ukraine progress, UK ambassador told Burnham",
+      "source": "The Guardian · Ukraine",
+      "source_id": "guardian-ukraine",
+      "group": "peace",
+      "published_at": "2026-12-15T17:00:36+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A24"
+    },
+    "439cc46fed71a004e105": {
+      "id": "439cc46fed71a004e105",
+      "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
+      "title": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – as it happened",
+      "source": "The Guardian · Ukraine",
+      "source_id": "guardian-ukraine",
+      "group": "peace",
+      "published_at": "2026-12-15T16:13:42+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A30"
+    },
+    "615627c14792339756d3": {
+      "id": "615627c14792339756d3",
+      "url": "https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine",
+      "title": "European leaders at G20 summit confront Vladimir Putin over Ukraine",
+      "source": "The Guardian · Ukraine",
+      "source_id": "guardian-ukraine",
+      "group": "peace",
+      "published_at": "2026-12-15T14:38:45+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A36"
+    },
+    "1bf79d0078658ad42b82": {
+      "id": "1bf79d0078658ad42b82",
+      "url": "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato",
+      "title": "Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new | Patrick Wintour",
+      "source": "The Guardian · Ukraine",
+      "source_id": "guardian-ukraine",
+      "group": "peace",
+      "published_at": "2026-12-15T14:31:26+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A42"
+    },
+    "664c3d7f36bdd4cc7eef": {
+      "id": "664c3d7f36bdd4cc7eef",
+      "url": "https://news.ycombinator.com/item?id=50895017",
+      "title": "Skydive",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T19:02:44Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "26135e64258810fff050": {
+      "id": "26135e64258810fff050",
+      "url": "https://news.ycombinator.com/item?id=50906571",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-15T16:03:32Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "f608b7204391f585a666": {
+      "id": "f608b7204391f585a666",
+      "url": "https://news.ycombinator.com/item?id=50894458",
+      "title": "Permission received from Arm to keep running this site",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T18:28:49Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "a310f13b932bb0d600f8": {
+      "id": "a310f13b932bb0d600f8",
+      "url": "https://news.ycombinator.com/item?id=50899404",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-15T00:41:50Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "f9e5063d034f6e37a452": {
+      "id": "f9e5063d034f6e37a452",
+      "url": "https://news.ycombinator.com/item?id=50889233",
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T12:58:59Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "cfcf886565751b0217ba": {
+      "id": "cfcf886565751b0217ba",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "source": "Hacker News · Show HN AI",
+      "source_id": "hn-show",
+      "group": "agents",
+      "published_at": "2026-12-14T14:50:12Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "9a58925136f6abd4f4e7": {
+      "id": "9a58925136f6abd4f4e7",
+      "url": "https://news.ycombinator.com/item?id=50893169",
+      "title": "Gemini Agent",
+      "source": "Hacker News · agents",
+      "source_id": "hn-agents",
+      "group": "agents",
+      "published_at": "2026-12-14T17:12:31Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "b18f341ccbbbbb378185": {
+      "id": "b18f341ccbbbbb378185",
+      "url": "https://news.ycombinator.com/item?id=50892409",
+      "title": "Tell Congress: No ID Checks for Open Models",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T16:32:17Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "301befecc111bebc728a": {
+      "id": "301befecc111bebc728a",
+      "url": "https://news.ycombinator.com/item?id=50894248",
+      "title": "No home",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T18:15:13Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "c5a55af2b9d2fbb91c56": {
+      "id": "c5a55af2b9d2fbb91c56",
+      "url": "https://news.ycombinator.com/item?id=50895419",
+      "title": "Technical Review at Oxide",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T19:25:33Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "8bdbef09f9ecd3b5eae0": {
+      "id": "8bdbef09f9ecd3b5eae0",
+      "url": "https://news.ycombinator.com/item?id=50896804",
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T20:43:21Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "682d70b6358bb2dee233": {
+      "id": "682d70b6358bb2dee233",
+      "url": "https://news.ycombinator.com/item?id=50903585",
+      "title": "Principles of Loop Engineering",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-15T11:35:41Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "13cf671010f54d65e8bc": {
+      "id": "13cf671010f54d65e8bc",
+      "url": "https://news.ycombinator.com/item?id=50895210",
+      "title": "I got hacked and now treat local security with more care",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T19:14:50Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "a26a2ee5ea5e8ff02232": {
+      "id": "a26a2ee5ea5e8ff02232",
+      "url": "https://news.ycombinator.com/item?id=50893962",
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T18:00:33Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "c72ae576085516fbf8df": {
+      "id": "c72ae576085516fbf8df",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "title": "Ask HN: How do I stop getting dumber",
+      "source": "Hacker News · Show HN AI",
+      "source_id": "hn-show",
+      "group": "agents",
+      "published_at": "2026-12-15T15:26:14Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "089335fa6af29efb3d0d": {
+      "id": "089335fa6af29efb3d0d",
+      "url": "https://news.ycombinator.com/item?id=50891222",
+      "title": "Service Degradation on Microsoft 365",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T15:21:29Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "c3916e81378c26e20844": {
+      "id": "c3916e81378c26e20844",
+      "url": "https://news.ycombinator.com/item?id=50894420",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T18:25:33Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "83c9debdbbf8df480b97": {
+      "id": "83c9debdbbf8df480b97",
+      "url": "https://news.ycombinator.com/item?id=50897197",
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T21:12:33Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "5c5d6bfd7d36c314323d": {
+      "id": "5c5d6bfd7d36c314323d",
+      "url": "https://news.ycombinator.com/item?id=50893491",
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T17:30:31Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "83ed5e2d13995794faef": {
+      "id": "83ed5e2d13995794faef",
+      "url": "https://news.ycombinator.com/item?id=50892557",
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T16:41:25Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "0587e03bded3db483a8b": {
+      "id": "0587e03bded3db483a8b",
+      "url": "https://news.ycombinator.com/item?id=50894740",
+      "title": "Simulating iOS and Android",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T18:45:56Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "7aed411fbcaaf961875a": {
+      "id": "7aed411fbcaaf961875a",
+      "url": "https://news.ycombinator.com/item?id=50890140",
+      "title": "GPUI Kit 1.0",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T14:04:36Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "7c8d29f7cf7a6813903d": {
+      "id": "7c8d29f7cf7a6813903d",
+      "url": "https://news.ycombinator.com/item?id=50891230",
+      "title": "Algorithmic wage experiments destabilize nursing",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T15:22:01Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "ff2dce949a2e2d5e1b4c": {
+      "id": "ff2dce949a2e2d5e1b4c",
+      "url": "https://news.ycombinator.com/item?id=50893397",
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "source": "Hacker News · Show HN AI",
+      "source_id": "hn-show",
+      "group": "agents",
+      "published_at": "2026-12-14T17:25:06Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "258698063028b732f755": {
+      "id": "258698063028b732f755",
+      "url": "https://news.ycombinator.com/item?id=50899866",
+      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-15T01:44:10Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "9ec07a2c222b6892ab33": {
+      "id": "9ec07a2c222b6892ab33",
+      "url": "https://news.ycombinator.com/item?id=50890044",
+      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T13:59:18Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "bfc91c6def3631ab1d33": {
+      "id": "bfc91c6def3631ab1d33",
+      "url": "https://news.ycombinator.com/item?id=50889591",
+      "title": "The tech industry is discarding fifty years of software engineering wisdom",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T13:26:22Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "54de6c03e01234a36fd1": {
+      "id": "54de6c03e01234a36fd1",
+      "url": "https://news.ycombinator.com/item?id=50905666",
+      "title": "Go Contributions in the LLM Era",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-15T14:53:47Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "84636678825b8024f7a9": {
+      "id": "84636678825b8024f7a9",
+      "url": "https://news.ycombinator.com/item?id=50896194",
+      "title": "Ant Colony Simulation",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T20:04:48Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "e6a08aacd1cbecda2c6f": {
+      "id": "e6a08aacd1cbecda2c6f",
+      "url": "https://news.ycombinator.com/item?id=50891904",
+      "title": "LLM Memory Calculator",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T16:01:18Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "715296f8d944dd0c8ede": {
+      "id": "715296f8d944dd0c8ede",
+      "url": "https://news.ycombinator.com/item?id=50906896",
+      "title": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-15T16:28:08Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A67"
+    },
+    "25d93a366a0a29740204": {
+      "id": "25d93a366a0a29740204",
+      "url": "https://news.ycombinator.com/item?id=50899093",
+      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-15T00:05:28Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "92e6a825bdc6b0a85540": {
+      "id": "92e6a825bdc6b0a85540",
+      "url": "https://news.ycombinator.com/item?id=50902382",
+      "title": "Beal's Conjecture Solved [pdf]",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-15T08:37:12Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "114eac185c6a4cf2122a": {
+      "id": "114eac185c6a4cf2122a",
+      "url": "https://news.ycombinator.com/item?id=50906352",
+      "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-15T15:46:38Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "903905c62091ec2a4b03": {
+      "id": "903905c62091ec2a4b03",
+      "url": "https://news.ycombinator.com/item?id=50891433",
+      "title": "Microsoft says \"Windows runs on WinUI\" and shows off Apple's apps",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T15:32:14Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "60b3c7d828482cdf9db5": {
+      "id": "60b3c7d828482cdf9db5",
+      "url": "https://news.ycombinator.com/item?id=50891104",
+      "title": "If Lisp and C made a super-baby",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T15:14:48Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "04bbfa3def7ce794931d": {
+      "id": "04bbfa3def7ce794931d",
+      "url": "https://news.ycombinator.com/item?id=50892628",
+      "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+      "source": "Hacker News · agents",
+      "source_id": "hn-agents",
+      "group": "agents",
+      "published_at": "2026-12-14T16:45:03Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "ab53c2b3baae571e7fb1": {
+      "id": "ab53c2b3baae571e7fb1",
+      "url": "https://news.ycombinator.com/item?id=50891531",
+      "title": "Recalculating How We Use WebAssembly",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T15:39:14Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "3bbd65b76335c9717124": {
+      "id": "3bbd65b76335c9717124",
+      "url": "https://news.ycombinator.com/item?id=50890881",
+      "title": "Force People to Form Models",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T15:00:08Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "a6129dd3758b294f8810": {
+      "id": "a6129dd3758b294f8810",
+      "url": "https://news.ycombinator.com/item?id=50899739",
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "source": "Hacker News · agents",
+      "source_id": "hn-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T01:24:02Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A87"
+    },
+    "0835e7959f601518d911": {
+      "id": "0835e7959f601518d911",
+      "url": "https://news.ycombinator.com/item?id=50906148",
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-15T15:31:05Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "aa0c24e1a706a720013f": {
+      "id": "aa0c24e1a706a720013f",
+      "url": "https://news.ycombinator.com/item?id=50888384",
+      "title": "Advent of NT4",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T11:23:15Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "6cae7758d39fce9c1793": {
+      "id": "6cae7758d39fce9c1793",
+      "url": "https://news.ycombinator.com/item?id=50887502",
+      "title": "Polish Diacritics: How To?",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T09:21:01Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "9e237ebf17a3cac86cb9": {
+      "id": "9e237ebf17a3cac86cb9",
+      "url": "https://news.ycombinator.com/item?id=50899849",
+      "title": "Haiku Activity and Contract Report, November 2026",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-15T01:41:33Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "f982895819557cf648a2": {
+      "id": "f982895819557cf648a2",
+      "url": "https://news.ycombinator.com/item?id=50886353",
+      "title": "How AI is impacting Math 55 at Harvard",
+      "source": "Hacker News · top stories",
+      "source_id": "hn-top",
+      "group": "technology",
+      "published_at": "2026-12-14T06:52:28Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "6f55028be6c114a2ba5c": {
+      "id": "6f55028be6c114a2ba5c",
+      "url": "https://news.ycombinator.com/item?id=50891739",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "source": "Hacker News · agents",
+      "source_id": "hn-agents",
+      "group": "agents",
+      "published_at": "2026-12-14T15:50:47Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "72fce6b67291fc6327bc": {
+      "id": "72fce6b67291fc6327bc",
+      "url": "https://news.ycombinator.com/item?id=50905922",
+      "title": "Perplexity: The Browser in the Agent API",
+      "source": "Hacker News · agents",
+      "source_id": "hn-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T15:13:59Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A71"
+    },
+    "62241a12516a22ceb909": {
+      "id": "62241a12516a22ceb909",
+      "url": "https://news.ycombinator.com/item?id=50889337",
+      "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+      "source": "Hacker News · agents",
+      "source_id": "hn-agents",
+      "group": "agents",
+      "published_at": "2026-12-14T13:06:50Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "1aca279bb9d7855ec28e": {
+      "id": "1aca279bb9d7855ec28e",
+      "url": "https://news.ycombinator.com/item?id=50891170",
+      "title": "Show HN: Pomar – Small, fast compiling, system programming language",
+      "source": "Hacker News · Show HN AI",
+      "source_id": "hn-show",
+      "group": "agents",
+      "published_at": "2026-12-14T15:18:16Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed"
+    },
+    "cffa78e7c03bd437480c": {
+      "id": "cffa78e7c03bd437480c",
+      "url": "https://news.ycombinator.com/item?id=50903238",
+      "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
+      "source": "Hacker News · Show HN AI",
+      "source_id": "hn-show",
+      "group": "agents",
+      "published_at": "2026-12-15T10:40:41Z",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "ref": "A77"
+    },
+    "d73d4b7ebfece7a7b739": {
+      "id": "d73d4b7ebfece7a7b739",
+      "url": "https://github.com/affaan-m/ECC",
+      "title": "affaan-m/ECC",
+      "source": "GitHub · active agent projects",
+      "source_id": "github-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 323366,
+      "date_kind": "discovery",
+      "ref": "A1"
+    },
+    "32088f7602815ce55b02": {
+      "id": "32088f7602815ce55b02",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "title": "deepseek-ai/deepseek-harness",
+      "source": "GitHub · active agent projects",
+      "source_id": "github-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 295548,
+      "date_kind": "discovery",
+      "ref": "A7"
+    },
+    "a229309a2d0168db085c": {
+      "id": "a229309a2d0168db085c",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "title": "NousResearch/hermes-agent",
+      "source": "GitHub · active agent projects",
+      "source_id": "github-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 272897,
+      "date_kind": "discovery",
+      "ref": "A13"
+    },
+    "8ff97921a3f6d06591dd": {
+      "id": "8ff97921a3f6d06591dd",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "title": "firecrawl/firecrawl",
+      "source": "GitHub · active agent projects",
+      "source_id": "github-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 220691,
+      "date_kind": "discovery"
+    },
+    "ee54f68656980b0c95b9": {
+      "id": "ee54f68656980b0c95b9",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "title": "DietrichGebert/ponytail",
+      "source": "GitHub · active agent projects",
+      "source_id": "github-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 213809,
+      "date_kind": "discovery"
+    },
+    "731752019a48aeee0bec": {
+      "id": "731752019a48aeee0bec",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "title": "Significant-Gravitas/AutoGPT",
+      "source": "GitHub · active agent projects",
+      "source_id": "github-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 188528,
+      "date_kind": "discovery"
+    },
+    "9a322fd2779b1d34dfb1": {
+      "id": "9a322fd2779b1d34dfb1",
+      "url": "https://github.com/stablyai/orca",
+      "title": "stablyai/orca",
+      "source": "GitHub · active agent projects",
+      "source_id": "github-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 185699,
+      "date_kind": "discovery"
+    },
+    "c61af8e1d497932b067c": {
+      "id": "c61af8e1d497932b067c",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "title": "Graphify-Labs/graphify",
+      "source": "GitHub · active agent projects",
+      "source_id": "github-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 161323,
+      "date_kind": "discovery"
+    },
+    "1c2fb16df2397acd96a6": {
+      "id": "1c2fb16df2397acd96a6",
+      "url": "https://github.com/langchain-ai/langchain",
+      "title": "langchain-ai/langchain",
+      "source": "GitHub · active agent projects",
+      "source_id": "github-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 150824,
+      "date_kind": "discovery"
+    },
+    "60d37ee5f559332f6b56": {
+      "id": "60d37ee5f559332f6b56",
+      "url": "https://github.com/garrytan/gstack",
+      "title": "garrytan/gstack",
+      "source": "GitHub · active agent projects",
+      "source_id": "github-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 144180,
+      "date_kind": "discovery"
+    },
+    "c19797652b489e85b11d": {
+      "id": "c19797652b489e85b11d",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "title": "Leonxlnx/taste-skill",
+      "source": "GitHub · active agent projects",
+      "source_id": "github-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 129615,
+      "date_kind": "discovery"
+    },
+    "f7f1a570866bfe38e5b7": {
+      "id": "f7f1a570866bfe38e5b7",
+      "url": "https://github.com/browser-use/browser-use",
+      "title": "browser-use/browser-use",
+      "source": "GitHub · active agent projects",
+      "source_id": "github-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 123595,
+      "date_kind": "discovery"
+    },
+    "1b0aff29bd9b7ff632c5": {
+      "id": "1b0aff29bd9b7ff632c5",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "title": "thedotmack/claude-mem",
+      "source": "GitHub · active agent projects",
+      "source_id": "github-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 123014,
+      "date_kind": "discovery"
+    },
+    "08aaeb3a266992940b4b": {
+      "id": "08aaeb3a266992940b4b",
+      "url": "https://github.com/paperclipai/paperclip",
+      "title": "paperclipai/paperclip",
+      "source": "GitHub · active agent projects",
+      "source_id": "github-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 122146,
+      "date_kind": "discovery"
+    },
+    "c7f487431a5f723603a9": {
+      "id": "c7f487431a5f723603a9",
+      "url": "https://github.com/tt-a1i/archify",
+      "title": "tt-a1i/archify",
+      "source": "GitHub · active agent projects",
+      "source_id": "github-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 110843,
+      "date_kind": "discovery"
+    },
+    "16cfe45c16452fb8b56d": {
+      "id": "16cfe45c16452fb8b56d",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "title": "Ebony-Vinyl/dsh-our-free-model",
+      "source": "GitHub · emerging agent projects",
+      "source_id": "github-new-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 98683,
+      "date_kind": "discovery",
+      "ref": "A19"
+    },
+    "e56c58c87a8af3377703": {
+      "id": "e56c58c87a8af3377703",
+      "url": "https://github.com/yetone/magpie",
+      "title": "yetone/magpie",
+      "source": "GitHub · emerging agent projects",
+      "source_id": "github-new-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 49105,
+      "date_kind": "discovery",
+      "ref": "A25"
+    },
+    "973d050e8ae12633d1da": {
+      "id": "973d050e8ae12633d1da",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "title": "BaaRai/ARTEX",
+      "source": "GitHub · emerging agent projects",
+      "source_id": "github-new-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 42674,
+      "date_kind": "discovery",
+      "ref": "A31"
+    },
+    "fabfc72a0941ea148db2": {
+      "id": "fabfc72a0941ea148db2",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "title": "wrong-nebula/sculta",
+      "source": "GitHub · emerging agent projects",
+      "source_id": "github-new-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 28067,
+      "date_kind": "discovery",
+      "ref": "A37"
+    },
+    "3c8394dee62f5fa03580": {
+      "id": "3c8394dee62f5fa03580",
+      "url": "https://github.com/microsoft/FreeHand",
+      "title": "microsoft/FreeHand",
+      "source": "GitHub · emerging agent projects",
+      "source_id": "github-new-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 12223,
+      "date_kind": "discovery",
+      "ref": "A43"
+    },
+    "3f37798aaaf069701d9a": {
+      "id": "3f37798aaaf069701d9a",
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "title": "mdiri-ai/SoduWork",
+      "source": "GitHub · emerging agent projects",
+      "source_id": "github-new-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 10438,
+      "date_kind": "discovery"
+    },
+    "16ef6761300c80da1db2": {
+      "id": "16ef6761300c80da1db2",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "title": "HKUDS/Game-Anything",
+      "source": "GitHub · emerging agent projects",
+      "source_id": "github-new-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 7719,
+      "date_kind": "discovery"
+    },
+    "d5953b62854e70c19367": {
+      "id": "d5953b62854e70c19367",
+      "url": "https://github.com/Louis-CFM/coucou",
+      "title": "Louis-CFM/coucou",
+      "source": "GitHub · emerging agent projects",
+      "source_id": "github-new-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 7689,
+      "date_kind": "discovery"
+    },
+    "bc0ada63f27e749c8e67": {
+      "id": "bc0ada63f27e749c8e67",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "title": "EL4CTEO/fast-anything",
+      "source": "GitHub · emerging agent projects",
+      "source_id": "github-new-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 7630,
+      "date_kind": "discovery"
+    },
+    "9f6d0bad0bda87f04793": {
+      "id": "9f6d0bad0bda87f04793",
+      "url": "https://github.com/KKKKhazix/agent-autoloop",
+      "title": "KKKKhazix/agent-autoloop",
+      "source": "GitHub · emerging agent projects",
+      "source_id": "github-new-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 7437,
+      "date_kind": "discovery"
+    },
+    "ed62ccee6179e44aeace": {
+      "id": "ed62ccee6179e44aeace",
+      "url": "https://github.com/nexu-io/opengame",
+      "title": "nexu-io/opengame",
+      "source": "GitHub · emerging agent projects",
+      "source_id": "github-new-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 6980,
+      "date_kind": "discovery"
+    },
+    "7457d6942c5f7c91b00c": {
+      "id": "7457d6942c5f7c91b00c",
+      "url": "https://github.com/vAPI-Network/vapi-network",
+      "title": "vAPI-Network/vapi-network",
+      "source": "GitHub · emerging agent projects",
+      "source_id": "github-new-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 6637,
+      "date_kind": "discovery"
+    },
+    "88d23272914e7172084f": {
+      "id": "88d23272914e7172084f",
+      "url": "https://github.com/shinyobjectz/raea",
+      "title": "shinyobjectz/raea",
+      "source": "GitHub · emerging agent projects",
+      "source_id": "github-new-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 6366,
+      "date_kind": "discovery"
+    },
+    "758b2c6cfc0c3608927c": {
+      "id": "758b2c6cfc0c3608927c",
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "title": "EL4CTEO/blender-skills",
+      "source": "GitHub · emerging agent projects",
+      "source_id": "github-new-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 6327,
+      "date_kind": "discovery"
+    },
+    "bf80e696196b67bf773a": {
+      "id": "bf80e696196b67bf773a",
+      "url": "https://github.com/expo/exact",
+      "title": "expo/exact",
+      "source": "GitHub · emerging agent projects",
+      "source_id": "github-new-agents",
+      "group": "agents",
+      "published_at": "2026-12-15T19:52:54.374359+00:00",
+      "discovered_at": "2026-12-15T19:52:54.374359+00:00",
+      "text_kind": "feed",
+      "stars": 6210,
       "date_kind": "discovery"
     }
   },
@@ -34303,6 +36897,20 @@
     "3fc389dc9bece575ca49": "2026-12-14",
     "2b4ae23c02ee30013cf1": "2026-12-14",
     "e778e8e8502a35e8eaba": "2026-12-14",
-    "8dbc920647c146610665": "2026-12-14"
+    "8dbc920647c146610665": "2026-12-14",
+    "666b4d2f2298bf4c3215": "2026-12-15",
+    "eaa59613200b90a2d49f": "2026-12-15",
+    "4482b200e63816a2596e": "2026-12-15",
+    "8613b98d30c20058ed6a": "2026-12-15",
+    "220902bd6d898580c0ac": "2026-12-15",
+    "4e8d7ac29fe69b03c9dc": "2026-12-15",
+    "7c5a6b862d6d7901e458": "2026-12-15",
+    "d73d4b7ebfece7a7b739": "2026-12-15",
+    "a229309a2d0168db085c": "2026-12-15",
+    "973d050e8ae12633d1da": "2026-12-15",
+    "fabfc72a0941ea148db2": "2026-12-15",
+    "d48944aee4030b6924b2": "2026-12-15",
+    "1c6a8c83eddb4ea3fada": "2026-12-15",
+    "aa74797187b444ee2bed": "2026-12-15"
   }
 }
