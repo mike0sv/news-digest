@@ -95,6 +95,9 @@ def github_releases(source, now):
 
 
 def fetch_signal(source, now):
+    if source["type"] == "market":
+        from .markets import collect_market
+        return collect_market(source, now)
     if source["type"] == "hn":
         return hn(source, now)
     if source["type"] == "github-projects":

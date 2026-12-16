@@ -47,6 +47,21 @@ Generated public issues live in `data/issues/`. `.runtime/` and `site/` are igno
   Distinguish missing run objects from failed jobs; do not claim a scheduler cause or
   confirmed recovery without evidence from actual schedule events or GitHub Support.
 
+## Coverage and exceptional markets
+
+- Preserve RSS/Atom categories. Source `priority_categories`/`priority_title_pattern`
+  reserve candidates before every cap, including final group allocation. This is coverage,
+  never automatic importance. `priority_lookback_hours` is live catchup only, not historical.
+- Fetch bounded full text for selected primary announcements on the configured source host;
+  historical runs must not fetch today's body. Regression: OpenAI's Product-tagged Skydive
+  must survive newer customer stories and release floods in the 100-candidate budget.
+- Market signals use completed regular sessions, explicit dates, adjusted-close changes and
+  configurable thresholds (indices 2%, SOXX 3%, stocks 5%). Exclude current partial bars,
+  missing/stale prices, split artifacts and repeated session identities. Keep benchmarks and
+  the largest stock moves. Quiet successful fetches return zero candidates, not errors.
+- No daily market quota: at most two coherent market stories, significant earnings/guidance
+  and systemic events only. Never infer causes or forecasts from a quote, or give trade advice.
+
 ## Private subscription generation
 
 Daily generation runs in private `mike0sv/news-digest-generator`, using an isolated

@@ -33,6 +33,11 @@ def response(ids=None):
 
 
 class FeedTests(unittest.TestCase):
+    def test_rss_product_categories_are_preserved_for_editorial_selection(self):
+        xml = '<rss><channel><item><title>Meet Skydive</title><link>https://openai.com/index/meet-skydive</link><category>Product</category><description>Control a Mac in real time.</description></item></channel></rss>'
+        items = parse_feed(xml, {'id':'openai','name':'OpenAI','url':'https://openai.com/news/rss.xml','group':'agents'}, NOW)
+        self.assertEqual(items[0]['categories'], ['Product'])
+
     def test_tracking_is_removed_but_meaningful_query_is_preserved(self):
         self.assertEqual(canonical_url('https://EXAMPLE.org/x?utm_source=x&id=2#top'),
                          'https://example.org/x?id=2')
@@ -320,6 +325,37 @@ class PipelineTests(unittest.TestCase):
         selected = select_candidates(items, {'selected':{}}, self.config, NOW)
         self.assertEqual(len([a for a in selected if a['source_id']=='src']), 8)
         self.assertIn('uk', [a['id'] for a in selected])
+
+    def test_official_launch_survives_source_group_and_global_candidate_caps(self):
+        config = {**self.config, 'max_candidates':6,
+                  'max_candidates_by_group':{'agents':4,'technology':4}}
+        items = [article(f'new{i}', source='openai', published_at=NOW.isoformat()) for i in range(10)]
+        items += [article(f'patch{i}', source='codex') for i in range(10)]
+        launch = article('launch', source='openai', categories=['Product'],
+                         published_at=(NOW-timedelta(hours=26)).isoformat())
+        selected = select_candidates(items+[launch], {'selected':{}}, config, NOW)
+        self.assertIn('launch', [a['id'] for a in selected])
+        self.assertLessEqual(len(selected), 6)
+        self.assertEqual(selected[0]['id'], 'launch')
+
+    def test_unselected_official_launch_has_bounded_catchup_without_backdating_history(self):
+        launch = article('launch', source='openai', categories=['Product'],
+                         published_at=(NOW-timedelta(days=5)).isoformat())
+        too_old = {**launch, 'id':'old', 'published_at':(NOW-timedelta(days=8)).isoformat()}
+        ids = [a['id'] for a in select_candidates([launch, too_old], {'selected':{}}, self.config, NOW)]
+        self.assertEqual(ids, ['launch'])
+        self.assertEqual(select_candidates([launch], {'selected':{'launch':'2026-11-20'}}, self.config, NOW), [])
+        historical = {**self.config, 'historical':True, 'lookback_hours':24}
+        self.assertEqual(select_candidates([launch], {'selected':{}}, historical, NOW), [])
+
+    def test_historical_launch_does_not_fetch_its_current_article_body(self):
+        past = NOW-timedelta(days=1)
+        launch = article('launch', source='openai', categories=['Product'],
+                         published_at=past.isoformat(), url='https://openai.com/index/launch')
+        with patch('digest.signals.collect_historical', return_value=([launch],[{'ok':True}])), patch(
+                'digest.pipeline.http') as fetch:
+            prepare(self.root, now=NOW, date='2026-11-22')
+        fetch.assert_not_called()
 
     def test_unknown_model_citation_blocks_publication(self):
         self.prepare()

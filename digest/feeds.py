@@ -114,11 +114,14 @@ def parse_feed(xml, source, now):
         published = parse_date(child_text(item, date_fields))
         revision = published.isoformat() if source.get("track_updates") and published else ""
         text = plain_text(child_text(item, ["encoded", "content", "description", "summary"]))
+        categories = [plain_text(child.attrib.get("term") or "".join(child.itertext()))[:100]
+                      for child in item if local_name(child.tag) == "category"]
         result.append({
             "id": article_id(url, revision), "url": url, "title": title[:400],
             "source": source["name"], "source_id": source["id"], "group": source["group"],
             "published_at": published.isoformat() if published else None,
             "discovered_at": now.isoformat(), "text": text[:6000], "text_kind": "feed",
+            "categories": categories,
         })
     return result
 
@@ -126,7 +129,7 @@ def parse_feed(xml, source, now):
 def collect(sources, now, *, historical=False):
     def fetch(source):
         try:
-            if source.get("type") in {"hn", "github-projects"}:
+            if source.get("type") in {"hn", "github-projects", "market"}:
                 from .signals import fetch_signal
                 articles = fetch_signal(source, now)
             elif (historical or source.get("release_api")) and source["url"].startswith("https://github.com/") and source["url"].endswith("releases.atom"):
@@ -139,7 +142,7 @@ def collect(sources, now, *, historical=False):
             if historical:
                 for article in articles:
                     article["discovered_at"] = datetime.now(timezone.utc).isoformat()
-            if not articles and source.get("type") not in {"hn", "github-projects"}:
+            if not articles and source.get("type") not in {"hn", "github-projects", "market"}:
                 raise ValueError("Source returned no articles")
             return articles, {"id": source["id"], "name": source["name"], "ok": True,
                               "count": len(articles), "error": None}
