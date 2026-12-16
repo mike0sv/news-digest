@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-16T11:57:19.140605+00:00",
+  "last_success": "2026-12-16T12:16:08.002802+00:00",
   "source_health": [
     {
       "id": "codex",
@@ -89,7 +89,7 @@
       "id": "bbc-world",
       "name": "BBC News · World",
       "ok": true,
-      "count": 30,
+      "count": 31,
       "error": null
     },
     {
@@ -160,6 +160,20 @@
       "name": "GitHub · emerging agent projects",
       "ok": true,
       "count": 15,
+      "error": null
+    },
+    {
+      "id": "market-moves",
+      "name": "Yahoo Finance · закрытые сессии",
+      "ok": false,
+      "count": 0,
+      "error": "RuntimeError"
+    },
+    {
+      "id": "yahoo-markets",
+      "name": "Yahoo Finance · рынки и AI-компании",
+      "ok": true,
+      "count": 19,
       "error": null
     }
   ]

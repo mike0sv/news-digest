@@ -1,0 +1,531 @@
+{
+  "version": 1,
+  "id": "2026-12-16-121615020803",
+  "date": "2026-12-16",
+  "created_at": "2026-12-16T12:16:08.002802+00:00",
+  "title": "Утренний обзор",
+  "intro": "OpenAI представила Skydive — интерфейс для управления компьютером голосом и текстом, доступный части пользователей ChatGPT. Также продолжается крупнейший обмен пленными между Россией и Украиной; в ленте есть новые сигналы об интересе к агентским инструментам и обсуждение возможных ограничений шенгенских виз для россиян.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    },
+    {
+      "id": "markets",
+      "name": "Рынки и AI-акции",
+      "description": "Только необычные движения широкого рынка, IT и AI-компаний; без ежедневной биржевой сводки."
+    }
+  ],
+  "stories": [
+    {
+      "title": "OpenAI запустила Skydive для управления компьютером через ChatGPT",
+      "summary": "Skydive позволяет голосом или текстом поручать действия в приложениях macOS, наблюдать за работой агента и направлять его; на экране он может показывать пояснения и пометки. OpenAI сообщает о скорости реакции в 17 раз выше существующего компьютерного управления ChatGPT на обычном уровне и в 26 раз — на Fastest; в тесте OSWorld задачи выполнялись примерно за 2 минуты вместо 11 при сопоставимой точности. На старте функция доступна пользователям Pro за пределами ЕЭЗ, Великобритании и Швейцарии и Business Premium по всему миру; компания обещает расширить доступ и выпустить версию для Windows позже.",
+      "why_it_matters": "Агент получил доступную функцию управления приложениями в реальном времени, хотя лимиты использования зависят от подписки, а в Великобритании запуск пока недоступен.",
+      "id": "0312e759249fa944",
+      "group": "agents",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "Это доступная новая возможность агентского интерфейса: Skydive выполняет действия в настольных приложениях, принимает голосовые команды и показывает пользователю ход работы.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "db0dc8bb8f4891559202",
+          "url": "https://openai.com/index/meet-skydive",
+          "source": "OpenAI News",
+          "title": "Meet Skydive",
+          "published_at": "2026-12-14T18:00:00+00:00",
+          "text_kind": "page"
+        },
+        {
+          "id": "d8f5fdb0d7d3f32ac5d9",
+          "url": "https://finance.yahoo.com/video/openais-skydive-lets-run-computer-120000320.html?.tsrc=rss",
+          "source": "Yahoo Finance · рынки и AI-компании",
+          "title": "OpenAI's Skydive lets you run your computer just by talking",
+          "published_at": "2026-12-16T12:00:00+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Codex выпустил две альфа-версии без описания изменений",
+      "summary": "В ленте указаны Codex 0.179.0-alpha.5 и 0.180.0-alpha.2, но опубликованные записи содержат только номера версий. Подробностей о новых функциях или исправлениях нет.",
+      "why_it_matters": "",
+      "id": "1d152b4df0ca0802",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "e66d6a79d9be6a897ee7",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2",
+          "source": "Codex releases",
+          "title": "0.180.0-alpha.2",
+          "published_at": "2026-12-16T04:53:59+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "35451f8baa7bf512e12f",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5",
+          "source": "Codex releases",
+          "title": "0.179.0-alpha.5",
+          "published_at": "2026-12-16T02:26:00+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Несколько агентских проектов прибавили звёзды на GitHub",
+      "summary": "За сутки ECC прибавил 370 звёзд, deepseek-harness — 327, Hermes Agent — 478, ARTEX — 810, Sculta — 1 203, Magpie — 300, а FreeHand — 235. Проекты предлагают инструменты для агентской разработки, тестирования безопасности, 3D-моделирования и объединения подписок; рост звёзд показывает внимание сообщества, но не подтверждает качество или внедрение.",
+      "why_it_matters": "Динамика отражает интерес к разным частям агентского стека, от харнессов до инструментов исполнения, но не является свидетельством их надёжности.",
+      "id": "cb50a9ee8b699b54",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "32adb23f1dd13c2533e9",
+          "url": "https://github.com/affaan-m/ECC",
+          "source": "GitHub · active agent projects",
+          "title": "affaan-m/ECC",
+          "published_at": "2026-12-16T12:16:08.002802+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "0229259a3bc7ae525c11",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "source": "GitHub · active agent projects",
+          "title": "deepseek-ai/deepseek-harness",
+          "published_at": "2026-12-16T12:16:08.002802+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "887bec1c6fac4ddafb08",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "source": "GitHub · active agent projects",
+          "title": "NousResearch/hermes-agent",
+          "published_at": "2026-12-16T12:16:08.002802+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "daa126e6f13f2d0f9900",
+          "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+          "source": "GitHub · emerging agent projects",
+          "title": "Ebony-Vinyl/dsh-our-free-model",
+          "published_at": "2026-12-16T12:16:08.002802+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "206b91e617260aeef005",
+          "url": "https://github.com/yetone/magpie",
+          "source": "GitHub · emerging agent projects",
+          "title": "yetone/magpie",
+          "published_at": "2026-12-16T12:16:08.002802+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "a99292afb9a65de97bf6",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "source": "GitHub · emerging agent projects",
+          "title": "BaaRai/ARTEX",
+          "published_at": "2026-12-16T12:16:08.002802+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "4cbc7e870be92c301700",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "source": "GitHub · emerging agent projects",
+          "title": "wrong-nebula/sculta",
+          "published_at": "2026-12-16T12:16:08.002802+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "b5d4f70567cb44c4c21d",
+          "url": "https://github.com/microsoft/FreeHand",
+          "source": "GitHub · emerging agent projects",
+          "title": "microsoft/FreeHand",
+          "published_at": "2026-12-16T12:16:08.002802+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "DeepSeek Flash, по сообщению Artificial Analysis, улучшилась в тесте coding-агентов",
+      "summary": "Заголовок сообщения Hacker News утверждает, что новая DeepSeek Flash набрала на 12 пунктов больше в Artificial Analysis Coding Agent Index. В самой выдержке нет результатов теста, методики или названия версии модели.",
+      "why_it_matters": "Это предварительный сигнал о возможном прогрессе модели для агентского программирования, но приведённых данных недостаточно для оценки масштаба результата.",
+      "id": "bcc15d273966f239",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "d5b575f3ea504b4d08d6",
+          "url": "https://news.ycombinator.com/item?id=50916885",
+          "source": "Hacker News · agents",
+          "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+          "published_at": "2026-12-16T09:15:56Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Свежие версии Claude Code и Gemini CLI содержат исправления и небольшие изменения",
+      "summary": "Claude Code v2.1.348 добавил передачу вложений в хуки и исправил ряд проблем с фоновыми задачами, субагентами, разрешениями и восстановлением сессий. В Gemini CLI v0.74.0 добавлены ограничение времени веб-поиска и прекращение повторных попыток после отмены; глобальные npm и npx исключены из образа песочницы по умолчанию.",
+      "why_it_matters": "",
+      "id": "d7cb36a371f1068e",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "41881323f9c1307816ee",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+          "source": "Claude Code releases",
+          "title": "v2.1.348",
+          "published_at": "2026-12-15T20:07:02+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "95f30a1809aafe153a81",
+          "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
+          "source": "Gemini CLI releases",
+          "title": "Release v0.74.0",
+          "published_at": "2026-12-15T21:16:30+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Промежуточная статистика выявила низкую успешность ИИ при подготовке полных отчётов по КТ",
+      "summary": "Заголовок материала, обсуждавшегося на Hacker News, утверждает, что ИИ не справляется с 81–93% полных отчётов по компьютерной томографии. Выдержка не содержит описания исследования или подробностей методики.",
+      "why_it_matters": "Заявленный разрыв напоминает, что результаты ИИ на отдельных задачах могут не переноситься на полный клинический рабочий процесс; деталей для самостоятельной проверки здесь нет.",
+      "id": "b709a4da7a9aa447",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "2d56393341ae180b10d0",
+          "url": "https://news.ycombinator.com/item?id=50917761",
+          "source": "Hacker News · top stories",
+          "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+          "published_at": "2026-12-16T11:02:32Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "В Палате представителей США одобрили запрет на импорт и продажу китайских автомобилей",
+      "summary": "По материалу The Verge, Палата представителей единогласно приняла Connected Vehicle Security Act of 2026, который запрещает импорт и продажу китайских автомобилей в США как минимум до 2042 года. Законопроект ещё должен пройти Сенат, где его ускоренное рассмотрение встретило возражения.",
+      "why_it_matters": "Если мера станет законом, она надолго ограничит доступ китайских автопроизводителей к американскому рынку.",
+      "id": "f0bd6614ed194de7",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "cbbf866eb2a3edf0a8eb",
+          "url": "https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy",
+          "source": "The Verge",
+          "title": "Detroit can’t hide from Chinese cars forever",
+          "published_at": "2026-12-16T12:00:00+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Суд Петербурга заочно приговорил Александра и Лидию Невзоровых к лишению свободы",
+      "summary": "Александру Невзорову назначили пять лет и восемь месяцев по делу о финансировании экстремистской деятельности; с учётом прежнего приговора общий срок составил 11 лет. Его жену Лидию приговорили к четырём годам колонии.",
+      "why_it_matters": "",
+      "id": "ad9cc73e67b5dd12",
+      "group": "russia",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "91743ba72e2d6f1767b6",
+          "url": "https://meduza.io/news/2026/12/16/aleksandra-i-lidiyu-nevzorovyh-zaochno-prigovorili-k-kolonii-po-delu-o-finansirovanii-ekstremizma-povod-sbor-donatov-samim-sebe",
+          "source": "Медуза",
+          "title": "Александра и Лидию Невзоровых заочно приговорили к колонии по делу о «финансировании экстремизма». Потому что они сами себе собирали донаты",
+          "published_at": "2026-12-16T09:35:07+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Обмен пленными между Россией и Украиной продолжается второй день",
+      "summary": "По сообщению BBC, в среду проходит второй день крупнейшего с начала войны обмена пленными; на месте присутствуют посланники США Джаред Кушнер и Стив Уиткофф. BBC ранее сообщала, что в первый день обменяли около 1 000 человек и ожидались новые этапы.",
+      "why_it_matters": "Обмен с участием американских представителей — конкретный гуманитарный результат переговоров и продолжение договорённости о крупнейшем обмене за время войны.",
+      "id": "2658bcaabb1b0fa7",
+      "group": "peace",
+      "is_update": true,
+      "important": true,
+      "importance_reason": "Рекордный обмен уже привёл к освобождению большого числа пленных и продолжается поэтапно, что имеет прямые гуманитарные последствия.",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-15",
+          "story_id": "0f9a5ce72c2b57d3",
+          "date": "2026-12-15",
+          "title": "Россия и Украина начали крупнейший обмен пленными за время войны"
+        }
+      ],
+      "sources": [
+        {
+          "id": "c50e8f9182609455c415",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+          "published_at": "2026-12-16T11:36:02+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "ЕС может рассмотреть ограничение действия шенгенских виз россиян страной выдачи",
+      "summary": "Министр иностранных дел Дании Ларс Лёкке Расмуссен заявил, что Еврокомиссия готова рассмотреть предложение ограничить туристические визы для россиян территорией выдавшей их страны. По его словам, обсуждение может пройти весной; Дания пока также добивается полного запрета в следующем пакете санкций, а ограничение ещё не принято.",
+      "why_it_matters": "Предложение может изменить условия поездок по Шенгенской зоне для сотен тысяч россиян с действующими визами, если его одобрят.",
+      "id": "d8a5a4882bba60e7",
+      "group": "russia",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "eb817957fc6248722e6b",
+          "url": "https://meduza.io/news/2026/12/16/evrokomissiya-rassmotrit-vozmozhnost-vydavat-turistam-iz-rossii-shengenskie-vizy-deystvuyuschie-na-ogranichennoy-territorii",
+          "source": "Медуза",
+          "title": "Еврокомиссия планирует ограничить шенгенские визы для россиян. Они будут действовать только в конкретной стране",
+          "published_at": "2026-12-16T08:28:18+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2338,
+    "candidates": 100,
+    "selected": 10,
+    "sources_ok": 24,
+    "sources_total": 25
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1471,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 31,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 40,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 70,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 1,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 6,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "market-moves",
+      "name": "Yahoo Finance · закрытые сессии",
+      "ok": false,
+      "count": 0,
+      "error": "RuntimeError"
+    },
+    {
+      "id": "yahoo-markets",
+      "name": "Yahoo Finance · рынки и AI-компании",
+      "ok": true,
+      "count": 19,
+      "error": null
+    }
+  ],
+  "usage": {}
+}
