@@ -39,6 +39,13 @@ def market_article(source, instrument, payload, now):
         if end > now:
             continue
         sessions.append((end, close, comparable))
+    sessions.sort(key=lambda session: session[0])
+    # Yahoo may append a closed-session placeholder before publishing its prices.
+    # Use the latest available dated session; never bridge an internal missing bar.
+    while sessions and sessions[-1][1] is None and sessions[-1][2] is None:
+        sessions.pop()
+    if not sessions:
+        raise ValueError("Market provider has no completed prices")
     if len(sessions) < 2:
         return None
     previous, latest = sorted(sessions)[-2:]

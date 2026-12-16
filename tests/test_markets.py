@@ -39,6 +39,20 @@ class MarketTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             market_article(SOURCE, SOURCE['instruments'][0], payload, NOW)
 
+    def test_unpublished_trailing_placeholder_uses_latest_available_dated_session(self):
+        payload=chart((100,94,None))
+        result=market_article(SOURCE,SOURCE['instruments'][0],payload,NOW.replace(hour=23))
+        self.assertEqual(result['session_date'],'2026-12-15')
+        self.assertAlmostEqual(result['change_pct'],-6)
+
+    def test_empty_completed_history_is_a_failure_not_a_quiet_market(self):
+        with self.assertRaises(ValueError):
+            market_article(SOURCE,SOURCE['instruments'][0],chart((None,None,None)),NOW.replace(hour=23))
+
+    def test_internal_missing_session_does_not_bridge_unrelated_prices(self):
+        with self.assertRaises(ValueError):
+            market_article(SOURCE,SOURCE['instruments'][0],chart((100,None,80)),NOW.replace(hour=23))
+
     def test_stale_prices_are_not_reported_as_new_market_events(self):
         self.assertIsNone(market_article(SOURCE, SOURCE['instruments'][0], chart(),
                           datetime(2027,1,1,tzinfo=timezone.utc)))
