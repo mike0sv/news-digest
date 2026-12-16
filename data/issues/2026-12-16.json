@@ -1,0 +1,416 @@
+{
+  "version": 1,
+  "id": "2026-12-16",
+  "date": "2026-12-16",
+  "created_at": "2026-12-16T11:57:19.140605+00:00",
+  "title": "Утренний обзор",
+  "intro": "Codex получил режим постоянной работы над задачами, а Gemini открыл бесплатное управление компьютером для части пользователей. В центре дипломатических новостей — итоговая декларация G20 без упоминания войны в Украине; также FDA одобрило анализ крови для выявления разных видов рака, несмотря на слабые результаты испытаний.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Codex 0.178.0 добавил постоянный режим и запуск облачных чатов в Windows",
+      "summary": "В Codex 0.178.0 новые чаты для подходящих аккаунтов по умолчанию используют GPT‑6.3 Astra, а команда /goal запускает задачу с дополнительными ходами; режим /persistent позволяет продолжать работу, пока агент «спит», и направлять его в ходе выполнения. Пользователи Windows получили экспериментальный доступ к облачным чатам через /agents, а codex exec --json стал показывать активность субагентов и вызовы инструментов, что упрощает автоматизацию и наблюдение за длительными задачами.",
+      "why_it_matters": "Постоянный режим и доступ к облачным задачам расширяют доступные в Codex сценарии длительной агентской работы.",
+      "id": "be6ed26a98931828",
+      "group": "agents",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "Выпущенные возможности дают пользователям постоянный режим для длительных задач и облачные чаты на Windows — существенное расширение агентского харнесса.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "5b7bf61dc2b7f0333d92",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+          "source": "Codex releases",
+          "title": "0.178.0",
+          "published_at": "2026-12-15T22:13:51+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Gemini получил бесплатное управление компьютером на macOS",
+      "summary": "Google открыла функцию computer use в приложении Gemini для macOS бесплатно для личных аккаунтов пользователей старше 18 лет в США, Индии, Японии и ещё одном регионе, название которого в выдержке обрезано. Агент может выполнять задачи вроде извлечения данных из PDF и заполнения веб-форм; действия проходят в фоновом окне с предварительным просмотром. Ранее функция была доступна подписчикам AI Plus, Pro и Ultra.",
+      "why_it_matters": "Функция управления компьютером стала доступна бесплатно части пользователей, расширив практический доступ к действиям агента в приложениях.",
+      "id": "dcc4381eed44e6f1",
+      "group": "agents",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "Бесплатный доступ к управлению компьютером в приложениях делает существенную агентскую функцию доступной более широкой аудитории в нескольких странах.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "cb54ba7291cbad397c24",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "source": "The Verge",
+          "title": "Gemini’s computer use is now free on Mac",
+          "published_at": "2026-12-15T21:45:14+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic и OpenAI описали неудачную вербовочную кампанию с использованием их ИИ",
+      "summary": "По расследованию Anthropic, OpenAI и Meta, московская компания «Скала Технологии» использовала сервисы этих компаний для вербовки иностранцев в российскую армию: Claude помогал с бэк-офисом, ChatGPT — с рекламой и перепиской, а Codex — с созданием приложений. Компании сообщают, что на объявления откликнулись около 70 тысяч человек, но завербовали около 70; «Скала Технологии» отрицает вербовку. Все три компании заблокировали связанные аккаунты.",
+      "why_it_matters": "Расследование показывает конкретный способ применения ИИ-сервисов в трансграничной вербовке и масштаб выявленной кампании.",
+      "id": "4ca192089522c2dc",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-15",
+          "story_id": "57b62134745703c1",
+          "date": "2026-12-15",
+          "title": "Расследование: Claude использовали для обманной вербовки иностранцев в российскую армию"
+        }
+      ],
+      "sources": [
+        {
+          "id": "ed4ce7d5a52b64302628",
+          "url": "https://meduza.io/feature/2026/12/16/rossiyskaya-it-kompaniya-zamanivala-inostrantsev-na-voynu-v-ukrainu-s-pomoschyu-claude-i-chatgpt-vprochem-rekrutery-pochti-nikogo-ne-zaverbovali-i-dazhe-sami-poteryali-dengi",
+          "source": "Медуза",
+          "title": "Разработчики Claude и ChatGPT обнаружили, что российская IT-компания пыталась заманивать иностранцев на войну с Украиной с помощью чат-ботов. Впрочем, довольно-таки провально",
+          "published_at": "2026-12-16T09:14:16+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Datasette Agent получил экспериментальную песочницу для выполнения кода",
+      "summary": "Плагин datasette-agent-sandbox-sprites 0.1a0 позволяет агентским сессиям запускать код в песочнице на базе Fly Sprites 2.0. Саймон Уиллисон показал демонстрацию, где такая среда должна позволить импортировать произвольные данные и выполнять очистку, которую нельзя выразить одними SQL-запросами. Пока доступен один бэкенд, а сам автор отмечает, что инструмент находится в начале разработки.",
+      "why_it_matters": "Песочница добавляет Datasette Agent способ выполнять произвольный код в изолированной среде при работе с данными.",
+      "id": "ab1b706b04f64352",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "9ffe27ef094a6aa343ef",
+          "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+          "source": "Simon Willison",
+          "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+          "published_at": "2026-12-15T23:54:07+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "4f2db7d58c6615c99869",
+          "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+          "source": "Simon Willison",
+          "title": "datasette-agent-sandbox-sprites 0.1a0",
+          "published_at": "2026-12-15T22:58:14+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "a6468020bf9802aba2e1",
+          "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+          "source": "Simon Willison",
+          "title": "datasette-agent-sandbox 0.1a0",
+          "published_at": "2026-12-15T22:50:58+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "G20 приняла декларацию без упоминания войны в Украине",
+      "summary": "В итоговом документе саммита G20 в Майами не упомянута Украина, хотя война обсуждалась на встрече. По данным «Медузы», Бразилия не одобрила декларацию из-за формулировок США о торговле и энергетике; BBC сообщает, что саммит завершился без значительного прогресса по регулированию ИИ.",
+      "why_it_matters": "Отсутствие согласованной позиции G20 по войне показывает разногласия между участниками саммита.",
+      "id": "2760ec6851b783ae",
+      "group": "peace",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-13",
+          "story_id": "f81e4d7fb7779486",
+          "date": "2026-12-13",
+          "title": "Путин подключится к саммиту G20 по видеосвязи; Зеленского не пригласили"
+        }
+      ],
+      "sources": [
+        {
+          "id": "86f6e2c512bc50b987bf",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "published_at": "2026-12-16T10:02:36+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "3f47531a6c481fc7aca1",
+          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "G20 exposes rifts between Trump and allies on Russia",
+          "published_at": "2026-12-16T01:44:27+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "9a91cac4e909e775473c",
+          "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+          "source": "The Guardian · Ukraine",
+          "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+          "published_at": "2026-12-15T21:00:08+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "9182497134e9c5c5a1bf",
+          "url": "https://meduza.io/news/2026/12/16/v-itogovoy-deklaratsii-sammita-g20-ne-stali-upominat-voynu-rossii-s-ukrainoy",
+          "source": "Медуза",
+          "title": "В итоговой декларации саммита G20 (того самого, где Путин по видеосвязи объявил мировым лидерам, что Россия ни на кого не нападала) не стали упоминать российское вторжение",
+          "published_at": "2026-12-16T08:14:30+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "FDA одобрило анализ крови для выявления нескольких видов рака, хотя испытания выявили ограничения",
+      "summary": "FDA одобрило анализ крови для выявления сигналов десятков видов рака у людей от 50 лет — это первое одобрение в США для теста такого типа. По данным Ars Technica, в одном крупном клиническом испытании тест не выявил рак на ранней стадии, а в другом, меньшем, пропустил 65% случаев.",
+      "why_it_matters": "Одобрение может повлиять на скрининг рака, но приведённые результаты испытаний подчёркивают ограничения теста.",
+      "id": "d0a4981bf8a9eb26",
+      "group": "technology",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "FDA впервые одобрило тест для выявления сигналов нескольких видов рака, что может повлиять на практику скрининга; испытания, однако, показали существенные ограничения.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "10e5102cbbcce1bf1478",
+          "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+          "source": "Ars Technica",
+          "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+          "published_at": "2026-12-15T23:33:33+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Европейские министры одобрили планы собственной пилотируемой космической программы",
+      "summary": "По сообщению BBC, европейские министры проголосовали за разработку планов программы, которая позволит отправлять астронавтов в космос без помощи NASA или SpaceX. В предоставленной выдержке нет сроков реализации или описания конкретных миссий.",
+      "why_it_matters": "",
+      "id": "16e957e551d8fbd2",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "10d6932a353ff1de3cd0",
+          "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+          "published_at": "2026-12-15T16:49:01+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2318,
+    "candidates": 100,
+    "selected": 7,
+    "sources_ok": 23,
+    "sources_total": 23
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1471,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 40,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 70,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 1,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 6,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    }
+  ],
+  "usage": {}
+}
