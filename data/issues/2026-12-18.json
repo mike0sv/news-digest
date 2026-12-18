@@ -1,0 +1,517 @@
+{
+  "version": 1,
+  "id": "2026-12-18",
+  "date": "2026-12-18",
+  "created_at": "2026-12-18T00:49:46.977201+00:00",
+  "title": "Утренний обзор",
+  "intro": "В AI-агентах — новые возможности Claude Code и Codex, а также инструмент для проверки крупных изменений кода. Google выпустила компактную мультимодальную модель для медицинского поиска; на рынках 17 декабря резко выросли индексы и ряд AI- и полупроводниковых акций.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    },
+    {
+      "id": "markets",
+      "name": "Рынки и AI-акции",
+      "description": "Только необычные движения широкого рынка, IT и AI-компаний; без ежедневной биржевой сводки."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Claude Code 2.1.352 расширил проверку веток и настройки MCP",
+      "summary": "В `/code-review` появилась опция `--stack`: она проверяет ветку вместе с базовыми и группирует выводы по каждой ветке; с `--comment` замечания отправляются в соответствующие pull request. В настройках теперь можно запрещать или требовать подтверждение для отдельных параметров вызова MCP-инструмента, а организации могут перенаправлять плагины на проверенные копии. Для macOS добавлена настройка доступа команд в песочнице к выбранным локальным портам; также появился быстрый режим для Claude на Google Cloud, с переходом на обычную скорость при отказе модели.",
+      "why_it_matters": "Проверка цепочек веток и более точные правила для MCP помогают встроить ревью агентских изменений в командные процессы с отдельными ограничениями доступа.",
+      "id": "2109333deccac54a",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-17",
+          "story_id": "bc001af2909abadb",
+          "date": "2026-12-17",
+          "title": "Claude Code 2.1.349 добавил подписку на события MCP и поиск по документации Claude API"
+        }
+      ],
+      "sources": [
+        {
+          "id": "8e7b1ebc00f5ca211f74",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+          "source": "Claude Code releases",
+          "title": "v2.1.352",
+          "published_at": "2026-12-17T18:35:15+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Codex 0.179.0 добавил закрепление облачных задач и новые функции TUI",
+      "summary": "В обзоре агентов можно закреплять облачные задачи, а в боковой панели — открывать файлы и показывать их в файловом менеджере на macOS и Linux. В TUI появились Vim-команды для копирования текста стенограммы, автодополнение серверов при `/mcp login` и возможность сворачивать обе боковые панели, сохраняя черновик. Среди исправлений — повторное подтверждение команды при снятии ограничений песочницы и сохранение ограничений только для чтения при переходе по символическим ссылкам.",
+      "why_it_matters": "Закрепление облачных задач облегчает работу с несколькими агентскими сессиями, а исправления усиливают контроль разрешений при запуске команд.",
+      "id": "01fdeca3d2c25a28",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "fdbc306787800d204839",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+          "source": "Codex releases",
+          "title": "0.179.0",
+          "published_at": "2026-12-17T22:51:58+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Whiteboard связывает визуальный обзор pull request с кодом и доказательствами",
+      "summary": "Сервис превращает pull request в интерактивный обзор архитектуры: диаграммы и видео можно связать с конкретными строками изменений, а утверждения о требованиях и проектных решениях — с источниками. Агент может передавать в Whiteboard трассы работы и свидетельства проверки через CLI или MCP; проект сообщает, что инструмент используют разработчики Brilliant и Fieldguide. Это заявление создателей, а сам продукт они называют незавершённым.",
+      "why_it_matters": "Привязка объяснений агента к коду и проверяемым источникам может помочь ревьюерам разбирать крупные изменения и проверять, чем они обоснованы.",
+      "id": "2cf6fcf3bac1d1e4",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "124ba0ef43387beb14c7",
+          "url": "https://news.ycombinator.com/item?id=50941287",
+          "source": "Hacker News · Show HN AI",
+          "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+          "published_at": "2026-12-17T19:35:30Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Impulse AI заявила о результатах агента для полного цикла машинного обучения",
+      "summary": "Создатели Impulse AI описывают агента, который подготавливает данные, обучает и сравнивает модели, развёртывает выбранную как API и переобучает её при дрейфе данных; подключение возможно через MCP из Claude, Codex и других агентов. По заявлению компании, система получила медали в 10 из 15 сложных заданий MLE-bench и в 19 из 22 заданий Lite. Результаты не попали в официальный рейтинг, поскольку приём заявок уже закрылся; поддержка задач глубокого обучения, на которых система показала результат, пока не доступна в продукте.",
+      "why_it_matters": "Заявленная автоматизация охватывает этапы после написания кода, но оговорки о бенчмарке и доступности показывают, насколько важно отделять демонстрационные результаты от готовых функций.",
+      "id": "41469ff112c9f23e",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "e20abc2bde3ae7545ff2",
+          "url": "https://news.ycombinator.com/item?id=50936869",
+          "source": "Hacker News · Show HN AI",
+          "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+          "published_at": "2026-12-17T15:08:05Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Google выпустила мультимодальную EmbeddingGemma для биомедицинского поиска",
+      "summary": "Открытая модель связывает медицинские изображения, клинические тексты и профили экспрессии генов в общее пространство эмбеддингов для локального поиска, классификации и RAG. Google предлагает текстовый вариант на 270 млн параметров и текстово-визуальный на 440 млн; модель рассчитана на локальную работу, а сжатые версии для устройств начинаются менее чем с 200 МБ. Компания сообщает о превосходстве над базовыми моделями на 32 из 33 биомедицинских тестов и улучшении MedGemma 2 на всех десяти проверенных задачах RAG; эти показатели приведены в материалах Google.",
+      "why_it_matters": "Локальный мультимодальный поиск может помочь медицинским организациям находить сведения в данных пациентов, сохраняя их внутри собственной инфраструктуры.",
+      "id": "7eb9aacf8649ccc0",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "c55ac896ce09b9587d80",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "source": "Google AI",
+          "title": "Introducing EmbeddingGemma for Biomedicine",
+          "published_at": "2026-12-17T17:00:00+00:00",
+          "text_kind": "page"
+        }
+      ]
+    },
+    {
+      "title": "Apple и Micron объявили о соглашении на $8,5 млрд по поставкам памяти из США",
+      "summary": "Apple и Micron расширяют партнёрство по выпуску памяти LPDDR5X в США для модемов Apple; начало производства ожидается в 2028 году. Micron намерена вложить более $1 млрд в расширение предприятия в Вирджинии и связывает соглашение с общими прямыми финансовыми обязательствами на $8,5 млрд, не раскрывая их разбивку.",
+      "why_it_matters": "Соглашение связывает крупные закупки Apple с расширением производства микросхем памяти в США.",
+      "id": "7e018f8dc0318318",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "daecdb2cff8034d35b19",
+          "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+          "source": "Ars Technica",
+          "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+          "published_at": "2026-12-17T19:51:27+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "ChromeOS начала тестировать запуск Linux-приложений в отдельных окнах",
+      "summary": "Новый Apps Lab позволяет запускать Linux-приложения рядом с Android-приложениями без перехода через Terminal. В предварительной версии заявлены аппаратное ускорение GPU, обмен файлами и буфером обмена, перетаскивание между приложениями, камера, звук, демонстрация экрана и печать.",
+      "why_it_matters": "Интеграция Linux-программ в обычный рабочий стол Chromebook может упростить использование инструментов разработки и других настольных приложений.",
+      "id": "8c89e71dbae3c1de",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "638de0d7619431d1189e",
+          "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+          "source": "The Verge",
+          "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+          "published_at": "2026-12-17T22:00:03+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Конгресс США преодолел вето Трампа и принял закон о публикации материалов дела Эпштейна",
+      "summary": "Палата представителей и Сенат преодолели президентское вето, поэтому закон вступил в силу без подписи Дональда Трампа. Он позволяет членам Конгресса, прокурорам штатов и потерпевшим добиваться через суд раскрытия документов, а также вводит уголовную ответственность для сотрудников Минюста и ФБР за сокрытие или уничтожение материалов.",
+      "why_it_matters": "Закон обязывает федеральные ведомства раскрывать дополнительные материалы дела и предусматривает ответственность за их сокрытие или уничтожение.",
+      "id": "49888b3575fe9756",
+      "group": "world",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "Конгресс утвердил обязательное раскрытие документов федерального дела и преодолел президентское вето, введя также уголовную ответственность за сокрытие материалов.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "1ad179a6c2cdcaadf608",
+          "url": "https://www.bbc.com/russian/articles/cwdr115ngzdlo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News Русская служба",
+          "title": "Конгресс преодолел вето Трампа на законопроект о публикации архивов Эпштейна. Трамп сказал, что ему нечего скрывать",
+          "published_at": "2026-12-17T20:04:27+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "6d86664f37c791274be9",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+          "published_at": "2026-12-17T23:57:19+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "a1764e1e068af1bb8524",
+          "url": "https://meduza.io/news/2026/12/17/kongress-ssha-preodolel-veto-tramp-na-zakonoproekt-o-publikatsii-novyh-materialov-po-delu-epshteyna",
+          "source": "Медуза",
+          "title": "Конгресс США преодолел вето Трампа на законопроект о публикации новых материалов по делу Эпштейна",
+          "published_at": "2026-12-17T19:31:46+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Индексы и ряд технологических акций резко выросли на закрытии 17 декабря",
+      "summary": "В завершённую регулярную сессию 17 декабря S&P 500 прибавил 3,19%, Nasdaq Composite — 4,14%, а фонд полупроводников SOXX — 8,73%. Nvidia выросла на 11,75%, AMD — на 11,60%, Broadcom — на 7,87%, TSMC — на 7,10%, Oracle — на 6,75%, Alphabet — на 5,23%; данные фиксируют изменения закрытия и сами по себе не устанавливают причину.",
+      "why_it_matters": "Рост затронул широкие индексы и сразу несколько ключевых технологических компаний за одну торговую сессию.",
+      "id": "6dcf3494ed5ca2a3",
+      "group": "markets",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-17",
+          "story_id": "84403786d2bf565e",
+          "date": "2026-12-17",
+          "title": "Акции полупроводниковых компаний резко выросли на закрытии 16 декабря"
+        }
+      ],
+      "sources": [
+        {
+          "id": "1e4525c7c6fcb70a5f2b",
+          "url": "https://finance.yahoo.com/quote/SOXX/history/",
+          "source": "Yahoo Finance · закрытые сессии",
+          "title": "Полупроводники (SOXX) (SOXX): +8.73% за сессию 2026-12-17",
+          "published_at": "2026-12-17T21:00:00+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "7dcef98644671036ae27",
+          "url": "https://finance.yahoo.com/quote/%5EIXIC/history/",
+          "source": "Yahoo Finance · закрытые сессии",
+          "title": "Nasdaq Composite (^IXIC): +4.14% за сессию 2026-12-17",
+          "published_at": "2026-12-17T21:00:00+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "5c8b31270a0f5a05b7b0",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/",
+          "source": "Yahoo Finance · закрытые сессии",
+          "title": "S&P 500 (^GSPC): +3.19% за сессию 2026-12-17",
+          "published_at": "2026-12-17T21:00:00+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "f099a1b0d6e7fd7472c4",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/",
+          "source": "Yahoo Finance · закрытые сессии",
+          "title": "Nvidia (NVDA): +11.75% за сессию 2026-12-17",
+          "published_at": "2026-12-17T21:00:00+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "fa7a94e62447f5e6358b",
+          "url": "https://finance.yahoo.com/quote/AMD/history/",
+          "source": "Yahoo Finance · закрытые сессии",
+          "title": "AMD (AMD): +11.60% за сессию 2026-12-17",
+          "published_at": "2026-12-17T21:00:00+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "8e6394facd0df0114818",
+          "url": "https://finance.yahoo.com/quote/AVGO/history/",
+          "source": "Yahoo Finance · закрытые сессии",
+          "title": "Broadcom (AVGO): +7.87% за сессию 2026-12-17",
+          "published_at": "2026-12-17T21:00:00+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "bb688bc32936b6d75137",
+          "url": "https://finance.yahoo.com/quote/TSM/history/",
+          "source": "Yahoo Finance · закрытые сессии",
+          "title": "TSMC (TSM): +7.10% за сессию 2026-12-17",
+          "published_at": "2026-12-17T21:00:00+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "1796f29855970e41a0e8",
+          "url": "https://finance.yahoo.com/quote/ORCL/history/",
+          "source": "Yahoo Finance · закрытые сессии",
+          "title": "Oracle (ORCL): +6.75% за сессию 2026-12-17",
+          "published_at": "2026-12-17T21:00:00+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "69ba5d80e85b2a8eec4a",
+          "url": "https://finance.yahoo.com/quote/GOOGL/history/",
+          "source": "Yahoo Finance · закрытые сессии",
+          "title": "Alphabet (GOOGL): +5.23% за сессию 2026-12-17",
+          "published_at": "2026-12-17T21:00:00+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2351,
+    "candidates": 100,
+    "selected": 9,
+    "sources_ok": 25,
+    "sources_total": 25
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1474,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 29,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 35,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 88,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 1,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "market-moves",
+      "name": "Yahoo Finance · закрытые сессии",
+      "ok": true,
+      "count": 9,
+      "error": null
+    },
+    {
+      "id": "yahoo-markets",
+      "name": "Yahoo Finance · рынки и AI-компании",
+      "ok": true,
+      "count": 18,
+      "error": null
+    }
+  ],
+  "usage": {}
+}
