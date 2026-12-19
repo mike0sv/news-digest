@@ -1,0 +1,427 @@
+{
+  "version": 1,
+  "id": "2026-12-19",
+  "date": "2026-12-19",
+  "created_at": "2026-12-19T00:49:35.449635+00:00",
+  "title": "Утренний обзор",
+  "intro": "В центре выпуска — доступные обновления агентских инструментов и голосово-визуальной модели OpenAI; также появились новые правила ЕС для российских заявителей на шенгенскую визу и решение США о проверке сделок найма с приобретением технологий.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    },
+    {
+      "id": "markets",
+      "name": "Рынки и AI-акции",
+      "description": "Только необычные движения широкого рынка, IT и AI-компаний; без ежедневной биржевой сводки."
+    }
+  ],
+  "stories": [
+    {
+      "title": "GPT‑Live‑1.2 добавила видео в голосовые диалоги ChatGPT и API",
+      "summary": "OpenAI выпустила GPT‑Live‑1.2 с двусторонним видео: модель может одновременно слушать, говорить и обрабатывать изображение с камеры или экрана телефона. В ChatGPT функция доступна на iOS и Android для планов Plus, Pro, Business и Enterprise; модель также используется в голосе Codex и доступна разработчикам через API. Компания заявляет, что модель превзошла или сравнялась с другими проверенными моделями в четырёх из пяти видео-тестов и превзошла их в четырёх из пяти голосовых тестов.",
+      "why_it_matters": "Разработчики могут создавать голосовых агентов, которые воспринимают видео в реальном времени, а пользователи — получать визуальные подсказки в ходе задачи.",
+      "id": "e7d7e5a1a8d751f0",
+      "group": "agents",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "Новая доступная функция расширяет голосовых агентов до одновременного восприятия видео и речи в ChatGPT и API.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "59a3bc9939b05d6be576",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "source": "OpenAI News",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "published_at": "2026-12-18T08:00:00+00:00",
+          "text_kind": "page"
+        }
+      ]
+    },
+    {
+      "title": "Claude Code 2.1.353 сделал навыки MCP общедоступными",
+      "summary": "В Claude Code 2.1.353 навыки, предоставляемые MCP-серверами, перешли в общий доступ; для `claude -p --output-format json` добавлено поле с ответами предыдущих ходов, включая случаи, когда фоновая работа запускает новый ход. Релиз также добавил вызов MCP-инструментов, доступных только приложению, и команды для отказа от заблокированного сайта или команды с переходом к следующему запросу. В число исправлений вошли ошибки, из-за которых `/rewind` мог перезаписать файлы, агенты могли возобновить остановленную работу, а команды `find` с `-prune` и `-delete` могли удалять файлы в исключённой папке.",
+      "why_it_matters": "Общий доступ к навыкам MCP расширяет способы подключать возможности серверов к рабочим процессам Claude Code.",
+      "id": "c587aa6668ef9952",
+      "group": "agents",
+      "is_update": true,
+      "important": true,
+      "importance_reason": "Навыки MCP перешли из прежнего ограниченного режима в общий доступ, что делает новую интеграционную возможность доступной шире.",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-18",
+          "story_id": "2109333deccac54a",
+          "date": "2026-12-18",
+          "title": "Claude Code 2.1.352 расширил проверку веток и настройки MCP"
+        }
+      ],
+      "sources": [
+        {
+          "id": "4513b02825f43e427b90",
+          "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+          "published_at": "2026-12-18T19:09:26+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI Agents SDK 0.28.0 добавил типизированный клиент A2A и согласования для MCP",
+      "summary": "OpenAI Agents SDK 0.28.0 добавил необязательный типизированный A2A-клиент для Python-агентов и возможность отдельно требовать подтверждение для локальных вызовов MCP каждым агентом. В VoicePipeline можно задать ограничения синтеза речи, а потоковые запуски теперь различают сбои модели и защитных проверок. Среди исправлений — повторная проверка инструментов оболочки и патчей при возобновлении запуска и удаление учётных данных хоста из явного окружения инструментов Codex.",
+      "why_it_matters": "",
+      "id": "a51162b991a854b1",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "fb12ccf47eab03c6ed1a",
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+          "source": "OpenAI Agents SDK",
+          "title": "v0.28.0",
+          "published_at": "2026-12-18T17:02:54+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI расширила доступ к управлению компьютером Skydive на Windows",
+      "summary": "Режим голосового управления компьютером Skydive появился в настольном приложении ChatGPT для Windows. До 2 января подписчики Plus и Business Standard могут пользоваться им бесплатно один час в неделю; ранее запуск охватывал планы Pro и Business Premium. По описанию The Verge, режим позволяет голосом управлять действиями на компьютере.",
+      "why_it_matters": "Функция стала доступна пользователям Windows и временно охватила более доступные тарифы.",
+      "id": "20346d1fb592b0df",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-16-121615020803",
+          "story_id": "0312e759249fa944",
+          "date": "2026-12-16",
+          "title": "OpenAI запустила Skydive для управления компьютером через ChatGPT"
+        }
+      ],
+      "sources": [
+        {
+          "id": "a6e5a764e5dc6f4a235d",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+          "source": "The Verge",
+          "title": "ChatGPT’s Skydive voice control is now on Windows",
+          "published_at": "2026-12-18T23:04:08+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Несколько агентских проектов продолжают набирать внимание на GitHub",
+      "summary": "За сутки ARTEX прибавил 1045 звёзд, Sculta — 1020, deepseek-harness — 527, FreeHand — 378, а ECC — 346. Репозитории описывают инструменты для автономного тестирования на проникновение, 3D-моделирования, агентских харнессов и разработки с исследованием перед изменениями; сами счётчики показывают внимание сообщества, но не доказывают качество или внедрение.",
+      "why_it_matters": "Рост интереса к разным подходам показывает, какие инструменты агентской разработки привлекают разработчиков, хотя практическая эффективность по этим данным неизвестна.",
+      "id": "813b4432c0216080",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "6d10db296726e06080ff",
+          "url": "https://github.com/affaan-m/ECC",
+          "source": "GitHub · active agent projects",
+          "title": "affaan-m/ECC",
+          "published_at": "2026-12-19T00:49:35.449635+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "7e8f4e54fe3450eaa843",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "source": "GitHub · active agent projects",
+          "title": "deepseek-ai/deepseek-harness",
+          "published_at": "2026-12-19T00:49:35.449635+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "ad1e0897ca3ea8d1d66a",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "source": "GitHub · emerging agent projects",
+          "title": "BaaRai/ARTEX",
+          "published_at": "2026-12-19T00:49:35.449635+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "3bd964d4a2d5abeec536",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "source": "GitHub · emerging agent projects",
+          "title": "wrong-nebula/sculta",
+          "published_at": "2026-12-19T00:49:35.449635+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "327496261ee836519010",
+          "url": "https://github.com/microsoft/FreeHand",
+          "source": "GitHub · emerging agent projects",
+          "title": "microsoft/FreeHand",
+          "published_at": "2026-12-19T00:49:35.449635+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Еврокомиссия ввела дополнительную декларацию для россиян, подающих на шенгенскую визу",
+      "summary": "Еврокомиссия обновила перечень документов для краткосрочной шенгенской визы: заявители из России должны подтвердить, что с 24 февраля 2022 года не служили в российских вооружённых силах или связанных с властями формированиях и не участвовали во вторжении в Украину. При подозрениях консульство может запросить анкету о службе и дополнительные документы. Материал также сообщает, что 17 декабря ЕС утвердил 22-й пакет санкций, включающий запрет на краткосрочные туристические визы для россиян, участвовавших или участвующих во вторжении.",
+      "why_it_matters": "Новое требование добавляет проверку военной службы и участия в войне к документам для российских заявителей на краткосрочную визу.",
+      "id": "db9e68ed031242ae",
+      "group": "russia",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "145945f80babb05511bb",
+          "url": "https://meduza.io/news/2026/12/18/evrokomissiya-obyazala-rossiyan-pri-podache-na-shengenskuyu-vizu-soobschat-o-tom-chto-oni-ne-uchastvovali-v-voyne-s-ukrainoy",
+          "source": "Медуза",
+          "title": "Еврокомиссия обязала россиян при подаче на шенгенскую визу сообщать о том, что они не участвовали в войне с Украиной",
+          "published_at": "2026-12-18T18:14:33+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "США потребуют антимонопольной отчётности по сделкам найма с приобретением технологий",
+      "summary": "FTC и Министерство юстиции США выпустили заявление о сделках, при которых компания получает технологии и нанимает команду стартапа: ведомства считают, что такие договорённости должны проходить предусмотренную антимонопольным законодательством отчётность. По данным The Verge со ссылкой на Bloomberg, за её несоблюдение возможны юридические меры.",
+      "why_it_matters": "Разъяснение может затронуть сделки технологических компаний, которые оформляются как найм команды вместе с получением технологий.",
+      "id": "31482ad3d1dba647",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "459b9f1e320ff2ad340c",
+          "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+          "source": "The Verge",
+          "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+          "published_at": "2026-12-18T22:37:33+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2335,
+    "candidates": 100,
+    "selected": 7,
+    "sources_ok": 25,
+    "sources_total": 25
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1481,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 22,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 37,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 79,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 2,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "market-moves",
+      "name": "Yahoo Finance · закрытые сессии",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "yahoo-markets",
+      "name": "Yahoo Finance · рынки и AI-компании",
+      "ok": true,
+      "count": 17,
+      "error": null
+    }
+  ],
+  "usage": {}
+}
