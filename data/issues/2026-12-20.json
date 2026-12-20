@@ -1,0 +1,444 @@
+{
+  "version": 1,
+  "id": "2026-12-20",
+  "date": "2026-12-20",
+  "created_at": "2026-12-20T00:49:36.715828+00:00",
+  "title": "Утренний обзор",
+  "intro": "В агентской разработке выделяются свежие функции Claude Code и открытый инструмент Google для сокращения затрат coding-агентов; Anthropic также объявила о новых ограничениях исследований для следующей Opus. В других новостях — оценка США о возможной причастности ГРУ к взрывам на сербском заводе и продолжение праздничных перемирий в Украине.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    },
+    {
+      "id": "markets",
+      "name": "Рынки и AI-акции",
+      "description": "Только необычные движения широкого рынка, IT и AI-компаний; без ежедневной биржевой сводки."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Claude Code 2.1.353 открыл навыки MCP и исправил сбои фоновой работы",
+      "summary": "Навыки, предоставляемые MCP-серверами, перешли в общий доступ; в JSON-вывод добавлено поле earlier_results с ответами предыдущих ходов, а MCP-инструменты, скрытые от модели, теперь можно вызывать как app-only. Релиз также исправляет ошибки, из-за которых фоновые задачи могли возобновляться после остановки, /rewind — перезаписывать файлы, а команды find с -prune и -delete — удалять исключённые файлы.",
+      "why_it_matters": "Общий доступ к MCP-навыкам расширяет доступные интеграции, а исправления затрагивают сохранность файлов и контроль длительных агентских задач.",
+      "id": "46aef3b24b8c6fd0",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-19",
+          "story_id": "c587aa6668ef9952",
+          "date": "2026-12-19",
+          "title": "Claude Code 2.1.353 сделал навыки MCP общедоступными"
+        }
+      ],
+      "sources": [
+        {
+          "id": "f8c1318493be047392e4",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+          "published_at": "2026-12-19T00:12:39+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Google выпустила открытый инструмент для снижения расхода токенов coding-агентами",
+      "summary": "Google представила Code Graphs for Spanner — открытый инструмент, предназначенный для уменьшения расхода токенов при работе coding-агентов с кодовой базой. В предоставленном сообщении нет деталей о механике, результатах измерений или поддерживаемых агентах.",
+      "why_it_matters": "Инструменты, сокращающие стоимость контекста, могут сделать длительную работу агентов с большими репозиториями экономичнее.",
+      "id": "1b6b3b0c81f83a8b",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "22c8e8a844633990ffca",
+          "url": "https://news.ycombinator.com/item?id=50967147",
+          "source": "Hacker News · AI coding",
+          "title": "Google releases an open-source tool that reduces coding agent token usage",
+          "published_at": "2026-12-19T16:58:16Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic обещает ограничить исследования ИИ для следующей модели Opus",
+      "summary": "Ответственный за масштабирование Anthropic сообщил, что компания заблокирует предобучение следующей модели Opus на исследованиях и замедлит улучшение Claude в исследованиях и разработке больших языковых моделей. В выдержке не указаны сроки, технические детали ограничений или их независимая оценка.",
+      "why_it_matters": "Заявление описывает конкретное самоограничение исследований, способное повлиять на темп разработки следующей флагманской модели.",
+      "id": "0a642467ce171b61",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "be40439c76fcc0e0f6cb",
+          "url": "https://www.anthropic.com/news/safeguards",
+          "source": "Anthropic News",
+          "title": "Safeguards",
+          "published_at": null,
+          "text_kind": "page"
+        }
+      ]
+    },
+    {
+      "title": "Новая волна внимания к агентским инструментам видна в приросте репозиториев",
+      "summary": "За сутки GitHub-репозитории ARTEX, Sculta, ECC, deepseek-harness, Hermes Agent и FreeHand прибавили от 287 до 868 звёзд; у dsh-our-free-model и Magpie прирост составил 269 и 261. Это инструменты для тестирования безопасности, 3D-моделирования, разработки агентов и объединения AI-планов; счётчики отражают внимание сообщества, но не подтверждают качество или внедрение.",
+      "why_it_matters": "Прирост показывает интерес к разным подходам — от минимального харнесса до маршрутизации между моделями, хотя практическая ценность этих проектов из одних звёзд не следует.",
+      "id": "a5c8ab74f91531e3",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-19",
+          "story_id": "813b4432c0216080",
+          "date": "2026-12-19",
+          "title": "Несколько агентских проектов продолжают набирать внимание на GitHub"
+        }
+      ],
+      "sources": [
+        {
+          "id": "dc72953c000b1b3cf69d",
+          "url": "https://github.com/affaan-m/ECC",
+          "source": "GitHub · active agent projects",
+          "title": "affaan-m/ECC",
+          "published_at": "2026-12-20T00:49:36.715828+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "aee790ae14d9de336128",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "source": "GitHub · active agent projects",
+          "title": "deepseek-ai/deepseek-harness",
+          "published_at": "2026-12-20T00:49:36.715828+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "520dd2a5f99738f13d86",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "source": "GitHub · active agent projects",
+          "title": "NousResearch/hermes-agent",
+          "published_at": "2026-12-20T00:49:36.715828+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "8ab7e47ee975c5a1da96",
+          "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+          "source": "GitHub · emerging agent projects",
+          "title": "Ebony-Vinyl/dsh-our-free-model",
+          "published_at": "2026-12-20T00:49:36.715828+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "51869b9a628214751363",
+          "url": "https://github.com/yetone/magpie",
+          "source": "GitHub · emerging agent projects",
+          "title": "yetone/magpie",
+          "published_at": "2026-12-20T00:49:36.715828+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "9d503cbf7ae66d2094de",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "source": "GitHub · emerging agent projects",
+          "title": "BaaRai/ARTEX",
+          "published_at": "2026-12-20T00:49:36.715828+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "4397e5d2588a2011aa87",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "source": "GitHub · emerging agent projects",
+          "title": "wrong-nebula/sculta",
+          "published_at": "2026-12-20T00:49:36.715828+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "18b10cdb1ddebace1529",
+          "url": "https://github.com/microsoft/FreeHand",
+          "source": "GitHub · emerging agent projects",
+          "title": "microsoft/FreeHand",
+          "published_at": "2026-12-20T00:49:36.715828+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "США связывают взрывы на сербском заводе с российской военной разведкой",
+      "summary": "По данным New York Times со ссылкой на анонимных американских чиновников и представителя разведки союзной страны, разведывательное сообщество США считает ГРУ ответственным за взрывы на заводе «Прва искра» в Сербии. Официальных комментариев США, России и Сербии в публикации нет; сообщается о 16 погибших, более 1700 раненых и возможном дефиците тротила в Европе в 10 тысяч тонн ежегодно.",
+      "why_it_matters": "Разрушение крупного производителя взрывчатки может повлиять на европейские поставки, а версия о причастности ГРУ пока основана на анонимной оценке разведки.",
+      "id": "51b8c69882ca547f",
+      "group": "russia",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-13",
+          "story_id": "ca3879e69ce3eac5",
+          "date": "2026-12-13",
+          "title": "Взрывы на сербском заводе «Прва искра» унесли жизни 13 человек"
+        }
+      ],
+      "sources": [
+        {
+          "id": "dfb67e4be82f33748915",
+          "url": "https://meduza.io/news/2026/12/19/ssha-schitayut-chto-za-vzryvami-na-zavode-v-serbii-stoit-voennaya-razvedka-rossii",
+          "source": "Медуза",
+          "title": "США считают, что за взрывами на заводе в Сербии стоит военная разведка России",
+          "published_at": "2026-12-19T18:03:16+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Зеленский назвал праздничные перемирия шансом на более длительное прекращение огня",
+      "summary": "Владимир Зеленский заявил, что предстоящие праздничные перемирия дают «хороший шанс» добиться более долгого прекращения огня; иных подробностей о переговорах выдержка не приводит. Ранее российское Минобороны объявило о прекращении боевых действий на 24–26 декабря, 31 декабря — 2 января и 6–8 января, а Зеленский поддержал идею и настаивал на включении первых дат.",
+      "why_it_matters": "Это публичная оценка украинского президента о возможном продолжении ограниченных перемирий, но подтверждения договорённости о более длительном прекращении огня нет.",
+      "id": "3e413c0f800c7fda",
+      "group": "peace",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-14",
+          "story_id": "b2948eaad1b44816",
+          "date": "2026-12-14",
+          "title": "Москва объявила три праздничных перемирия в Украине"
+        }
+      ],
+      "sources": [
+        {
+          "id": "02d15f04163b7a4af969",
+          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire",
+          "source": "The Guardian · Ukraine",
+          "title": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire",
+          "published_at": "2026-12-19T02:06:57+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2324,
+    "candidates": 100,
+    "selected": 6,
+    "sources_ok": 25,
+    "sources_total": 25
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1481,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 22,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 38,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 67,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 1,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 2,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "market-moves",
+      "name": "Yahoo Finance · закрытые сессии",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "yahoo-markets",
+      "name": "Yahoo Finance · рынки и AI-компании",
+      "ok": true,
+      "count": 20,
+      "error": null
+    }
+  ],
+  "usage": {}
+}
