@@ -1,0 +1,460 @@
+{
+  "version": 1,
+  "id": "2026-12-21",
+  "date": "2026-12-21",
+  "created_at": "2026-12-21T00:49:44.513577+00:00",
+  "title": "Утренний обзор",
+  "intro": "В центре выпуска — последствия новой атаки на Крымский мост и заявленные ограничения движения поездов; отдельно — динамика внимания к агентским инструментам и изменения в форме британского заявления на гражданство.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    },
+    {
+      "id": "markets",
+      "name": "Рынки и AI-акции",
+      "description": "Только необычные движения широкого рынка, IT и AI-компаний; без ежедневной биржевой сводки."
+    }
+  ],
+  "stories": [
+    {
+      "title": "После атаки на Крымский мост поезда остановлены до завершения обследования",
+      "summary": "Генштаб ВСУ заявил, что железнодорожная часть моста стала непригодной для перевозок; Минтранс России сообщил, что специалисты осматривают и восстанавливают конструкции, а движение поездов закрыто до окончания обследования. Независимого подтверждения масштаба повреждений в материалах нет.",
+      "why_it_matters": "Ограничение движения затрагивает железнодорожное сообщение с Крымом.",
+      "id": "77bad6b9b2244b5f",
+      "group": "russia",
+      "is_update": true,
+      "important": true,
+      "importance_reason": "Сообщается о приостановке поездов на крупном транспортном маршруте; российское ведомство подтвердило закрытие движения на время обследования.",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-20",
+          "story_id": "51b8c69882ca547f",
+          "date": "2026-12-20",
+          "title": "США связывают взрывы на сербском заводе с российской военной разведкой"
+        }
+      ],
+      "sources": [
+        {
+          "id": "700de958e49ef3eaa3ce",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "published_at": "2026-12-20T22:19:15+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "abc85848704d82e0f23c",
+          "url": "https://www.bbc.com/russian/articles/cm3rrd9d3n8qo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News Русская служба",
+          "title": "«Непригоден для перевозок». Что известно о последних атаках на Крымский мост?",
+          "published_at": "2026-12-20T21:25:00+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "6ce64278ddd02f005d48",
+          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+          "source": "The Guardian · Ukraine",
+          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+          "published_at": "2026-12-20T15:28:15+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "97f72665d79baaf2d31c",
+          "url": "https://meduza.io/news/2026/12/20/genshtab-vsu-zayavil-chto-zheleznodorozhnaya-chast-krymskogo-mosta-neprigodna-dlya-ispolzovaniya-posle-novogo-udara",
+          "source": "Медуза",
+          "title": "Генштаб ВСУ: железнодорожная часть Крымского моста непригодна для использования после нового удара. Минтранс РФ: специалисты продолжают осмотр и восстановление конструкций",
+          "published_at": "2026-12-20T14:22:42+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Агентские репозитории сохранили заметный прирост звёзд за сутки",
+      "summary": "Среди отслеживаемых проектов больше всего звёзд прибавили Sculta (+912) и ARTEX (+849); ECC получил 627, deepseek-harness — 353, Hermes Agent — 291, Magpie — 234, а FreeHand — 181. Это счётчики внимания к инструментам для 3D-моделирования, разработки агентов, тестирования безопасности и объединения подписок, а не свидетельство качества или внедрения.",
+      "why_it_matters": "Прирост показывает, какие направления агентской разработки привлекают интерес сообщества.",
+      "id": "516de5637e39e252",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-20",
+          "story_id": "a5c8ab74f91531e3",
+          "date": "2026-12-20",
+          "title": "Новая волна внимания к агентским инструментам видна в приросте репозиториев"
+        }
+      ],
+      "sources": [
+        {
+          "id": "b45c9b2ec20a5cdb6f56",
+          "url": "https://github.com/affaan-m/ECC",
+          "source": "GitHub · active agent projects",
+          "title": "affaan-m/ECC",
+          "published_at": "2026-12-21T00:49:44.513577+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "b1636d77d94aa3fd5aaf",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "source": "GitHub · active agent projects",
+          "title": "deepseek-ai/deepseek-harness",
+          "published_at": "2026-12-21T00:49:44.513577+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "3bfe25e9a8b52e0342e2",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "source": "GitHub · active agent projects",
+          "title": "NousResearch/hermes-agent",
+          "published_at": "2026-12-21T00:49:44.513577+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "4ce5a0466cde467ebd1b",
+          "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+          "source": "GitHub · emerging agent projects",
+          "title": "Ebony-Vinyl/dsh-our-free-model",
+          "published_at": "2026-12-21T00:49:44.513577+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "9a7b92405dc84b3b6157",
+          "url": "https://github.com/yetone/magpie",
+          "source": "GitHub · emerging agent projects",
+          "title": "yetone/magpie",
+          "published_at": "2026-12-21T00:49:44.513577+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "8780e85c225b12b48026",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "source": "GitHub · emerging agent projects",
+          "title": "BaaRai/ARTEX",
+          "published_at": "2026-12-21T00:49:44.513577+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "a0c4b1cfe52c38b106d8",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "source": "GitHub · emerging agent projects",
+          "title": "wrong-nebula/sculta",
+          "published_at": "2026-12-21T00:49:44.513577+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "632602527db40f54810e",
+          "url": "https://github.com/microsoft/FreeHand",
+          "source": "GitHub · emerging agent projects",
+          "title": "microsoft/FreeHand",
+          "published_at": "2026-12-21T00:49:44.513577+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Британские формы заявлений на гражданство обновили в разделе good character",
+      "summary": "UK Visas and Immigration обновила раздел о требовании good character в формах MN1, B(OTA), RS1 и T. Для подающих заявление на регистрацию ребёнка по MN1 GOV.UK также указывает, что с 20 июля 2026 года заявители из Великобритании могут использовать приоритетную услугу; в выдержке не сообщается об изменении самих правил получения гражданства.",
+      "why_it_matters": "Обновлённые формы могут влиять на сведения, которые заявители должны указать при подаче.",
+      "id": "6622b763e1b2b67c",
+      "group": "uk",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "9a38490e4de07bfd4886",
+          "url": "https://www.gov.uk/government/publications/register-child-under-18-as-british-citizen-form-mn1",
+          "source": "UK Visas and Immigration",
+          "title": "Form: Register child under 18 as British citizen (form MN1)",
+          "published_at": "2026-12-21T00:01:01+00:00",
+          "text_kind": "page"
+        },
+        {
+          "id": "9ecce7d652bf7b12989e",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "published_at": "2026-12-20T17:57:08+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "73f8e1a2464984b3fda1",
+          "url": "https://www.gov.uk/government/publications/register-as-a-british-citizen-form-bota",
+          "source": "UK Visas and Immigration",
+          "title": "Form: Register as a British citizen (form B(OTA))",
+          "published_at": "2026-12-21T00:01:01+00:00",
+          "text_kind": "page"
+        },
+        {
+          "id": "fc743960cb339979b8e8",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+          "published_at": "2026-12-20T17:12:28+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "340fab213e5be5bdf9b6",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+          "published_at": "2026-12-20T16:23:27+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "5226db55f2af01ee6ba0",
+          "url": "https://www.gov.uk/government/publications/register-as-a-british-citizen-form-rs1",
+          "source": "UK Visas and Immigration",
+          "title": "Form: Register as a British citizen (form RS1)",
+          "published_at": "2026-12-21T00:01:01+00:00",
+          "text_kind": "page"
+        },
+        {
+          "id": "8bdc8f1c389241597907",
+          "url": "https://www.gov.uk/government/publications/register-as-a-british-citizen-form-t",
+          "source": "UK Visas and Immigration",
+          "title": "Form: Register as a British citizen (form T)",
+          "published_at": "2026-12-21T00:01:01+00:00",
+          "text_kind": "page"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic и OpenAI заявили о математическом решении, предложенном OpenAI",
+      "summary": "OpenAI заявила, что нашла решение гипотезы Бёрча — Свиннертона-Дайера, одной из задач тысячелетия; публикация описывает заявление компании, но не приводит независимой проверки доказательства. Подтверждение результата потребовало бы оценки специалистами.",
+      "why_it_matters": "Если доказательство выдержит независимую проверку, это станет крупным результатом в математике.",
+      "id": "f294d4dff1b48b7e",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "8eb530568dbecf8eab5c",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "source": "The Verge",
+          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "published_at": "2026-12-20T11:59:15+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2307,
+    "candidates": 86,
+    "selected": 4,
+    "sources_ok": 25,
+    "sources_total": 25
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1481,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 22,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 37,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 52,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 1,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 1,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "market-moves",
+      "name": "Yahoo Finance · закрытые сессии",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "yahoo-markets",
+      "name": "Yahoo Finance · рынки и AI-компании",
+      "ok": true,
+      "count": 20,
+      "error": null
+    }
+  ],
+  "usage": {}
+}
