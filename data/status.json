@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-21T00:49:44.513577+00:00",
+  "last_success": "2026-12-22T00:49:36.885258+00:00",
   "source_health": [
     {
       "id": "codex",
@@ -47,7 +47,7 @@
       "id": "openai",
       "name": "OpenAI News",
       "ok": true,
-      "count": 1481,
+      "count": 1486,
       "error": null
     },
     {
@@ -89,7 +89,7 @@
       "id": "bbc-world",
       "name": "BBC News · World",
       "ok": true,
-      "count": 22,
+      "count": 37,
       "error": null
     },
     {
@@ -103,7 +103,7 @@
       "id": "bbc-ru",
       "name": "BBC News Русская служба",
       "ok": true,
-      "count": 37,
+      "count": 34,
       "error": null
     },
     {
@@ -124,14 +124,14 @@
       "id": "hn-top",
       "name": "Hacker News · top stories",
       "ok": true,
-      "count": 52,
+      "count": 68,
       "error": null
     },
     {
       "id": "hn-agents",
       "name": "Hacker News · agents",
       "ok": true,
-      "count": 3,
+      "count": 5,
       "error": null
     },
     {
@@ -173,7 +173,7 @@
       "id": "yahoo-markets",
       "name": "Yahoo Finance · рынки и AI-компании",
       "ok": true,
-      "count": 20,
+      "count": 17,
       "error": null
     }
   ]
