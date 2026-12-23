@@ -1,0 +1,392 @@
+{
+  "version": 1,
+  "id": "2026-12-23",
+  "date": "2026-12-23",
+  "created_at": "2026-12-23T00:49:35.679338+00:00",
+  "title": "Утренний обзор",
+  "intro": "Главное в AI — запуск OpenAI Voyager с доступом к GPT-Ada для избранных организаций и первые результаты модели в проектировании чипов и научных задачах. В технологиях выделяются двойной захват ступеней Starship и аварийная ситуация на МКС; на рынках полупроводники и AMD резко снизились 22 декабря.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    },
+    {
+      "id": "markets",
+      "name": "Рынки и AI-акции",
+      "description": "Только необычные движения широкого рынка, IT и AI-компаний; без ежедневной биржевой сводки."
+    }
+  ],
+  "stories": [
+    {
+      "title": "OpenAI открыла программу Voyager с моделью GPT-Ada для избранных организаций",
+      "summary": "OpenAI запустила Voyager, предоставляя компаниям и исследовательским организациям доступ к GPT-Ada и совместной разработке возможностей для их задач; модель пока доступна через программу, а не как общий релиз. В испытании OpenAI 90% разработанных GPT-Ada вариантов 64-битного RISC-V ядра выполнили заданные условия и превзошли эталон на отложенных нагрузках. Компания также приводит ранние примеры оптимизации чипов и разработки ПО от партнёров, но это заявленные результаты и кейсы, а не независимая оценка.",
+      "why_it_matters": "Программа даёт избранным организациям доступ к новой модели для сложных инженерных задач, включая проектирование процессорных ядер.",
+      "id": "93e749de0efe3573",
+      "group": "agents",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "Новая модель GPT-Ada доступна организациям через Voyager, а опубликованный тест показывает работоспособные варианты более сложного процессорного ядра.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "9935b53850acd7226995",
+          "url": "https://openai.com/index/voyager",
+          "source": "OpenAI News",
+          "title": "Introducing OpenAI Voyager",
+          "published_at": "2026-12-21T14:00:00+00:00",
+          "text_kind": "page"
+        }
+      ]
+    },
+    {
+      "title": "GPT-Ada помогла физикам продвинуться в двух задачах теоретической физики",
+      "summary": "В двух препринтах физики описывают, как работали с GPT-Ada над моделью ускоренного расширения Вселенной в M-теории и способом моделировать Стандартную модель на пространственной решётке с непрерывным временем. OpenAI сообщает, что модель дала доказательство принципиальной возможности исключить нежелательные партнёрские частицы на низких энергиях; авторы затем продолжили работу над практической реализацией. Результаты опубликованы как препринты и требуют научной оценки.",
+      "why_it_matters": "Описаны конкретные исследовательские применения модели в задачах, над которыми физики работают десятилетиями.",
+      "id": "cb15ad4a0ab496c5",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "446ffdd3202a17c57ae8",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "source": "OpenAI News",
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "published_at": "2026-12-21T06:00:00+00:00",
+          "text_kind": "page"
+        }
+      ]
+    },
+    {
+      "title": "Репозиторий ECC прибавил 564 звезды за сутки",
+      "summary": "GitHub-репозиторий ECC, описывающий набор функций для оптимизации агентских харнессов — навыки, память, безопасность и исследовательскую разработку, — прибавил 564 звезды по сравнению с предыдущим снимком. Это заметный сигнал внимания сообщества, но не доказательство качества или внедрения.",
+      "why_it_matters": "Прирост показывает интерес к инструментам, которые добавляют coding-агентам память, навыки и средства безопасности.",
+      "id": "5e6e5ac63b6e8b8e",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "1a176c578f46fa3a56f8",
+          "url": "https://github.com/affaan-m/ECC",
+          "source": "GitHub · active agent projects",
+          "title": "affaan-m/ECC",
+          "published_at": "2026-12-23T00:49:35.679338+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "SpaceX впервые вернула на стартовую площадку обе ступени Starship",
+      "summary": "Во время полёта Flight 16 верхняя ступень Starship вернулась после 22,5 часа и была поймана манипуляторами стартовой башни; ранее компания поймала ускоритель. BBC называет это первым случаем возвращения обеих ступеней орбитальной ракеты. Полёт также вывел на орбиту 24 спутника Starlink.",
+      "why_it_matters": "Повторное возвращение обеих ступеней демонстрирует работающий ключевой элемент многоразовой орбитальной ракеты.",
+      "id": "6a79e1e796328adc",
+      "group": "technology",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "Обе ступени орбитальной ракеты были возвращены на стартовую площадку, что стало новым этапом испытаний системы Starship.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "aac9ac2416e8adc2832f",
+          "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+          "source": "Ars Technica",
+          "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+          "published_at": "2026-12-22T22:30:19+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "6e5caecfa90db143814e",
+          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "SpaceX makes historic double catch of Starship rocket",
+          "published_at": "2026-12-22T20:13:34+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "715644e54f078b6e3cec",
+          "url": "https://www.bbc.com/russian/articles/cjy55yqdlvrro?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News Русская служба",
+          "title": "Двойной захват. SpaceX впервые «поймала» на Земле обе части ракеты Starship",
+          "published_at": "2026-12-22T20:58:28+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "abd72995362d67251c27",
+          "url": "https://news.ycombinator.com/item?id=51012156",
+          "source": "Hacker News · top stories",
+          "title": "Starship Caught",
+          "published_at": "2026-12-22T19:46:26Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "На МКС готовят срочные выходы в открытый космос из-за отказа контура охлаждения",
+      "summary": "На станции отказал один из двух основных внешних контуров охлаждения; NASA планирует два, возможно три срочных выхода для его восстановления. Экипаж в безопасности, а станция продолжает работать на втором контуре, но его отказ может привести к перегреву оборудования распределения электроэнергии.",
+      "why_it_matters": "Потеря оставшегося контура охлаждения могла бы вызвать каскадные сбои энергосистем станции.",
+      "id": "48fee46707e11e22",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "ddbbdc7122db77e09dcb",
+          "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+          "source": "Ars Technica",
+          "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+          "published_at": "2026-12-22T23:14:44+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Акции полупроводников и AMD резко упали на закрытии 22 декабря",
+      "summary": "В завершённую регулярную сессию 22 декабря фонд полупроводников SOXX снизился на 4,68%, а AMD — на 5,80% к предыдущему закрытию. Приведённые данные фиксируют движение цен и не устанавливают его причину.",
+      "why_it_matters": "Падение превысило заданные пороги необычного движения для сектора и отдельной акции.",
+      "id": "8f3ca9a154ede6f1",
+      "group": "markets",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "7f336f2c53b1c9db4dd2",
+          "url": "https://finance.yahoo.com/quote/SOXX/history/",
+          "source": "Yahoo Finance · закрытые сессии",
+          "title": "Полупроводники (SOXX) (SOXX): -4.68% за сессию 2026-12-22",
+          "published_at": "2026-12-22T21:00:00+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "59a17e78a80c94e87096",
+          "url": "https://finance.yahoo.com/quote/AMD/history/",
+          "source": "Yahoo Finance · закрытые сессии",
+          "title": "AMD (AMD): -5.80% за сессию 2026-12-22",
+          "published_at": "2026-12-22T21:00:00+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2365,
+    "candidates": 100,
+    "selected": 6,
+    "sources_ok": 25,
+    "sources_total": 25
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1490,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 33,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 88,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 7,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "market-moves",
+      "name": "Yahoo Finance · закрытые сессии",
+      "ok": true,
+      "count": 2,
+      "error": null
+    },
+    {
+      "id": "yahoo-markets",
+      "name": "Yahoo Finance · рынки и AI-компании",
+      "ok": true,
+      "count": 19,
+      "error": null
+    }
+  ],
+  "usage": {}
+}
