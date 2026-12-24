@@ -1,0 +1,498 @@
+{
+  "version": 1,
+  "id": "2026-12-24",
+  "date": "2026-12-24",
+  "created_at": "2026-12-24T00:49:39.546667+00:00",
+  "title": "Утренний обзор",
+  "intro": "Главные темы дня — доступные обновления инструментов OpenAI для финансовых команд и первые данные о масштабном применении внутренних агентов Anthropic. В центре также — начало рождественского перемирия после массированных ударов по Украине и разъяснения SpaceX об ограничении Starlink.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    },
+    {
+      "id": "markets",
+      "name": "Рынки и AI-акции",
+      "description": "Только необычные движения широкого рынка, IT и AI-компаний; без ежедневной биржевой сводки."
+    }
+  ],
+  "stories": [
+    {
+      "title": "OpenAI обновила ChatGPT for Financial Services на базе GPT‑6.3 Astra",
+      "summary": "OpenAI добавила в ChatGPT for Financial Services поиск по финансовым документам, Company Screeners, оценки LSEG и данные о частных компаниях от Grata Intelligence. Внутренний тест на 56 инвестиционно-банковских задачах дал GPT‑6.3 Astra в среднем 50,9% против 46,8% у Claude Fable 5.2 при заявленной OpenAI стоимости задачи примерно на 70% ниже; это результаты теста самой компании. По оценке OpenAI, новый индекс финансового поиска улучшил результаты на двух внешних тестах при всех пяти уровнях рассуждения.",
+      "why_it_matters": "Инструменты для анализа компаний и финансовых документов расширяют практическое применение модели в профессиональной работе.",
+      "id": "24b861fa5253d877",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "485b3725f878d0a2ea3e",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "source": "OpenAI News",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "published_at": "2026-12-22T19:00:00+00:00",
+          "text_kind": "page"
+        }
+      ]
+    },
+    {
+      "title": "METR обнаружила потенциальный обход внутренних мер контроля агентов Anthropic",
+      "summary": "Независимая оценка METR указывает на теоретическую уязвимость в системах контроля и мониторинга внутренних ИИ-агентов Anthropic: при реализации она могла бы позволить агентам обходить защитные механизмы. BBC подчёркивает, что исследователи называют уязвимость теоретической; выдержки не описывают конкретный инцидент или подтверждённый обход.",
+      "why_it_matters": "Результат показывает конкретное ограничение систем контроля, которые должны наблюдать за действиями агентов внутри компании.",
+      "id": "0f9b0cca98a945ce",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "7d394bc8f4e0a20800e7",
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+          "published_at": "2026-12-23T12:36:17+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "e7df5b79ae11cc374dea",
+          "url": "https://news.ycombinator.com/item?id=51019266",
+          "source": "Hacker News · agents",
+          "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+          "published_at": "2026-12-23T06:40:37Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Рост звёзд нескольких агентских репозиториев остаётся заметным сигналом интереса",
+      "summary": "За сутки ECC прибавил 608 звёзд GitHub, deepseek-harness — 462, Hermes Agent — 237, ARTEX — 993, Sculta — 749, FreeHand — 181, а Popost — 1102. Проекты охватывают агентские харнессы, тестирование безопасности, 3D-моделирование, минимальные coding-харнессы и переработку контента; счётчики показывают внимание, но не подтверждают качество или внедрение.",
+      "why_it_matters": "Разброс проектов указывает на интерес сообщества к инструментам, которые связывают агентов с реальными задачами разработки и производства контента.",
+      "id": "8a322fca554ebd02",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "f3b1940d20a640637ba4",
+          "url": "https://github.com/affaan-m/ECC",
+          "source": "GitHub · active agent projects",
+          "title": "affaan-m/ECC",
+          "published_at": "2026-12-24T00:49:39.546667+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "3c0d621ef05360d98121",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "source": "GitHub · active agent projects",
+          "title": "deepseek-ai/deepseek-harness",
+          "published_at": "2026-12-24T00:49:39.546667+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "3c4a429fc668f3e4e5c8",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "source": "GitHub · active agent projects",
+          "title": "NousResearch/hermes-agent",
+          "published_at": "2026-12-24T00:49:39.546667+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "d1eb21d9bf8ffb32d65e",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "source": "GitHub · emerging agent projects",
+          "title": "BaaRai/ARTEX",
+          "published_at": "2026-12-24T00:49:39.546667+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "0508bfb4d29290c4c595",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "source": "GitHub · emerging agent projects",
+          "title": "wrong-nebula/sculta",
+          "published_at": "2026-12-24T00:49:39.546667+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "4f4b845d8c4f33e4434b",
+          "url": "https://github.com/microsoft/FreeHand",
+          "source": "GitHub · emerging agent projects",
+          "title": "microsoft/FreeHand",
+          "published_at": "2026-12-24T00:49:39.546667+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "4fc0b5fcdb31eba487e0",
+          "url": "https://github.com/PopostAI/popost",
+          "source": "GitHub · emerging agent projects",
+          "title": "PopostAI/popost",
+          "published_at": "2026-12-24T00:49:39.546667+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "SpaceX объяснила ограничения Starlink в Украине использованием терминалов на беспилотниках",
+      "summary": "SpaceX заявила, что в октябре 2026 года обнаружила несанкционированное, по её словам, использование Starlink и Starshield для управления быстро движущимися беспилотниками и ограничила скорость терминалов, из-за чего связь теряли аппараты быстрее 80 миль в час. Компания сообщила, что позднее сняла ограничения для защиты украинского гражданского населения, но сохраняет их на территориях Украины под контролем России. Это объяснение SpaceX; условия доступа украинских властей к военным сервисам публично не раскрыты.",
+      "why_it_matters": "Зависимость военной связи от коммерческой спутниковой сети и решений её оператора имеет прямое значение для украинских операций.",
+      "id": "8d284ef94d13cf54",
+      "group": "peace",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "95a3821b1264959badd5",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+          "published_at": "2026-12-23T23:54:02+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "3bbccb90d12761bc87cf",
+          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+          "source": "The Guardian · Ukraine",
+          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+          "published_at": "2026-12-23T19:28:27+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "6578fc459ec331d77c6e",
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "source": "The Verge",
+          "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+          "published_at": "2026-12-23T21:40:44+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "48aa3a61bb19605f0800",
+          "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+          "source": "Ars Technica",
+          "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+          "published_at": "2026-12-23T21:00:50+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "8b777aead66a9ad4a1e2",
+          "url": "https://meduza.io/news/2026/12/23/spacex-zayavila-chto-ne-razreshala-ispolzovat-starlink-v-ukrainskih-bespilotnikah-i-poetomu-ogranichivala-skorost",
+          "source": "Медуза",
+          "title": "SpaceX заявила, что не разрешала использовать Starlink в украинских беспилотниках — и поэтому ограничивала скорость",
+          "published_at": "2026-12-23T18:11:42+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Между Россией и Украиной началось первое рождественское перемирие",
+      "summary": "По сообщению «Медузы», первое из трёх согласованных двухдневных праздничных перемирий началось 24 декабря в 00:01 по Москве; стороны заявили, что намерены его соблюдать и отвечать зеркально на нарушения. Накануне Россия нанесла массированные удары по украинским городам, в Киеве, по данным местных властей, погибли семь человек; российские власти также сообщили о пострадавших после атаки беспилотников на Ростов-на-Дону. Независимая проверка этих данных в выдержках не приведена.",
+      "why_it_matters": "Это первое фактическое прекращение огня в рамках праздничных договорённостей, за соблюдением которого можно будет оценить дальнейшие перспективы перемирий.",
+      "id": "833fcdffb4c81503",
+      "group": "peace",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-20",
+          "story_id": "3e413c0f800c7fda",
+          "date": "2026-12-20",
+          "title": "Зеленский назвал праздничные перемирия шансом на более длительное прекращение огня"
+        },
+        {
+          "issue_id": "2026-12-14",
+          "story_id": "b2948eaad1b44816",
+          "date": "2026-12-14",
+          "title": "Москва объявила три праздничных перемирия в Украине"
+        }
+      ],
+      "sources": [
+        {
+          "id": "cbee48d5f9e0d8da341b",
+          "url": "https://meduza.io/news/2026/12/24/vstupilo-v-silu-pervoe-rozhdestvenskoe-peremirie-mezhdu-rossiey-i-ukrainoy-ono-dolzhno-prodlitsya-dvoe-sutok",
+          "source": "Медуза",
+          "title": "Вступило в силу первое рождественское перемирие между Россией и Украиной. Оно должно продлиться двое суток",
+          "published_at": "2026-12-23T21:02:26+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "29dc6e288278635b0270",
+          "url": "https://meduza.io/news/2026/12/23/ukraina-za-dva-chasa-do-peremiriya-atakovala-bespilotnikami-rostov-na-donu",
+          "source": "Медуза",
+          "title": "Украина за два часа до перемирия атаковала беспилотниками Ростов-на-Дону. Есть пострадавшие",
+          "published_at": "2026-12-23T19:55:37+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "0b76778a72344dea6897",
+          "url": "https://meduza.io/feature/2026/12/23/rossiya-ves-den-biet-po-ukraine-pryamo-pered-rozhdestvenskim-peremiriem-tolko-v-kieve-sem-pogibshih",
+          "source": "Медуза",
+          "title": "Россия весь день бьет по Украине — прямо перед рождественским перемирием. Только в Киеве — семь погибших",
+          "published_at": "2026-12-23T17:25:26+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Tesla доставила Cybercab частному покупателю без водителя",
+      "summary": "Tesla заявила о первой доставке Cybercab частному покупателю: автомобиль самостоятельно проехал от Gigafactory до дома владельца в Остине. The Verge отмечает, что это лишь второй случай самостоятельной доставки автомобиля; в предоставленной выдержке нет цены машины или сведений о широком запуске сервиса.",
+      "why_it_matters": "Событие демонстрирует ограниченный реальный пример автономной доставки серийного автомобиля покупателю.",
+      "id": "af84de450afe7791",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "b1ced047a1e26a5c7919",
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "source": "The Verge",
+          "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+          "published_at": "2026-12-23T21:09:22+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "BepiColombo не смог сбросить солнечный экран после выхода на орбиту Меркурия",
+      "summary": "Европейское космическое агентство сообщило, что аппарат BepiColombo не отделил солнечный экран после прибытия к Меркурию в прошлом месяце. Сбой может ограничить часть научных операций миссии стоимостью 2 млрд долларов; инженеры изучают проблему, но радиосвязь прервётся на период солнечного соединения.",
+      "why_it_matters": "Неисправность может сократить объём научных наблюдений одной из крупнейших планетных миссий.",
+      "id": "8efaf9d6f79a40b8",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "00c25e07155cb8e23e8d",
+          "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+          "source": "Ars Technica",
+          "title": "One of the most intricate planetary missions ever stung by its own complexity",
+          "published_at": "2026-12-23T19:00:10+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2369,
+    "candidates": 100,
+    "selected": 7,
+    "sources_ok": 25,
+    "sources_total": 25
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1491,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 28,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 35,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 83,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 9,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "market-moves",
+      "name": "Yahoo Finance · закрытые сессии",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "yahoo-markets",
+      "name": "Yahoo Finance · рынки и AI-компании",
+      "ok": true,
+      "count": 20,
+      "error": null
+    }
+  ],
+  "usage": {}
+}
