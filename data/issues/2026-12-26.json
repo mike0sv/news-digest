@@ -1,0 +1,396 @@
+{
+  "version": 1,
+  "id": "2026-12-26",
+  "date": "2026-12-26",
+  "created_at": "2026-12-26T00:49:48.340057+00:00",
+  "title": "Утренний обзор",
+  "intro": "На 26 декабря заметнее всего — рост интереса к агентским инструментам и завершение рождественского перемирия без сообщений о крупных ударах. Среди остального — обновление британских материалов для рассмотрения дел о предоставлении убежища и инцидент с российской ракетой в воздушном пространстве Финляндии.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    },
+    {
+      "id": "markets",
+      "name": "Рынки и AI-акции",
+      "description": "Только необычные движения широкого рынка, IT и AI-компаний; без ежедневной биржевой сводки."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Интерес к агентским репозиториям снова вырос",
+      "summary": "За сутки ECC прибавил 804 звезды GitHub, deepseek-harness — 517, Hermes Agent — 245, ARTEX — 1154, Sculta — 900, FreeHand — 106, а Popost — 580. Эти проекты предлагают инструменты для агентской разработки, тестирования безопасности, 3D-моделирования и переработки контента; рост звёзд показывает внимание сообщества, но не подтверждает качество или внедрение.",
+      "why_it_matters": "Разброс проектов показывает, какие направления агентской разработки привлекают внимание разработчиков.",
+      "id": "5c5da866200ce26a",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-25",
+          "story_id": "50f2b8703a38a9a9",
+          "date": "2026-12-25",
+          "title": "Агентские репозитории продолжают набирать звёзды GitHub"
+        }
+      ],
+      "sources": [
+        {
+          "id": "8f492fcdca3c12044a5f",
+          "url": "https://github.com/affaan-m/ECC",
+          "source": "GitHub · active agent projects",
+          "title": "affaan-m/ECC",
+          "published_at": "2026-12-26T00:49:48.340057+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "c884b1c1ee93eaac0dac",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "source": "GitHub · active agent projects",
+          "title": "deepseek-ai/deepseek-harness",
+          "published_at": "2026-12-26T00:49:48.340057+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "102eb2bfa1b7ab49084a",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "source": "GitHub · active agent projects",
+          "title": "NousResearch/hermes-agent",
+          "published_at": "2026-12-26T00:49:48.340057+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "2fa60105129c98af04cc",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "source": "GitHub · emerging agent projects",
+          "title": "BaaRai/ARTEX",
+          "published_at": "2026-12-26T00:49:48.340057+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "7bc1a012d2a2c8851ed7",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "source": "GitHub · emerging agent projects",
+          "title": "wrong-nebula/sculta",
+          "published_at": "2026-12-26T00:49:48.340057+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "8f56e93775cd205ae9ea",
+          "url": "https://github.com/microsoft/FreeHand",
+          "source": "GitHub · emerging agent projects",
+          "title": "microsoft/FreeHand",
+          "published_at": "2026-12-26T00:49:48.340057+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "027739fd28bc904f35c2",
+          "url": "https://github.com/PopostAI/popost",
+          "source": "GitHub · emerging agent projects",
+          "title": "PopostAI/popost",
+          "published_at": "2026-12-26T00:49:48.340057+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Рождественское перемирие завершилось без крупных ударов, но стороны обвиняли друг друга в нарушениях",
+      "summary": "По сообщениям BBC и The Guardian, стороны регулярно обвиняли друг друга в нарушениях перемирия, однако крупных ударов вглубь территорий не наносили. В предыдущих заявлениях Путин и Зеленский говорили, что перемирие в целом соблюдается, при этом Зеленский сообщал о погибших и раненых.",
+      "why_it_matters": "Это временное затишье завершилось без заметного расширения прекращения огня.",
+      "id": "a47f7420a14f01f1",
+      "group": "peace",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-25",
+          "story_id": "79afacef1d988bcd",
+          "date": "2026-12-25",
+          "title": "Путин и Зеленский заявили, что рождественское перемирие в целом соблюдается"
+        }
+      ],
+      "sources": [
+        {
+          "id": "5baa5df37b585077d88e",
+          "url": "https://www.bbc.com/russian/articles/cwy88y383n8lo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News Русская служба",
+          "title": "Рождественское перемирие между Россией и Украиной завершилось. Как прошел второй день?",
+          "published_at": "2026-12-25T21:02:13+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "c8248402922eebc8b6bc",
+          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+          "source": "The Guardian · Ukraine",
+          "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+          "published_at": "2026-12-25T21:54:32+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Финляндия сообщила, что сбила российскую крылатую ракету после нарушения границы",
+      "summary": "Финские власти заявили, что 23 декабря истребитель F/A-18 сбил российскую ракету Х-101, пролетевшую около 285 километров над территорией Финляндии. По разбору «Медузы», доступные сведения указывают на вероятный сбой навигации, а не на намеренный удар по финской цели; это оценка издания, а не установленное объяснение инцидента.",
+      "why_it_matters": "Инцидент затронул воздушное пространство страны НАТО и вызвал реакцию её властей.",
+      "id": "a3709556a37f6bb0",
+      "group": "world",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "Нарушение воздушного пространства Финляндии российской ракетой и её перехват — существенный инцидент между Россией и государством НАТО.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "64d2cc0db1130e53bfbe",
+          "url": "https://meduza.io/cards/finlyandiya-sbila-rossiyskuyu-krylatuyu-raketu-neuzheli-vs-rf-reshili-udarit-po-territorii-strany-nato",
+          "source": "Медуза",
+          "title": "Финляндия сбила российскую крылатую ракету. Неужели ВС РФ решили ударить по территории страны НАТО? Отдел «Разбор» рассказывает, что известно об инциденте",
+          "published_at": "2026-12-25T19:23:45+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "44eba88f0f3f02fec01f",
+          "url": "https://www.bbc.com/russian/articles/cqn77rr4l8m1o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News Русская служба",
+          "title": "Финляндия заявила, что сбила российскую крылатую ракету, запущенную с самолета",
+          "published_at": "2026-12-25T16:36:57+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "UKVI обновила материалы о России, используемые при рассмотрении заявлений об убежище",
+      "summary": "UK Visas and Immigration обновила сведения о критиках и противниках российского правительства в страновой справке, применяемой при рассмотрении дел о предоставлении убежища и прав человека. Запись также перечисляет более ранние обновления справки о военной службе, но не сообщает о новых визовых правилах или изменениях статуса.",
+      "why_it_matters": "Обновлённая страновая информация служит материалом для решений по делам о предоставлении убежища.",
+      "id": "a26f1eeef58f0d29",
+      "group": "uk",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "a67299aa4b4b39230e21",
+          "url": "https://www.gov.uk/government/publications/russia-country-policy-and-information-notes",
+          "source": "UK Visas and Immigration",
+          "title": "Guidance: Russia: country policy and information notes",
+          "published_at": "2026-12-24T15:20:16+00:00",
+          "text_kind": "page"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2332,
+    "candidates": 89,
+    "selected": 4,
+    "sources_ok": 25,
+    "sources_total": 25
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1492,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 23,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 39,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 63,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 2,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "market-moves",
+      "name": "Yahoo Finance · закрытые сессии",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "yahoo-markets",
+      "name": "Yahoo Finance · рынки и AI-компании",
+      "ok": true,
+      "count": 19,
+      "error": null
+    }
+  ],
+  "usage": {}
+}
