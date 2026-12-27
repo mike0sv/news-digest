@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "id": "2026-12-27",
+  "date": "2026-12-27",
+  "created_at": "2026-12-27T00:49:34.624792+00:00",
+  "title": "Утренний обзор",
+  "intro": "Главная тема дня — удары по Украине после рождественского перемирия. В агентской разработке заметен новый прирост внимания к нескольким инструментам; новых подробных релизов в ленте нет.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    },
+    {
+      "id": "markets",
+      "name": "Рынки и AI-акции",
+      "description": "Только необычные движения широкого рынка, IT и AI-компаний; без ежедневной биржевой сводки."
+    }
+  ],
+  "stories": [
+    {
+      "title": "После рождественского перемирия Россия нанесла массированный удар по Украине",
+      "summary": "По сообщению BBC, вскоре после завершения перемирия Россия нанесла по Украине удары дронами и ракетами: в Киеве погиб человек, более десяти получили ранения, возникли перебои с электричеством и водой; в Днепре отключилось электричество. The Guardian также сообщает об ударах по Киеву, но в доступном фрагменте подробностей нет.",
+      "why_it_matters": "Удары затронули столицу и энергоснабжение вскоре после перемирия, став материальным ухудшением по сравнению с предыдущими сообщениями о его соблюдении.",
+      "id": "affe1ce1ca81507a",
+      "group": "peace",
+      "is_update": true,
+      "important": true,
+      "importance_reason": "Массированный удар после перемирия привёл к жертвам и перебоям с водой и электричеством в крупных украинских городах.",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-26",
+          "story_id": "a47f7420a14f01f1",
+          "date": "2026-12-26",
+          "title": "Рождественское перемирие завершилось без крупных ударов, но стороны обвиняли друг друга в нарушениях"
+        }
+      ],
+      "sources": [
+        {
+          "id": "f9b623171fa8e37a164a",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+          "source": "The Guardian · Ukraine",
+          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+          "published_at": "2026-12-26T14:39:23+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "14b044ddbc61cfef6459",
+          "url": "https://www.bbc.com/russian/articles/cwkgg988p4nzo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News Русская служба",
+          "title": "Удары России по Украине сразу после «рождественского перемирия»: часть Киева без света и воды, в Днепре отключилось электричество",
+          "published_at": "2026-12-26T18:33:20+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Несколько агентских репозиториев прибавили звёзды GitHub за сутки",
+      "summary": "По снимкам GitHub, ECC прибавил 821 звезду, deepseek-harness — 384, Hermes Agent — 223, ARTEX — 1047, Sculta — 1103, FreeHand — 161, а Popost — 573. Проекты охватывают агентские харнессы, тестирование безопасности, 3D-моделирование и переработку контента; прирост отражает внимание сообщества, а не подтверждённое качество или внедрение.",
+      "why_it_matters": "Среди заметных сигналов интереса — инструменты для управления контекстом coding-агентов, автономного тестирования безопасности и вызова 3D-моделирования через MCP.",
+      "id": "f1737573c393f1fa",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-26",
+          "story_id": "5c5da866200ce26a",
+          "date": "2026-12-26",
+          "title": "Интерес к агентским репозиториям снова вырос"
+        }
+      ],
+      "sources": [
+        {
+          "id": "b80dd5373a3b081dd375",
+          "url": "https://github.com/affaan-m/ECC",
+          "source": "GitHub · active agent projects",
+          "title": "affaan-m/ECC",
+          "published_at": "2026-12-27T00:49:34.624792+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "1d278bff124358acbb5c",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "source": "GitHub · active agent projects",
+          "title": "deepseek-ai/deepseek-harness",
+          "published_at": "2026-12-27T00:49:34.624792+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "c0c047643ea93450587f",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "source": "GitHub · active agent projects",
+          "title": "NousResearch/hermes-agent",
+          "published_at": "2026-12-27T00:49:34.624792+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "92142620e3e55b6e8b1c",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "source": "GitHub · emerging agent projects",
+          "title": "BaaRai/ARTEX",
+          "published_at": "2026-12-27T00:49:34.624792+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "1b72c395f22573a01a50",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "source": "GitHub · emerging agent projects",
+          "title": "wrong-nebula/sculta",
+          "published_at": "2026-12-27T00:49:34.624792+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "e39a8129a4f346d51d0c",
+          "url": "https://github.com/microsoft/FreeHand",
+          "source": "GitHub · emerging agent projects",
+          "title": "microsoft/FreeHand",
+          "published_at": "2026-12-27T00:49:34.624792+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "bcbf5f5a13245bf4222f",
+          "url": "https://github.com/PopostAI/popost",
+          "source": "GitHub · emerging agent projects",
+          "title": "PopostAI/popost",
+          "published_at": "2026-12-27T00:49:34.624792+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "В Codex вышла очередная альфа без описания изменений",
+      "summary": "Для Codex опубликована версия 0.181.0-alpha.23; запись содержит только номер версии и не раскрывает новых функций или исправлений. Это продолжение серии альфа-релизов без сведений о содержательных изменениях.",
+      "why_it_matters": "",
+      "id": "9dc1132b9b6984dd",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "cf9494b597a39fd6ec1a",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23",
+          "source": "Codex releases",
+          "title": "0.181.0-alpha.23",
+          "published_at": "2026-12-26T11:25:31+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2352,
+    "candidates": 85,
+    "selected": 3,
+    "sources_ok": 25,
+    "sources_total": 25
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1492,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 31,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 35,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 71,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 1,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 7,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "market-moves",
+      "name": "Yahoo Finance · закрытые сессии",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "yahoo-markets",
+      "name": "Yahoo Finance · рынки и AI-компании",
+      "ok": true,
+      "count": 20,
+      "error": null
+    }
+  ],
+  "usage": {}
+}
