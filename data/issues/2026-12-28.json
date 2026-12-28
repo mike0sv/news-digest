@@ -1,0 +1,474 @@
+{
+  "version": 1,
+  "id": "2026-12-28",
+  "date": "2026-12-28",
+  "created_at": "2026-12-28T00:49:35.706866+00:00",
+  "title": "Утренний обзор",
+  "intro": "В выпуске — вступившие в силу ограничения на экспорт AI-чипов в Китай, сообщения о покупке Nvidia платформы Hugging Face и новые меры Google для защиты шифрования. Также завершился ремонт на МКС, а в Сербии предварительные данные указывают на крупную победу кандидата студенческого движения.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    },
+    {
+      "id": "markets",
+      "name": "Рынки и AI-акции",
+      "description": "Только необычные движения широкого рынка, IT и AI-компаний; без ежедневной биржевой сводки."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Трамп позволил вступить в силу ограничениям на экспорт AI-чипов в Китай",
+      "summary": "Президент США Дональд Трамп заявил, что не будет подписывать и не станет блокировать закон об ужесточении ограничений на экспорт передовых AI-чипов в Китай; так документ вступает в силу. Это развитие после одобрения пакета Конгрессом, о котором сообщалось ранее.",
+      "why_it_matters": "Новые ограничения меняют правила экспорта передовых чипов для ИИ из США в Китай.",
+      "id": "b525529c12d069f1",
+      "group": "technology",
+      "is_update": true,
+      "important": true,
+      "importance_reason": "Вступление в силу экспортных ограничений затрагивает международные поставки передовых AI-чипов и технологическую торговлю США с Китаем.",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-22",
+          "story_id": "7f8444bb966cf9a5",
+          "date": "2026-12-22",
+          "title": "В Конгрессе США одобрили ограничения на экспорт AI-чипов"
+        }
+      ],
+      "sources": [
+        {
+          "id": "c809ebe33f215696081b",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-dip-trump-001202155.html?.tsrc=rss",
+          "source": "Yahoo Finance · рынки и AI-компании",
+          "title": "U.S. stock futures dip as Trump lets China AI chip bill become law",
+          "published_at": "2026-12-28T00:12:02+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "По сообщениям СМИ, Nvidia договорилась купить Hugging Face за $12,93 млрд",
+      "summary": "Yahoo Finance сообщает о соглашении Nvidia приобрести платформу Hugging Face за $12,93 млрд. В выдержке сказано, что американские и европейские законодатели призвали внимательно проверить предполагаемую сделку на соответствие антимонопольным требованиям и оценить доступ к данным.",
+      "why_it_matters": "Платформа Hugging Face широко используется для размещения моделей и инструментов ИИ, поэтому сделка может повлиять на доступ к ним и контроль над инфраструктурой.",
+      "id": "6ec8aa59d48f3656",
+      "group": "technology",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "Предполагаемая покупка крупной платформы разработки ИИ за $12,93 млрд может существенно изменить структуру отрасли; антимонопольная проверка пока только обсуждается.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "7b8377d05fb365ac3398",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-12-93-billion-001727836.html?.tsrc=rss",
+          "source": "Yahoo Finance · рынки и AI-компании",
+          "title": "Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI?",
+          "published_at": "2026-12-28T00:17:27+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Google начала внедрять защиту Gemini от использования для взлома шифрования",
+      "summary": "Google сообщила о запуске мер, призванных не допустить использования моделей Gemini для взлома шифрования, защищающего онлайн-банкинг, личные сообщения и значительную часть интернета. Материал не уточняет, как именно работают меры и кому они уже доступны.",
+      "why_it_matters": "Речь идёт о защите систем шифрования, от которых зависят конфиденциальность сообщений и безопасность финансовых операций.",
+      "id": "4cb0e9c5bdbc4bc0",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "afef6879d8743553772e",
+          "url": "https://news.ycombinator.com/item?id=51074534",
+          "source": "Hacker News · top stories",
+          "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+          "published_at": "2026-12-27T15:01:07Z",
+          "text_kind": "feed"
+        },
+        {
+          "id": "a21f9838947d5daa8c18",
+          "url": "https://finance.yahoo.com/technology/ai/articles/google-rolls-gemini-safeguards-ai-230009879.html?.tsrc=rss",
+          "source": "Yahoo Finance · рынки и AI-компании",
+          "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+          "published_at": "2026-12-27T23:00:09+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "На МКС завершили выход в открытый космос для работ с неисправным насосом",
+      "summary": "Астронавты провели около шести часов за пределами МКС, пытаясь устранить неисправность насоса. В предоставленном сообщении не сказано, удалось ли восстановить его работу.",
+      "why_it_matters": "Ранее на станции отказал один из двух основных внешних контуров охлаждения; исход работ определяет, насколько долго МКС сможет безопасно работать на резервном контуре.",
+      "id": "c89902780996617e",
+      "group": "technology",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-23",
+          "story_id": "48fee46707e11e22",
+          "date": "2026-12-23",
+          "title": "На МКС готовят срочные выходы в открытый космос из-за отказа контура охлаждения"
+        }
+      ],
+      "sources": [
+        {
+          "id": "ae8118f93cb1fdfd4fe7",
+          "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+          "published_at": "2026-12-27T19:07:14+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Кандидат студенческого движения победил на президентских выборах в Сербии",
+      "summary": "По предварительным данным социологического центра CRTA, Радомир Саичич, кандидат движения «Студенческий список», получил 83,7% голосов. BBC также сообщает о победе движения, но выдержки не приводят официальных окончательных результатов.",
+      "why_it_matters": "Победа кандидата оппозиционного студенческого движения может изменить политический курс Сербии.",
+      "id": "852d3cdf1b7149ce",
+      "group": "world",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "2fa071a87769ea744d20",
+          "url": "https://www.bbc.com/russian/articles/c6wyy13d91w2o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News Русская служба",
+          "title": "На выборах президента Сербии победил кандидат «Студенческого списка» Радомир Саичич",
+          "published_at": "2026-12-27T23:42:23+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "bcefe9b9bf69be6d646b",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "published_at": "2026-12-27T21:08:48+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Россия и Бразилия провели обмен заключёнными с участием Сергея Черкасова",
+      "summary": "МИД и Минюст Бразилии подтвердили возвращение домой шести граждан страны, находившихся в заключении в России; одновременно в Россию передали российского заключённого. По данным Washington Post, переданным российским заключённым был Сергей Черкасов, осуждённый в Бразилии после обвинений в попытке внедриться в Международный уголовный суд.",
+      "why_it_matters": "",
+      "id": "ced8c923aa02c410",
+      "group": "russia",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "c75a410b99367fb2382f",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+          "published_at": "2026-12-27T21:55:31+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "5f5d1d96314304362a24",
+          "url": "https://meduza.io/news/2026/12/27/rossiya-obmenyala-brazilskuyu-futbolistku-osuzhdennuyu-za-narkotiki-na-razvedchika-sergeya-cherkasova-ego-obvinyali-v-popytke-vnedritsya-v-mezhdunarodnyy-ugolovnyy-sud",
+          "source": "Медуза",
+          "title": "Россия обменяла бразильскую футболистку, осужденную за наркотики, на разведчика Сергея Черкасова. Его обвиняли в попытке внедриться в Международный уголовный суд",
+          "published_at": "2026-12-27T18:15:05+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Несколько агентских репозиториев снова прибавили звёзды GitHub",
+      "summary": "Снимки GitHub показывают прирост за сутки у ECC (+685), deepseek-harness (+438), Hermes Agent (+241), ARTEX (+1182), Sculta (+839), FreeHand (+77) и Popost (+346). Проекты охватывают агентские харнессы, тестирование безопасности, 3D-моделирование и работу с контентом; счётчики отражают внимание сообщества, а не подтверждённое качество или внедрение.",
+      "why_it_matters": "Прирост даёт сигнал о том, какие инструменты агентской разработки сейчас привлекают интерес сообщества.",
+      "id": "c6d1049f65789737",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-27",
+          "story_id": "f1737573c393f1fa",
+          "date": "2026-12-27",
+          "title": "Несколько агентских репозиториев прибавили звёзды GitHub за сутки"
+        }
+      ],
+      "sources": [
+        {
+          "id": "447a3d20c8e259c45379",
+          "url": "https://github.com/affaan-m/ECC",
+          "source": "GitHub · active agent projects",
+          "title": "affaan-m/ECC",
+          "published_at": "2026-12-28T00:49:35.706866+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "6082f4d065e39bc559a8",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "source": "GitHub · active agent projects",
+          "title": "deepseek-ai/deepseek-harness",
+          "published_at": "2026-12-28T00:49:35.706866+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "ab1bd84d77dff4a673d6",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "source": "GitHub · active agent projects",
+          "title": "NousResearch/hermes-agent",
+          "published_at": "2026-12-28T00:49:35.706866+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "c71484df5badeab0817e",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "source": "GitHub · emerging agent projects",
+          "title": "BaaRai/ARTEX",
+          "published_at": "2026-12-28T00:49:35.706866+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "9d3f143f836895d6c3f1",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "source": "GitHub · emerging agent projects",
+          "title": "wrong-nebula/sculta",
+          "published_at": "2026-12-28T00:49:35.706866+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "eda145de808703ec7ea4",
+          "url": "https://github.com/microsoft/FreeHand",
+          "source": "GitHub · emerging agent projects",
+          "title": "microsoft/FreeHand",
+          "published_at": "2026-12-28T00:49:35.706866+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "1f39244f55ab9b1a2ada",
+          "url": "https://github.com/PopostAI/popost",
+          "source": "GitHub · emerging agent projects",
+          "title": "PopostAI/popost",
+          "published_at": "2026-12-28T00:49:35.706866+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2333,
+    "candidates": 87,
+    "selected": 7,
+    "sources_ok": 25,
+    "sources_total": 25
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1492,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 24,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 40,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 56,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 1,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 6,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "market-moves",
+      "name": "Yahoo Finance · закрытые сессии",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "yahoo-markets",
+      "name": "Yahoo Finance · рынки и AI-компании",
+      "ok": true,
+      "count": 20,
+      "error": null
+    }
+  ],
+  "usage": {}
+}
