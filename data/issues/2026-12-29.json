@@ -1,0 +1,454 @@
+{
+  "version": 1,
+  "id": "2026-12-29",
+  "date": "2026-12-29",
+  "created_at": "2026-12-29T00:49:34.951072+00:00",
+  "title": "Утренний обзор",
+  "intro": "Главное событие дня — удар США по Кубе и его дипломатические последствия. В агентской разработке заметен дальнейший прирост интереса к нескольким GitHub-проектам, но новых содержательных релизов среди предоставленных материалов нет.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    },
+    {
+      "id": "markets",
+      "name": "Рынки и AI-акции",
+      "description": "Только необычные движения широкого рынка, IT и AI-компаний; без ежедневной биржевой сводки."
+    }
+  ],
+  "stories": [
+    {
+      "title": "США нанесли удар по Кубе; Гавана заявила о разрыве дипотношений",
+      "summary": "Дональд Трамп заявил, что США нанесли удар по объекту в порту Гаваны, где, по его словам, развивалась программа беспилотников и ракет; подробности о последствиях в сообщениях ограничены. Кубинские власти сообщили об одном раненом и разрыве дипломатических отношений, а Эммануэль Макрон назвал атаку нарушением международного права; это заявления сторон и реакция, независимая проверка обоснования удара в выдержках отсутствует.",
+      "why_it_matters": "Прямой военный удар США по Кубе и разрыв дипломатических отношений создают серьёзный риск международной эскалации.",
+      "id": "b32e04a02acb6399",
+      "group": "world",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "США применили военную силу против Кубы, после чего Гавана объявила о разрыве дипломатических отношений; это крупный межгосударственный кризис.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "28baaba6b9d3e298439f",
+          "url": "https://www.bbc.co.uk/russian/live/c8044n23g39nt?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News Русская служба",
+          "title": "Удар США по Кубе. Хроника событий 28 декабря, реакция и комментарии",
+          "published_at": null,
+          "text_kind": "feed"
+        },
+        {
+          "id": "ea90d586d63e05f4944e",
+          "url": "https://www.bbc.com/russian/articles/cw2441p9r7z5o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News Русская служба",
+          "title": "Трамп пошел по пути ограниченного удара по Кубе. Что будет дальше, пока неясно",
+          "published_at": "2026-12-28T22:50:17+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "400234a33d02a1bc9de7",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "published_at": "2026-12-28T20:28:25+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "67b550caee3e2d940b2f",
+          "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+          "published_at": "2026-12-28T14:47:15+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "bf6df3118da01cc266fa",
+          "url": "https://meduza.io/news/2026/12/28/emmanuelyu-stoit-sosredotochitsya-na-frantsuzskoy-revolyutsii-kotoraya-proishodit-pryamo-seychas-tramp-otvetil-makronu-osudivshemu-udary-po-kube",
+          "source": "Медуза",
+          "title": "«Эммануэлю стоит сосредоточиться на французской революции, которая происходит прямо сейчас». Трамп ответил Макрону, осудившему удары по Кубе",
+          "published_at": "2026-12-28T20:32:13+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "9507ef0e8cc495b9edde",
+          "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Why has the US launched an attack on Cuba?",
+          "published_at": "2026-12-28T14:19:07+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "a78f6816e2f75e2929c5",
+          "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+          "published_at": "2026-12-28T12:07:00+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "02bf32a584306f1258f6",
+          "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+          "published_at": "2026-12-28T09:35:35+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "1d1d8bc1a0bc2b35c27f",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "published_at": "2026-12-28T08:29:23+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "b194147cb40d02cdd08e",
+          "url": "https://www.bbc.com/russian/articles/cqpvvmg111r1o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News Русская служба",
+          "title": "«Потому что это была угроза для Америки». Трамп и Рубио объяснили причины удара по Кубе",
+          "published_at": "2026-12-28T17:44:38+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "b2973fd63946dc6e00c9",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "published_at": "2026-12-28T03:37:58+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "2e293559e2c320dae697",
+          "url": "https://meduza.io/feature/2026/12/28/tramp-popytalsya-ob-yasnit-zachem-ssha-napali-na-kubu-pereskazyvaem-maksimalno-korotko",
+          "source": "Медуза",
+          "title": "Трамп объяснил, зачем США атаковали Кубу. Он использовал излюбленный прием, которым оправдывают агрессию: якобы Куба могла атаковать Штаты. Максимально коротко. «Это была прямая угроза нашей стране. У них были торпеды!»",
+          "published_at": "2026-12-28T15:52:51+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "У нескольких агентских репозиториев снова выросло число звёзд GitHub",
+      "summary": "Снимки за 29 декабря показывают прирост ECC (+620), deepseek-harness (+549), Hermes Agent (+281), ARTEX (+1374), Sculta (+822), FreeHand (+106) и Popost (+340). Репозитории охватывают оптимизацию агентских харнессов, плагины, тестирование безопасности, 3D-моделирование и создание контента; звёзды показывают внимание сообщества, но не подтверждают качество или внедрение.",
+      "why_it_matters": "Сильнее всего в этой выборке вырос интерес к агентскому тестированию безопасности и инструментам разработки, хотя данных об использовании в продакшене нет.",
+      "id": "37b8c99c4ee7ae55",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "db22b3a3678bf3529714",
+          "url": "https://github.com/affaan-m/ECC",
+          "source": "GitHub · active agent projects",
+          "title": "affaan-m/ECC",
+          "published_at": "2026-12-29T00:49:34.951072+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "dabb183c8eba824f432c",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "source": "GitHub · active agent projects",
+          "title": "deepseek-ai/deepseek-harness",
+          "published_at": "2026-12-29T00:49:34.951072+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "f0f450189de43740be85",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "source": "GitHub · active agent projects",
+          "title": "NousResearch/hermes-agent",
+          "published_at": "2026-12-29T00:49:34.951072+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "0ee7c3f8f8f910c3b5cb",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "source": "GitHub · emerging agent projects",
+          "title": "BaaRai/ARTEX",
+          "published_at": "2026-12-29T00:49:34.951072+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "b0fbe0b0fe03efdf3c5e",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "source": "GitHub · emerging agent projects",
+          "title": "wrong-nebula/sculta",
+          "published_at": "2026-12-29T00:49:34.951072+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "cd2c4149e0df4e33c336",
+          "url": "https://github.com/microsoft/FreeHand",
+          "source": "GitHub · emerging agent projects",
+          "title": "microsoft/FreeHand",
+          "published_at": "2026-12-29T00:49:34.951072+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "664ec780bd8fbf6e1796",
+          "url": "https://github.com/PopostAI/popost",
+          "source": "GitHub · emerging agent projects",
+          "title": "PopostAI/popost",
+          "published_at": "2026-12-29T00:49:34.951072+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "В России увеличат оплачиваемые больничные по уходу за ребёнком с 1 января",
+      "summary": "Владимир Путин подписал закон, увеличивающий годовые лимиты оплачиваемого больничного: для детей младше 7 лет — с 60 до 90 дней, для детей от 7 до 15 лет — с 45 до 75, а для детей с инвалидностью — со 120 до 150 дней. Новые нормы вступают в силу 1 января 2027 года; прежние лимиты действовали с 2007 года.",
+      "why_it_matters": "Закон меняет действующие лимиты оплачиваемого ухода за ребёнком для семей по всей России.",
+      "id": "780e0521789540fc",
+      "group": "russia",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "016426a565889ea37aac",
+          "url": "https://meduza.io/news/2026/12/28/v-rossii-vpervye-za-20-let-uvelichat-srok-oplachivaemogo-bolnichnogo-po-uhodu-za-rebenkom",
+          "source": "Медуза",
+          "title": "В России впервые за 20 лет продлят срок оплачиваемого больничного по уходу за ребенком",
+          "published_at": "2026-12-28T19:25:16+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Путин извинился перед президентом Финляндии за ракету в финском воздушном пространстве",
+      "summary": "По сообщению BBC, Владимир Путин позвонил Александру Стуббу и извинился за российскую крылатую ракету, которая на прошлой неделе нарушила воздушное пространство Финляндии и была сбита финскими ВВС. Других подробностей разговора в выдержке нет.",
+      "why_it_matters": "Извинение российского президента касается прямого инцидента с нарушением воздушного пространства страны НАТО.",
+      "id": "37dacc1aaf4e7010",
+      "group": "world",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "6b982e3832ff489a5547",
+          "url": "https://www.bbc.com/russian/articles/c9144n4v34mmo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News Русская служба",
+          "title": "Путин позвонил Стуббу и извинился за российскую ракету в воздушном пространстве Финляндии",
+          "published_at": "2026-12-28T19:26:15+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2339,
+    "candidates": 86,
+    "selected": 4,
+    "sources_ok": 25,
+    "sources_total": 25
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1492,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 23,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 36,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 71,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 1,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 2,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "market-moves",
+      "name": "Yahoo Finance · закрытые сессии",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "yahoo-markets",
+      "name": "Yahoo Finance · рынки и AI-компании",
+      "ok": true,
+      "count": 20,
+      "error": null
+    }
+  ],
+  "usage": {}
+}
