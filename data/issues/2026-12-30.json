@@ -1,0 +1,454 @@
+{
+  "version": 1,
+  "id": "2026-12-30",
+  "date": "2026-12-30",
+  "created_at": "2026-12-30T00:49:34.933947+00:00",
+  "title": "Утренний обзор",
+  "intro": "После удара США по Кубе последовали новые международные и внутриполитические реакции. Среди других заметных тем — кража кода моделей Google, бюджетные расходы России и рост интереса к агентским инструментам.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    },
+    {
+      "id": "markets",
+      "name": "Рынки и AI-акции",
+      "description": "Только необычные движения широкого рынка, IT и AI-компаний; без ежедневной биржевой сводки."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Удар США по Кубе вызвал осуждение в ООН и спор о военных полномочиях",
+      "summary": "Генсек ООН Антониу Гутерриш заявил, что удар США по Гаване нарушил международное право; демократы в Конгрессе США пригрозили ограничить военное финансирование, поскольку считают объяснения администрации недостаточными. The Verge также отмечает обеспокоенность безопасностью морских маршрутов рядом с Кубой: по карте Белого дома, через Флоридский пролив и Юкатанский канал проходит 94% экспорта американского СПГ.",
+      "why_it_matters": "Эскалация затрагивает отношения США с Кубой и безопасность важного маршрута экспорта энергоресурсов.",
+      "id": "da2a2a3608f45b7d",
+      "group": "world",
+      "is_update": true,
+      "important": true,
+      "importance_reason": "Военный удар США по Кубе уже вызвал осуждение генсека ООН и угрозу ответных действий со стороны законодателей США.",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-29",
+          "story_id": "b32e04a02acb6399",
+          "date": "2026-12-29",
+          "title": "США нанесли удар по Кубе; Гавана заявила о разрыве дипотношений"
+        }
+      ],
+      "sources": [
+        {
+          "id": "86f0d9a90acb306dfdfd",
+          "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+          "source": "The Verge",
+          "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+          "published_at": "2026-12-29T23:24:45+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "28b29b0d011ec7a7590e",
+          "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+          "published_at": "2026-12-29T21:34:32+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "e19afed896f8a6445b19",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+          "published_at": "2026-12-29T20:40:58+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "6cc3418ac9f62163e23a",
+          "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "US strike on Havana in maps and images",
+          "published_at": "2026-12-29T13:34:52+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "8071f642bce3a75efb48",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "published_at": "2026-12-29T01:41:10+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Google сообщила о краже кода двух моделей Gemini",
+      "summary": "По сообщению Google, 24 и 25 декабря злоумышленник проник в тестовую облачную среду через уязвимость, связанную с учётными данными сотрудника, и похитил код Gemini 4 Hydrogen и Gemini 4 Carbon. Специалисты, опрошенные Reuters, отмечают, что последствия зависят от того, были ли также похищены веса моделей; в статье подтверждения этому нет.",
+      "why_it_matters": "Утечка касается исходного кода двух общедоступных моделей крупного разработчика ИИ, хотя масштаб возможного ущерба пока неясен.",
+      "id": "01595e0857f23fca",
+      "group": "technology",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "Это первый публично известный случай кражи программного кода у одной из ведущих компаний ИИ; возможная кража весов моделей не подтверждена.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "b211a78b967f4dc08fee",
+          "url": "https://meduza.io/news/2026/12/29/haker-pohitil-u-google-kod-dvuh-ii-modeley-gemini-takogo-ranshe-ne-sluchalos",
+          "source": "Медуза",
+          "title": "Хакер похитил у Google код двух ИИ-моделей Gemini. Такого раньше не случалось",
+          "published_at": "2026-12-29T18:03:13+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Расходы бюджета России превысили план на 4,5 трлн рублей",
+      "summary": "Министр финансов Антон Силуанов заявил, что расходы российского бюджета за 2026 год оказались на 4,5 трлн рублей выше плана, в том числе из-за дополнительных расходов силовых ведомств. По его словам, нефтегазовые доходы были на триллион рублей ниже плана, а ненефтегазовые — на 3,2 трлн выше; Андрей Белоусов сообщил, что военные расходы составят 18,6 трлн рублей, или 8% ВВП.",
+      "why_it_matters": "Перерасход и высокая доля военных расходов показывают масштаб бюджетной нагрузки на российские финансы.",
+      "id": "16d680c6fae61c9b",
+      "group": "russia",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "feefece39a54948f539d",
+          "url": "https://meduza.io/news/2026/12/29/rossiya-pri-ogromnyh-rashodah-na-voynu-potratila-iz-byudzheta-na-4-5-trilliona-rubley-bolshe-chem-planirovala",
+          "source": "Медуза",
+          "title": "Россия (при огромных расходах на войну) потратила из бюджета на 4,5 триллиона рублей больше, чем планировала",
+          "published_at": "2026-12-29T16:45:59+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "«Яндекс» удовлетворил на 53% больше запросов властей на данные пользователей",
+      "summary": "По изученному «Версткой» отчёту «Яндекса», в первом полугодии 2026 года компания получила 84 885 запросов властей о раскрытии персональных данных и удовлетворила 64 841. Число удовлетворённых запросов выросло на 53% год к году, однако их доля снизилась с 78% до 76%; чаще всего запрашивали данные сервисов такси, доставки, каршеринга и аренды самокатов.",
+      "why_it_matters": "Отчёт показывает рост объёма передаваемых властям пользовательских данных в крупных повседневных сервисах.",
+      "id": "1e5748fb146fbdff",
+      "group": "russia",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "50dfaf9b4611112fd5a4",
+          "url": "https://meduza.io/news/2026/12/30/yandeks-stal-na-53-chasche-peredavat-vlastyam-dannye-polzovateley-v-2026-godu",
+          "source": "Медуза",
+          "title": "«Яндекс» стал на 53% чаще передавать властям данные пользователей в 2026 году",
+          "published_at": "2026-12-29T21:04:25+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "У нескольких агентских проектов заметно выросли звёзды GitHub",
+      "summary": "За сутки ARTEX прибавил 1 804 звезды, Popost — 817, ECC — 675, Sculta — 679, deepseek-harness — 641, Hermes Agent — 534 и FreeHand — 200. Эти проекты охватывают автономное тестирование безопасности, 3D-моделирование, контент и инструменты для coding-агентов; число звёзд отражает внимание сообщества, но не доказывает качество или внедрение.",
+      "why_it_matters": "Особенно крупный прирост ARTEX выделяет агентское тестирование безопасности среди проектов, набравших внимание сообщества.",
+      "id": "ff60e4c4266d3943",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-29",
+          "story_id": "37b8c99c4ee7ae55",
+          "date": "2026-12-29",
+          "title": "У нескольких агентских репозиториев снова выросло число звёзд GitHub"
+        }
+      ],
+      "sources": [
+        {
+          "id": "e728c420658314356fdb",
+          "url": "https://github.com/affaan-m/ECC",
+          "source": "GitHub · active agent projects",
+          "title": "affaan-m/ECC",
+          "published_at": "2026-12-30T00:49:34.933947+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "ccd0367edf2a18a8fe95",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "source": "GitHub · active agent projects",
+          "title": "deepseek-ai/deepseek-harness",
+          "published_at": "2026-12-30T00:49:34.933947+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "fc33ccd76e6f10c358db",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "source": "GitHub · active agent projects",
+          "title": "NousResearch/hermes-agent",
+          "published_at": "2026-12-30T00:49:34.933947+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "d6119bf33cbe68831e02",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "source": "GitHub · emerging agent projects",
+          "title": "BaaRai/ARTEX",
+          "published_at": "2026-12-30T00:49:34.933947+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "7101fca252bb8f6ce8dc",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "source": "GitHub · emerging agent projects",
+          "title": "wrong-nebula/sculta",
+          "published_at": "2026-12-30T00:49:34.933947+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "6947b7cd6f79ee2ebbb2",
+          "url": "https://github.com/microsoft/FreeHand",
+          "source": "GitHub · emerging agent projects",
+          "title": "microsoft/FreeHand",
+          "published_at": "2026-12-30T00:49:34.933947+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "2103227a6b304e7b4093",
+          "url": "https://github.com/PopostAI/popost",
+          "source": "GitHub · emerging agent projects",
+          "title": "PopostAI/popost",
+          "published_at": "2026-12-30T00:49:34.933947+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Создатель Trapman утверждает, что агент ARTEX не распознал большую ловушку-песочницу",
+      "summary": "Автор Trapman описывает симулируемую среду-приманку для атакующих агентов: в его собственных испытаниях ARTEX якобы прошёл тысячи фиктивных серверов и сформировал ложные находки, не отметив среду как ловушку. Это демонстрация создателя проекта на собственных серверах, а не независимая оценка поведения ARTEX.",
+      "why_it_matters": "Пример указывает на возможный риск ложных результатов при автономном тестировании безопасности и необходимость проверять выводы агента.",
+      "id": "d4a7db3ce1ea9904",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "79f8bf8ff5ddab1e57df",
+          "url": "https://news.ycombinator.com/item?id=51102137",
+          "source": "Hacker News · Show HN AI",
+          "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+          "published_at": "2026-12-29T11:30:35Z",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2360,
+    "candidates": 85,
+    "selected": 6,
+    "sources_ok": 25,
+    "sources_total": 25
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1492,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 28,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 34,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 86,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 2,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "market-moves",
+      "name": "Yahoo Finance · закрытые сессии",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "yahoo-markets",
+      "name": "Yahoo Finance · рынки и AI-компании",
+      "ok": true,
+      "count": 20,
+      "error": null
+    }
+  ],
+  "usage": {}
+}
