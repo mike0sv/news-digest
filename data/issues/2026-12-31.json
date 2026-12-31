@@ -1,0 +1,349 @@
+{
+  "version": 1,
+  "id": "2026-12-31",
+  "date": "2026-12-31",
+  "created_at": "2026-12-31T00:49:36.160094+00:00",
+  "title": "Утренний обзор",
+  "intro": "В центре выпуска — новое расследование кражи кода Gemini, конфликт Anthropic со SpaceX и обновлённые финансовые требования для студенческих виз в Великобританию. Россия и Украина начали второе новогоднее перемирие после новых ударов.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    },
+    {
+      "id": "markets",
+      "name": "Рынки и AI-акции",
+      "description": "Только необычные движения широкого рынка, IT и AI-компаний; без ежедневной биржевой сводки."
+    }
+  ],
+  "stories": [
+    {
+      "title": "ФБР расследует кражу кода двух моделей Gemini",
+      "summary": "По данным The Verge со ссылкой на Financial Times, ФБР расследует кибератаку на Google, в ходе которой похитили код Gemini 4 Hydrogen и Gemini 4 Carbon. Масштаб утечки не подтверждён; сообщения о возможной краже весов моделей остаются предположениями.",
+      "why_it_matters": "Расследование может прояснить, какие именно материалы передовых моделей оказались у злоумышленников.",
+      "id": "b0f2f81e4ca6a7dd",
+      "group": "technology",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-30",
+          "story_id": "01595e0857f23fca",
+          "date": "2026-12-30",
+          "title": "Google сообщила о краже кода двух моделей Gemini"
+        }
+      ],
+      "sources": [
+        {
+          "id": "5a6f6ce5905f8bf6739a",
+          "url": "https://www.bbc.com/russian/articles/cwj00z4eml24o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News Русская служба",
+          "title": "У Google украли код передовых моделей искусственного интеллекта",
+          "published_at": "2026-12-30T17:47:39+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "8fc32d8966601f43d36d",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "source": "The Verge",
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "published_at": "2026-12-30T14:28:47+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic отключила Claude для сотрудников SpaceX и Tesla после использования моделей при обучении Grok",
+      "summary": "По данным The New York Times, пересказанным «Медузой», SpaceX больше года использовала ответы Claude для улучшения Grok, что запрещают правила Anthropic. После жалобы Anthropic SpaceX заблокировала доступ к Claude своим сотрудникам и сотрудникам Tesla; компании при этом остаются партнёрами по аренде вычислительных мощностей.",
+      "why_it_matters": "Случай показывает, что запреты на использование ответов одной модели для обучения другой могут приводить к ограничениям доступа даже между крупными партнёрами.",
+      "id": "6ce3d8b0eaa2c53a",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "361f46a9303164d51263",
+          "url": "https://meduza.io/news/2026/12/30/anthropic-otklyuchila-inzheneram-spacex-i-tesla-dostup-k-claude-potomu-chto-oni-ispolzovali-ego-dlya-obucheniya-grok",
+          "source": "Медуза",
+          "title": "Инженерам SpaceX и Tesla отключили доступ к Claude — потому что они использовали его для обучения Grok",
+          "published_at": "2026-12-30T18:26:45+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "В Великобритании обновили финансовые требования для студенческих виз",
+      "summary": "В официальном руководстве указаны требования к средствам на проживание: £1 203 в месяц вне Лондона и £1 570 в Лондоне для студента, максимум за девять месяцев. Для каждого иждивенца суммы составляют £680 и £845 в месяц соответственно; GOV.UK сообщает, что раздел о расходах на проживание обновлён 30 декабря.",
+      "why_it_matters": "Изменённые суммы влияют на размер средств, которые заявителям нужно подтвердить для студенческой визы.",
+      "id": "5b2d84dd9e5ada41",
+      "group": "uk",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "611bedf6759e188632f4",
+          "url": "https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants",
+          "source": "UK Visas and Immigration",
+          "title": "Financial evidence for Student and Child Student visa applicants",
+          "published_at": "2026-12-30T14:05:04+00:00",
+          "text_kind": "page"
+        }
+      ]
+    },
+    {
+      "title": "Между Россией и Украиной началось второе новогоднее перемирие",
+      "summary": "Режим прекращения огня действует с 00:01 31 декабря до 00:01 2 января по Москве и является вторым из трёх согласованных двухдневных праздничных перемирий. Накануне Россия нанесла удар по украинской энергетической инфраструктуре, а украинская атака беспилотников по Льгову, по данным «Медузы», привела к гибели 18 человек.",
+      "why_it_matters": "Соблюдение этого перемирия покажет, удаётся ли сторонам хотя бы временно сокращать дальнобойные удары.",
+      "id": "e77df7090d213b71",
+      "group": "peace",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "5cea3ffcc10891974174",
+          "url": "https://meduza.io/news/2026/12/31/nachalos-novogodnee-peremirie-mezhdu-rossiey-i-ukrainoy",
+          "source": "Медуза",
+          "title": "Началось новогоднее перемирие между Россией и Украиной",
+          "published_at": "2026-12-30T21:02:24+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "2585d960b38c867e4a3f",
+          "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+          "source": "The Guardian · Ukraine",
+          "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+          "published_at": "2026-12-30T23:18:16+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "872e981fe6d7a35aa83d",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "published_at": "2026-12-30T21:03:27+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2356,
+    "candidates": 93,
+    "selected": 4,
+    "sources_ok": 25,
+    "sources_total": 25
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1492,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 27,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 35,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 81,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 6,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 1,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "market-moves",
+      "name": "Yahoo Finance · закрытые сессии",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "yahoo-markets",
+      "name": "Yahoo Finance · рынки и AI-компании",
+      "ok": true,
+      "count": 19,
+      "error": null
+    }
+  ],
+  "usage": {}
+}
