@@ -1,0 +1,428 @@
+{
+  "version": 1,
+  "id": "2027-01-01",
+  "date": "2027-01-01",
+  "created_at": "2027-01-01T00:49:33.528265+00:00",
+  "title": "Утренний обзор",
+  "intro": "Главная новость в сфере ИИ — запуск Grok 5 в закрытой бете и выход открытой модели River-1-Base. В Великобритании обновили инструкции по Skilled Worker, а Россия и Украина провели крупнейший за время войны обмен пленными на фоне новогоднего перемирия.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    },
+    {
+      "id": "markets",
+      "name": "Рынки и AI-акции",
+      "description": "Только необычные движения широкого рынка, IT и AI-компаний; без ежедневной биржевой сводки."
+    }
+  ],
+  "stories": [
+    {
+      "title": "SpaceX представила Grok 5 в закрытой бете; River выпустила открытую модель River-1-Base",
+      "summary": "SpaceX заявила о выпуске Grok 5: по описанию компании, модель с 1,8 трлн параметров обучали на 100 трлн токенов, используя 220 000 GPU Nvidia; сейчас она доступна в закрытой бете. Независимый обзор сообщает, что Artificial Analysis оценила её на уровне Gemini 4 Neon, но сравнить модель самостоятельно автору пока не удалось. River-1-Base — отдельный релиз: модель с 2,66 трлн параметров, 52,8 млрд активных параметров и контекстом в 1 млн токенов опубликована с открытыми весами; автор обзора отмечает ограничительную лицензию, требующую сохранять «River» в названии производных моделей.",
+      "why_it_matters": "Grok 5 — новый флагман в закрытом доступе, а River-1-Base даёт разработчикам доступ к открытым весам очень крупной модели.",
+      "id": "d36f7bba6e5585de",
+      "group": "agents",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "Запуск Grok 5 — релиз флагманской модели; River-1-Base отдельно расширяет доступ к крупной модели с открытыми весами.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "c63b89b5cd01be8943da",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "source": "Simon Willison",
+          "title": "Grok 5 and River-1-Base",
+          "published_at": "2026-12-31T23:33:36+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "d59c4c0e0f45772c61e5",
+          "url": "https://news.ycombinator.com/item?id=51138528",
+          "source": "Hacker News · top stories",
+          "title": "Grok 5",
+          "published_at": "2026-12-31T20:43:39Z",
+          "text_kind": "feed"
+        },
+        {
+          "id": "7f0bc5590785194387e4",
+          "url": "https://news.ycombinator.com/item?id=51136885",
+          "source": "Hacker News · top stories",
+          "title": "River-1-Base: 2.66T-parameter open-weight model",
+          "published_at": "2026-12-31T18:35:42Z",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Агентские репозитории продолжили привлекать внимание на GitHub",
+      "summary": "За сутки ARTEX прибавил 1 235 звёзд, ECC — 455, deepseek-harness — 397, Hermes Agent — 354, Popost — 379, Sculta — 576 и FreeHand — 119. Проекты охватывают автономное тестирование безопасности, агентские харнессы, 3D-моделирование и создание контента; число звёзд показывает интерес, но не подтверждает качество или внедрение.",
+      "why_it_matters": "Рост интереса затрагивает разные части агентской разработки — от оркестрации и coding-харнессов до специализированных инструментов.",
+      "id": "741775fb6d76f598",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-31",
+          "story_id": "b0f2f81e4ca6a7dd",
+          "date": "2026-12-31",
+          "title": "ФБР расследует кражу кода двух моделей Gemini"
+        }
+      ],
+      "sources": [
+        {
+          "id": "e79708079db2c2adf1db",
+          "url": "https://github.com/affaan-m/ECC",
+          "source": "GitHub · active agent projects",
+          "title": "affaan-m/ECC",
+          "published_at": "2027-01-01T00:49:33.528265+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "776fcb6f950648c32f50",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "source": "GitHub · active agent projects",
+          "title": "deepseek-ai/deepseek-harness",
+          "published_at": "2027-01-01T00:49:33.528265+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "8aebcf4d3fd3106bb7f1",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "source": "GitHub · active agent projects",
+          "title": "NousResearch/hermes-agent",
+          "published_at": "2027-01-01T00:49:33.528265+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "3efdc054a37ed9d0eda3",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "source": "GitHub · emerging agent projects",
+          "title": "BaaRai/ARTEX",
+          "published_at": "2027-01-01T00:49:33.528265+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "dd84f8820c6cf62d7037",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "source": "GitHub · emerging agent projects",
+          "title": "wrong-nebula/sculta",
+          "published_at": "2027-01-01T00:49:33.528265+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "dcd523baf6a63ca506e5",
+          "url": "https://github.com/microsoft/FreeHand",
+          "source": "GitHub · emerging agent projects",
+          "title": "microsoft/FreeHand",
+          "published_at": "2027-01-01T00:49:33.528265+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "599c7474045f5a4cf42e",
+          "url": "https://github.com/PopostAI/popost",
+          "source": "GitHub · emerging agent projects",
+          "title": "PopostAI/popost",
+          "published_at": "2027-01-01T00:49:33.528265+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Новый год в Украине начался после обмена пленными и завершения режима прекращения огня",
+      "summary": "По данным «Медузы», Россия и Украина обменялись 30–31 декабря по 700 военнослужащих — это крупнейший обмен за время войны; договорённость достигли на трёхсторонних встречах с участием США в Абу-Даби. Двухдневное новогоднее перемирие началось 31 декабря, а после его окончания украинцы встретили Новый год с перебоями электроснабжения и угрозой новых ударов, сообщает The Guardian.",
+      "why_it_matters": "Обмен стал крупнейшим за время войны и был связан с переговорами при участии США; перемирие пока остаётся краткосрочным.",
+      "id": "0ee9a0521c0b5a9d",
+      "group": "peace",
+      "is_update": true,
+      "important": true,
+      "importance_reason": "Обмен по 700 военнослужащих с каждой стороны — крупнейший за время войны и конкретный результат переговоров с участием США.",
+      "previous_stories": [
+        {
+          "issue_id": "2026-12-31",
+          "story_id": "e77df7090d213b71",
+          "date": "2026-12-31",
+          "title": "Между Россией и Украиной началось второе новогоднее перемирие"
+        }
+      ],
+      "sources": [
+        {
+          "id": "55d406a7211e7b4efad1",
+          "url": "https://meduza.io/feature/2026/12/31/voyna",
+          "source": "Медуза",
+          "title": "Война. 1772-й день. Началось новогоднее перемирие. Накануне ВСУ ударили по Льгову — погибли более 20 человек. Это крупнейшая атака на российский город за три года",
+          "published_at": "2026-12-31T12:32:35+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "dfc8886c0a07b38686e8",
+          "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+          "source": "The Guardian · Ukraine",
+          "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+          "published_at": "2026-12-31T22:45:18+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "deb6aded731a4273af5c",
+          "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-war-briefing-new-year-truce-begins-russia",
+          "source": "The Guardian · Ukraine",
+          "title": "Ukraine war briefing: New Year truce begins after prisoner exchange and deadly strikes",
+          "published_at": "2026-12-31T01:08:01+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "В UK обновили инструкции по Skilled Worker и списку дефицитных профессий",
+      "summary": "UKVI обновила руководство для сотрудников, рассматривающих заявления Skilled Worker: в него добавлены сведения о закрытии Immigration Salary List и изменениях Temporary Shortage List, а также уточнения по иждивенцам работников средней квалификации и требованиям к английскому для settlement. Отдельная таблица Temporary Shortage List обновлена с учётом изменений иммиграционных правил января 2027 года; доступный фрагмент не перечисляет изменённые профессии.",
+      "why_it_matters": "Изменения касаются применения правил Skilled Worker и списка профессий, по которому некоторые работники средней квалификации могут подавать заявления.",
+      "id": "0708c1bb055dbcd5",
+      "group": "uk",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "18d47ab3d2f5cc2be50e",
+          "url": "https://www.gov.uk/government/publications/skilled-worker-visa-caseworker-guidance",
+          "source": "UK Visas and Immigration",
+          "title": "Guidance: Skilled Worker visa: caseworker guidance",
+          "published_at": "2027-01-01T00:01:07+00:00",
+          "text_kind": "page"
+        },
+        {
+          "id": "996e6325b63b8062210d",
+          "url": "https://www.gov.uk/government/publications/skilled-worker-visa-temporary-shortage-list",
+          "source": "UK Visas and Immigration",
+          "title": "Guidance: Skilled Worker visa: temporary shortage list",
+          "published_at": "2027-01-01T00:01:07+00:00",
+          "text_kind": "page"
+        },
+        {
+          "id": "642cdf7d73c7f64788d2",
+          "url": "https://www.gov.uk/government/publications/dependent-family-members-in-work-routes-immigration-staff-guidance",
+          "source": "UK Visas and Immigration",
+          "title": "Guidance: Dependent family members in work routes: caseworker guidance",
+          "published_at": "2027-01-01T00:01:07+00:00",
+          "text_kind": "page"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2365,
+    "candidates": 93,
+    "selected": 4,
+    "sources_ok": 25,
+    "sources_total": 25
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1492,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 37,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 38,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 75,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 6,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "market-moves",
+      "name": "Yahoo Finance · закрытые сессии",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "yahoo-markets",
+      "name": "Yahoo Finance · рынки и AI-компании",
+      "ok": true,
+      "count": 18,
+      "error": null
+    }
+  ],
+  "usage": {}
+}
