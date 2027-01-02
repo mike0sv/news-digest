@@ -1,0 +1,389 @@
+{
+  "version": 1,
+  "id": "2027-01-02",
+  "date": "2027-01-02",
+  "created_at": "2027-01-02T00:49:28.553785+00:00",
+  "title": "Утренний обзор",
+  "intro": "Главная новость — удары США и Израиля по Ирану и ответные ракетные атаки. Также — новые сообщения о безопасности данных AI-сервисов и рост интереса к инструментам агентской разработки.",
+  "provider": "codex",
+  "model": "",
+  "groups": [
+    {
+      "id": "agents",
+      "name": "AI-агенты",
+      "description": "Главный приоритет. Подробные релизы, новые фичи флагманов, SDK и тренды агентской разработки."
+    },
+    {
+      "id": "technology",
+      "name": "Технологии",
+      "description": "Крупные глобальные технологические события. Отсеивать мелкие новости и рекламу."
+    },
+    {
+      "id": "world",
+      "name": "Мир: главное",
+      "description": "Только крупные мировые события и существенные международные решения. Без риторики, курьезов и местной хроники; пустая группа допустима."
+    },
+    {
+      "id": "uk",
+      "name": "Иммиграция в UK",
+      "description": "Визы, settlement/ILR, гражданство, изменения правил, сборов и сроков. Предпочитать GOV.UK."
+    },
+    {
+      "id": "russia",
+      "name": "Россия: главное",
+      "description": "Только самые важные новости России. Очень высокий порог включения."
+    },
+    {
+      "id": "peace",
+      "name": "Переговоры и урегулирование",
+      "description": "Российско-украинский конфликт: дипломатия, мирные инициативы, прекращение огня и существенные переговорные сдвиги."
+    },
+    {
+      "id": "markets",
+      "name": "Рынки и AI-акции",
+      "description": "Только необычные движения широкого рынка, IT и AI-компаний; без ежедневной биржевой сводки."
+    }
+  ],
+  "stories": [
+    {
+      "title": "США и Израиль нанесли удары по Ирану; Тегеран запустил баллистические ракеты",
+      "summary": "По сообщениям BBC и «Медузы», США и Израиль нанесли серию авиаударов по Ирану, взрывы были слышны в Тегеране и Мешхеде. Израильские военные заявили о запуске Ираном баллистических ракет; «Медуза» также сообщает об ответных атаках на американские базы в регионе и закрытии воздушного пространства Израиля для гражданской авиации. Премьер-министр Великобритании Энди Бернэм, по данным BBC, призывал Трампа выбрать альтернативу ударам; британские базы в операции не использовались.",
+      "why_it_matters": "Прямые удары и ответные атаки создают риск дальнейшей эскалации с последствиями для безопасности региона.",
+      "id": "5d83d1f8a6da32b8",
+      "group": "world",
+      "is_update": false,
+      "important": true,
+      "importance_reason": "Сообщается о прямых ударах США и Израиля по Ирану и ответных ракетных атаках — крупной международной военной эскалации.",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "33b31f5ad2426089374f",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News · World",
+          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "published_at": "2027-01-01T23:42:46+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "f750901c085192bfb8f4",
+          "url": "https://meduza.io/news/2027/01/02/ssha-i-izrail-nanesli-aviaudary-po-neskolkim-gorodam-irana-v-otvet-iran-nachal-svoyu-operatsiyu-vozdushnoe-prostranstvo-izraila-zakryto-dlya-grazhdanskoy-aviatsii",
+          "source": "Медуза",
+          "title": "США и Израиль нанесли авиаудары по нескольким городам Ирана. Тот в ответ запустил баллистические ракеты. В Израиле закрыто воздушное пространство",
+          "published_at": "2027-01-01T23:27:12+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "6e5105798583119c4894",
+          "url": "https://www.bbc.com/russian/articles/cqzeelry8gn6o?at_campaign=rss&at_medium=RSS",
+          "source": "BBC News Русская служба",
+          "title": "США и Израиль наносят удары по городам Ирана",
+          "published_at": "2027-01-01T23:00:19+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic сообщила, что более двух лет передавала стороннему сервису заголовки чатов Claude и данные о местоположении",
+      "summary": "Anthropic заявила, что непреднамеренно отправляла заголовки чатов Claude и данные о местоположении платформе предотвращения мошенничества Sift. Компания признала, что Sift не нуждалась во всех этих данных; сообщение появилось вскоре после удаления из приложения Claude Desktop модуля, собиравшего сведения об устройствах пользователей.",
+      "why_it_matters": "Инцидент раскрывает длительную передачу стороннему сервису пользовательских данных AI-продукта.",
+      "id": "f3a47177b43743fa",
+      "group": "agents",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "84992e71ae9fb1443ab5",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "source": "The Verge",
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "published_at": "2027-01-01T16:56:47+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Взломщик мог получить записи и расшифровки пользователей Plaud",
+      "summary": "Plaud сообщила об утечке данных после инцидента, обнаруженного 15 декабря: злоумышленник получил доступ к данным, связанным с устройствами компании. Среди потенциально затронутой информации — записи, их расшифровки и AI-сводки; число затронутых пользователей в выдержке не указано.",
+      "why_it_matters": "Утечка может затрагивать личные разговоры, записанные популярными AI-диктофонами.",
+      "id": "ca1017359c990c93",
+      "group": "technology",
+      "is_update": false,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [],
+      "sources": [
+        {
+          "id": "866a936d2cbc04786895",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "source": "The Verge",
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "published_at": "2027-01-01T21:08:31+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    },
+    {
+      "title": "Несколько агентских репозиториев снова прибавили звёзды GitHub",
+      "summary": "За сутки ECC прибавил 445 звёзд, deepseek-harness — 363, Hermes Agent — 228, ARTEX — 844, Sculta — 584 и FreeHand — 87; Popost получил ещё 297. Эти проекты охватывают оптимизацию агентских харнессов, автономное тестирование безопасности, 3D-моделирование и работу с контентом; прирост показывает внимание сообщества, но не подтверждает качество или внедрение.",
+      "why_it_matters": "Снимок показывает продолжающийся интерес к инструментам для агентской разработки и автономных задач.",
+      "id": "b218e2253048bacd",
+      "group": "agents",
+      "is_update": true,
+      "important": false,
+      "importance_reason": "",
+      "previous_stories": [
+        {
+          "issue_id": "2027-01-01",
+          "story_id": "741775fb6d76f598",
+          "date": "2027-01-01",
+          "title": "Агентские репозитории продолжили привлекать внимание на GitHub"
+        }
+      ],
+      "sources": [
+        {
+          "id": "5bffb5f30b65bb0c4bdb",
+          "url": "https://github.com/affaan-m/ECC",
+          "source": "GitHub · active agent projects",
+          "title": "affaan-m/ECC",
+          "published_at": "2027-01-02T00:49:28.553785+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "cf14e68d1a220dcb4fdd",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "source": "GitHub · active agent projects",
+          "title": "deepseek-ai/deepseek-harness",
+          "published_at": "2027-01-02T00:49:28.553785+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "3a4f7431e4934df23d80",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "source": "GitHub · active agent projects",
+          "title": "NousResearch/hermes-agent",
+          "published_at": "2027-01-02T00:49:28.553785+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "79f65bddadfc91c77911",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "source": "GitHub · emerging agent projects",
+          "title": "BaaRai/ARTEX",
+          "published_at": "2027-01-02T00:49:28.553785+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "d930a447489fd5858246",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "source": "GitHub · emerging agent projects",
+          "title": "wrong-nebula/sculta",
+          "published_at": "2027-01-02T00:49:28.553785+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "ff9134686118db9e6497",
+          "url": "https://github.com/microsoft/FreeHand",
+          "source": "GitHub · emerging agent projects",
+          "title": "microsoft/FreeHand",
+          "published_at": "2027-01-02T00:49:28.553785+00:00",
+          "text_kind": "feed"
+        },
+        {
+          "id": "43ee94ea7a063c03a3ce",
+          "url": "https://github.com/PopostAI/popost",
+          "source": "GitHub · emerging agent projects",
+          "title": "PopostAI/popost",
+          "published_at": "2027-01-02T00:49:28.553785+00:00",
+          "text_kind": "feed"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "fetched": 2375,
+    "candidates": 88,
+    "selected": 4,
+    "sources_ok": 25,
+    "sources_total": 25
+  },
+  "source_health": [
+    {
+      "id": "codex",
+      "name": "Codex releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "openai-agents",
+      "name": "OpenAI Agents SDK",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph releases",
+      "ok": true,
+      "count": 100,
+      "error": null
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 1492,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor changelog",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News · World",
+      "ok": true,
+      "count": 41,
+      "error": null
+    },
+    {
+      "id": "ukvi",
+      "name": "UK Visas and Immigration",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "bbc-ru",
+      "name": "BBC News Русская служба",
+      "ok": true,
+      "count": 34,
+      "error": null
+    },
+    {
+      "id": "meduza",
+      "name": "Медуза",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    {
+      "id": "guardian-ukraine",
+      "name": "The Guardian · Ukraine",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    {
+      "id": "hn-top",
+      "name": "Hacker News · top stories",
+      "ok": true,
+      "count": 87,
+      "error": null
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News · agents",
+      "ok": true,
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": "hn-coding",
+      "name": "Hacker News · AI coding",
+      "ok": true,
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": "hn-show",
+      "name": "Hacker News · Show HN AI",
+      "ok": true,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "github-agents",
+      "name": "GitHub · active agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "github-new-agents",
+      "name": "GitHub · emerging agent projects",
+      "ok": true,
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "market-moves",
+      "name": "Yahoo Finance · закрытые сессии",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "yahoo-markets",
+      "name": "Yahoo Finance · рынки и AI-компании",
+      "ok": true,
+      "count": 20,
+      "error": null
+    }
+  ],
+  "usage": {}
+}
